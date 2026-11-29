@@ -97881,7 +97881,7 @@
     "agv-10c8c134",
     "agv-e9b8943c"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "sanidad",
@@ -97972,7 +97972,7 @@
     "agv-052fb66d",
     "agv-69981648"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "maiz",
@@ -98133,7 +98133,7 @@
     "agv-2ff4127e",
     "agv-c3ee575f"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "fertilizantes",
@@ -98207,7 +98207,7 @@
     "agv-a3aa56ff",
     "agv-2c9b38ad"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "ia-agricola",
@@ -98401,7 +98401,7 @@
     "agv-f0dd1330",
     "agv-7346f471"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "agricultura-digital",
@@ -98624,7 +98624,7 @@
     "agv-7346f471",
     "agv-69981648"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "riego-inteligente",
@@ -98802,7 +98802,7 @@
     "agv-f8abef29",
     "agv-245dca26"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "inversion-agtech",
@@ -98952,7 +98952,7 @@
     "agv-f0dd1330",
     "agv-7346f471"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "biotecnologia",
@@ -99069,7 +99069,7 @@
     "agv-f0dd1330",
     "agv-052fb66d"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "comercio-tmec",
@@ -99157,7 +99157,7 @@
     "agv-ef7ba430",
     "agv-69981648"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "robotica",
@@ -99292,7 +99292,7 @@
     "agv-8917f309",
     "agv-7346f471"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   },
   {
    "id": "precios-alimentos",
@@ -99312,7 +99312,7 @@
     "agv-52a0be98",
     "agv-943d446b"
    ],
-   "computed_at": "2026-11-28T23:09:59.458Z"
+   "computed_at": "2026-11-29T05:23:02.136Z"
   }
  ],
  "companies": [
@@ -106937,12 +106937,17 @@
     "fertilizantes",
     "ia-agricola"
    ]
+  },
+  {
+   "id": "summary-2026-11-29T05:23:02.136Z",
+   "type": "summary",
+   "at": "2026-11-29T05:23:09.654Z"
   }
  ],
  "meta": {
   "schema_version": 1,
   "created_at": "2026-09-19T15:08:14.372Z",
-  "updated_at": "2026-11-28T23:10:05.050Z",
+  "updated_at": "2026-11-29T05:23:09.654Z",
   "counts": {
    "articles": 875,
    "sources": 232,
@@ -106959,7 +106964,7 @@
    "saved_articles": 0,
    "newsletter_issues": 10,
    "social_posts": 0,
-   "runs": 223
+   "runs": 224
   }
  }
 }
