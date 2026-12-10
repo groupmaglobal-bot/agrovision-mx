@@ -12515,14 +12515,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 100,
-    "priority": 106,
-    "base": 76,
+    "priority": 104,
+    "base": 74,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 20,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {
@@ -12533,7 +12533,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 106,
+   "priority": 104,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -18614,14 +18614,14 @@
    "evidence": "ALTO",
    "scoring": {
     "score": 100,
-    "priority": 117,
-    "base": 87,
+    "priority": 115,
+    "base": 85,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 13.3,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 10
     },
     "bonuses": {
@@ -18632,7 +18632,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 117,
+   "priority": 115,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -20182,15 +20182,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 61,
-    "priority": 61,
-    "base": 51,
+    "score": 59,
+    "priority": 59,
+    "base": 49,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {
@@ -20198,8 +20198,8 @@
     },
     "penalties": {}
    },
-   "score": 61,
-   "priority": 61,
+   "score": 59,
+   "priority": 59,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -20277,22 +20277,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 51,
-    "priority": 51,
-    "base": 51,
+    "score": 49,
+    "priority": 49,
+    "base": 49,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 51,
-   "priority": 51,
+   "score": 49,
+   "priority": 49,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -74439,22 +74439,22 @@
    },
    "evidence": "ALTO",
    "scoring": {
-    "score": 33,
-    "priority": 33,
-    "base": 33,
+    "score": 30,
+    "priority": 30,
+    "base": 30,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 3.3,
      "mexico": 12,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 33,
-   "priority": 33,
+   "score": 30,
+   "priority": 30,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -74657,22 +74657,22 @@
    },
    "evidence": "ALTO",
    "scoring": {
-    "score": 29,
-    "priority": 29,
-    "base": 29,
+    "score": 26,
+    "priority": 26,
+    "base": 26,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 3.3,
      "mexico": 12,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 29,
-   "priority": 29,
+   "score": 26,
+   "priority": 26,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -74881,22 +74881,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 29,
-    "priority": 29,
-    "base": 29,
+    "score": 26,
+    "priority": 26,
+    "base": 26,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 0,
      "mexico": 12,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 29,
-   "priority": 29,
+   "score": 26,
+   "priority": 26,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -74976,15 +74976,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 27,
-    "priority": 27,
-    "base": 37,
+    "score": 24,
+    "priority": 24,
+    "base": 34,
     "breakdown": {
      "agro": 8.3,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -74995,8 +74995,8 @@
      "duplicado": -30
     }
    },
-   "score": 27,
-   "priority": 27,
+   "score": 24,
+   "priority": 24,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75081,15 +75081,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 96,
-    "priority": 96,
-    "base": 66,
+    "score": 93,
+    "priority": 93,
+    "base": 63,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 6.7,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {
@@ -75099,8 +75099,8 @@
     },
     "penalties": {}
    },
-   "score": 96,
-   "priority": 96,
+   "score": 93,
+   "priority": 93,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75187,15 +75187,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 82,
-    "priority": 82,
-    "base": 62,
+    "score": 79,
+    "priority": 79,
+    "base": 59,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 3.3,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {
@@ -75204,8 +75204,8 @@
     },
     "penalties": {}
    },
-   "score": 82,
-   "priority": 82,
+   "score": 79,
+   "priority": 79,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75293,15 +75293,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 96,
-    "priority": 96,
-    "base": 66,
+    "score": 93,
+    "priority": 93,
+    "base": 63,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 6.7,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {
@@ -75311,8 +75311,8 @@
     },
     "penalties": {}
    },
-   "score": 96,
-   "priority": 96,
+   "score": 93,
+   "priority": 93,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75395,22 +75395,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 54,
-    "priority": 54,
-    "base": 54,
+    "score": 51,
+    "priority": 51,
+    "base": 51,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 54,
-   "priority": 54,
+   "score": 51,
+   "priority": 51,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75509,14 +75509,14 @@
    "evidence": "ALTO",
    "scoring": {
     "score": 100,
-    "priority": 112,
-    "base": 82,
+    "priority": 109,
+    "base": 79,
     "breakdown": {
      "agro": 25,
      "tech": 8,
      "business": 20,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {
@@ -75527,7 +75527,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 112,
+   "priority": 109,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75718,15 +75718,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 42,
-    "priority": 42,
-    "base": 32,
+    "score": 39,
+    "priority": 39,
+    "base": 29,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 3.3,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -75734,8 +75734,8 @@
     },
     "penalties": {}
    },
-   "score": 42,
-   "priority": 42,
+   "score": 39,
+   "priority": 39,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75844,15 +75844,15 @@
    },
    "evidence": "ALTO",
    "scoring": {
-    "score": 39,
-    "priority": 39,
-    "base": 29,
+    "score": 36,
+    "priority": 36,
+    "base": 26,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 0,
      "mexico": 12,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -75860,8 +75860,8 @@
     },
     "penalties": {}
    },
-   "score": 39,
-   "priority": 39,
+   "score": 36,
+   "priority": 36,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -75939,22 +75939,22 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 37,
-    "priority": 37,
-    "base": 37,
+    "score": 34,
+    "priority": 34,
+    "base": 34,
     "breakdown": {
      "agro": 12.5,
      "tech": 0,
      "business": 3.3,
      "mexico": 12,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 37,
-   "priority": 37,
+   "score": 34,
+   "priority": 34,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -76051,15 +76051,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 52,
-    "priority": 52,
-    "base": 42,
+    "score": 49,
+    "priority": 49,
+    "base": 39,
     "breakdown": {
      "agro": 16.7,
      "tech": 16,
      "business": 0,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -76067,8 +76067,8 @@
     },
     "penalties": {}
    },
-   "score": 52,
-   "priority": 52,
+   "score": 49,
+   "priority": 49,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -76255,15 +76255,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 97,
-    "priority": 97,
-    "base": 67,
+    "score": 94,
+    "priority": 94,
+    "base": 64,
     "breakdown": {
      "agro": 25,
      "tech": 8,
      "business": 20,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {
@@ -76273,8 +76273,8 @@
     },
     "penalties": {}
    },
-   "score": 97,
-   "priority": 97,
+   "score": 94,
+   "priority": 94,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -76363,15 +76363,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 96,
-    "priority": 96,
-    "base": 76,
+    "score": 93,
+    "priority": 93,
+    "base": 73,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 16.7,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {
@@ -76380,8 +76380,8 @@
     },
     "penalties": {}
    },
-   "score": 96,
-   "priority": 96,
+   "score": 93,
+   "priority": 93,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -76687,15 +76687,15 @@
    },
    "evidence": "ALTO",
    "scoring": {
-    "score": 87,
-    "priority": 87,
-    "base": 67,
+    "score": 84,
+    "priority": 84,
+    "base": 64,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 13.3,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 7
     },
     "bonuses": {
@@ -76704,8 +76704,8 @@
     },
     "penalties": {}
    },
-   "score": 87,
-   "priority": 87,
+   "score": 84,
+   "priority": 84,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -79736,15 +79736,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 12,
-    "priority": 12,
-    "base": 32,
+    "score": 9,
+    "priority": 9,
+    "base": 29,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 3.3,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -79754,8 +79754,8 @@
      "duplicado": -30
     }
    },
-   "score": 12,
-   "priority": 12,
+   "score": 9,
+   "priority": 9,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -79847,22 +79847,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 32,
-    "priority": 32,
-    "base": 32,
+    "score": 29,
+    "priority": 29,
+    "base": 29,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 32,
-   "priority": 32,
+   "score": 29,
+   "priority": 29,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -81121,14 +81121,14 @@
    "evidence": "BAJO",
    "scoring": {
     "score": 0,
-    "priority": -4,
-    "base": 56,
+    "priority": -7,
+    "base": 53,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 6.7,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -81140,7 +81140,7 @@
     }
    },
    "score": 0,
-   "priority": -4,
+   "priority": -7,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -81879,15 +81879,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 59,
-    "priority": 59,
-    "base": 39,
+    "score": 56,
+    "priority": 56,
+    "base": 36,
     "breakdown": {
      "agro": 8.3,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 4
     },
     "bonuses": {
@@ -81896,8 +81896,8 @@
     },
     "penalties": {}
    },
-   "score": 59,
-   "priority": 59,
+   "score": 56,
+   "priority": 56,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -82087,15 +82087,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 17,
-    "priority": 17,
-    "base": 37,
+    "score": 14,
+    "priority": 14,
+    "base": 34,
     "breakdown": {
      "agro": 8.3,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -82106,8 +82106,8 @@
      "sin_evidencia": -40
     }
    },
-   "score": 17,
-   "priority": 17,
+   "score": 14,
+   "priority": 14,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -99953,22 +99953,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 33,
-    "priority": 33,
-    "base": 33,
+    "score": 30,
+    "priority": 30,
+    "base": 30,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 0,
      "mexico": 12,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 33,
-   "priority": 33,
+   "score": 30,
+   "priority": 30,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -100247,15 +100247,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 42,
-    "priority": 42,
-    "base": 32,
+    "score": 39,
+    "priority": 39,
+    "base": 29,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 0,
      "mexico": 12,
-     "recency": 10,
+     "recency": 7,
      "source": 2
     },
     "bonuses": {
@@ -100263,8 +100263,8 @@
     },
     "penalties": {}
    },
-   "score": 42,
-   "priority": 42,
+   "score": 39,
+   "priority": 39,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -100573,14 +100573,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 100,
-    "priority": 120,
-    "base": 70,
+    "priority": 117,
+    "base": 67,
     "breakdown": {
      "agro": 25,
      "tech": 8,
      "business": 20,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -100593,7 +100593,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 120,
+   "priority": 117,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -100901,22 +100901,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 50,
-    "priority": 50,
-    "base": 50,
+    "score": 47,
+    "priority": 47,
+    "base": 47,
     "breakdown": {
      "agro": 16.7,
      "tech": 0,
      "business": 16.7,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 50,
-   "priority": 50,
+   "score": 47,
+   "priority": 47,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -100995,22 +100995,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 45,
-    "priority": 45,
-    "base": 45,
+    "score": 42,
+    "priority": 42,
+    "base": 42,
     "breakdown": {
      "agro": 20.8,
      "tech": 0,
      "business": 6.7,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 45,
-   "priority": 45,
+   "score": 42,
+   "priority": 42,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -101093,15 +101093,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 95,
-    "priority": 95,
-    "base": 75,
+    "score": 92,
+    "priority": 92,
+    "base": 72,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 13.3,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -101110,8 +101110,8 @@
     },
     "penalties": {}
    },
-   "score": 95,
-   "priority": 95,
+   "score": 92,
+   "priority": 92,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -101925,15 +101925,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 50,
-    "priority": 50,
-    "base": 40,
+    "score": 47,
+    "priority": 47,
+    "base": 37,
     "breakdown": {
      "agro": 12.5,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 10,
+     "recency": 7,
      "source": 2
     },
     "bonuses": {
@@ -101941,8 +101941,8 @@
     },
     "penalties": {}
    },
-   "score": 50,
-   "priority": 50,
+   "score": 47,
+   "priority": 47,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -102339,14 +102339,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 100,
-    "priority": 115,
-    "base": 75,
+    "priority": 112,
+    "base": 72,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 13.3,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -102358,7 +102358,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 115,
+   "priority": 112,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -102440,15 +102440,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 52,
-    "priority": 52,
-    "base": 42,
+    "score": 49,
+    "priority": 49,
+    "base": 39,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 16.7,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -102456,8 +102456,8 @@
     },
     "penalties": {}
    },
-   "score": 52,
-   "priority": 52,
+   "score": 49,
+   "priority": 49,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -102541,15 +102541,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 60,
-    "priority": 60,
-    "base": 50,
+    "score": 57,
+    "priority": 57,
+    "base": 47,
     "breakdown": {
      "agro": 12.5,
      "tech": 0,
      "business": 20,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -102557,8 +102557,8 @@
     },
     "penalties": {}
    },
-   "score": 60,
-   "priority": 60,
+   "score": 57,
+   "priority": 57,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -102644,14 +102644,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 100,
-    "priority": 107,
-    "base": 77,
+    "priority": 104,
+    "base": 74,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 20,
      "mexico": 15,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -102662,7 +102662,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 107,
+   "priority": 104,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -102752,14 +102752,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 100,
-    "priority": 125,
-    "base": 85,
+    "priority": 122,
+    "base": 82,
     "breakdown": {
      "agro": 25,
      "tech": 8,
      "business": 20,
      "mexico": 15,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -102771,7 +102771,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 125,
+   "priority": 122,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -103147,15 +103147,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 42,
-    "priority": 42,
-    "base": 32,
+    "score": 39,
+    "priority": 39,
+    "base": 29,
     "breakdown": {
      "agro": 0,
      "tech": 0,
      "business": 3.3,
      "mexico": 12,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -103163,8 +103163,8 @@
     },
     "penalties": {}
    },
-   "score": 42,
-   "priority": 42,
+   "score": 39,
+   "priority": 39,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -103473,15 +103473,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 20,
-    "priority": 20,
-    "base": 40,
+    "score": 17,
+    "priority": 17,
+    "base": 37,
     "breakdown": {
      "agro": 12.5,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 10,
+     "recency": 7,
      "source": 2
     },
     "bonuses": {
@@ -103491,8 +103491,8 @@
      "duplicado": -30
     }
    },
-   "score": 20,
-   "priority": 20,
+   "score": 17,
+   "priority": 17,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -110291,15 +110291,15 @@
     "agv-0cb29db9",
     "agv-d4c45ec6"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "ia-agricola",
    "label": "IA agrícola",
-   "score": 86,
+   "score": 85,
    "mentions": 205,
-   "recent": 64,
-   "prior": 132,
+   "recent": 61,
+   "prior": 135,
    "direction": "creciendo",
    "source_kinds": [
     "consultora",
@@ -110518,15 +110518,15 @@
     "agv-27e2f544",
     "agv-0603014c"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "agricultura-digital",
    "label": "Agricultura digital y datos",
-   "score": 84,
+   "score": 82,
    "mentions": 227,
-   "recent": 62,
-   "prior": 152,
+   "recent": 57,
+   "prior": 157,
    "direction": "estable",
    "source_kinds": [
     "medio",
@@ -110767,15 +110767,189 @@
     "agv-d651f845",
     "agv-000c3719"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
+  },
+  {
+   "id": "sanidad",
+   "label": "Sanidad animal y vegetal",
+   "score": 81,
+   "mentions": 77,
+   "recent": 17,
+   "prior": 48,
+   "direction": "estable",
+   "source_kinds": [
+    "medio",
+    "medio_especializado",
+    "investigacion",
+    "gobierno"
+   ],
+   "primary_sources": 4,
+   "item_ids": [
+    "agv-4b5e0956",
+    "agv-3b528108",
+    "agv-66097959",
+    "agv-50a305d8",
+    "agv-2d462b42",
+    "agv-b9b18216",
+    "agv-21782c66",
+    "agv-6d9267bb",
+    "agv-4279f808",
+    "agv-b3ba7ccb",
+    "agv-4bc65a5d",
+    "agv-2c3800be",
+    "agv-c0320e1e",
+    "agv-ce69cdbb",
+    "agv-256a6a49",
+    "agv-a8b1291c",
+    "agv-166653a2",
+    "agv-13d3f4c2",
+    "agv-f52a0457",
+    "agv-2160f661",
+    "agv-46a14059",
+    "agv-743323d5",
+    "agv-2e6f2f66",
+    "agv-5015f95d",
+    "agv-07b32b7d",
+    "agv-919177b6",
+    "agv-6c77c560",
+    "agv-b9f24367",
+    "agv-baf03a7f",
+    "agv-eb2f1aef",
+    "agv-e48e8299",
+    "agv-4b717c73",
+    "agv-3ff27a2b",
+    "agv-d2587ac1",
+    "agv-795c88ce",
+    "agv-c4a75c13",
+    "agv-66269911",
+    "agv-e0663d1e",
+    "agv-299bc5e7",
+    "agv-60be47d1",
+    "agv-5094dc21",
+    "agv-715f8c21",
+    "agv-ce5a12fc",
+    "agv-f11eb445",
+    "agv-5907af3f",
+    "agv-aa5753fd",
+    "agv-e9b76068",
+    "agv-d2b90793",
+    "agv-4f024a08",
+    "agv-6d4a1f01",
+    "agv-ed6a65d3",
+    "agv-7648cf5e",
+    "agv-270c7283",
+    "agv-235e3028",
+    "agv-4c84801f",
+    "agv-cb2a7392",
+    "agv-97cd06c1",
+    "agv-5404639b",
+    "agv-ab5293e8",
+    "agv-bd103c93",
+    "agv-9c72ddda",
+    "agv-f956f1ff",
+    "agv-484feef5",
+    "agv-9372410d",
+    "agv-8f0cef8d",
+    "agv-d439f236",
+    "agv-6c37c1e5",
+    "agv-f1042f56",
+    "agv-6cc37d1d",
+    "agv-1b17c10f",
+    "agv-052fb66d",
+    "agv-69981648",
+    "agv-893d743e",
+    "agv-33614b6b",
+    "agv-5e2e109c",
+    "agv-8ad61a24",
+    "agv-2133c6e4"
+   ],
+   "computed_at": "2026-12-10T12:47:03.963Z"
+  },
+  {
+   "id": "fertilizantes",
+   "label": "Costo de fertilizantes",
+   "score": 81,
+   "mentions": 58,
+   "recent": 13,
+   "prior": 38,
+   "direction": "estable",
+   "source_kinds": [
+    "organismo",
+    "medio",
+    "medio_especializado",
+    "investigacion",
+    "gobierno"
+   ],
+   "primary_sources": 16,
+   "item_ids": [
+    "agv-ca6d73b3",
+    "agv-6e7c64d4",
+    "agv-49a3f041",
+    "agv-534e170e",
+    "agv-52a0be98",
+    "agv-005f50c0",
+    "agv-c46c7697",
+    "agv-3d08c409",
+    "agv-fdec61dc",
+    "agv-9d121aa4",
+    "agv-8cb36837",
+    "agv-7bcb6bd2",
+    "agv-60b5e9e3",
+    "agv-8481957e",
+    "agv-0e47f387",
+    "agv-256a6a49",
+    "agv-a8b1291c",
+    "agv-7d32f52d",
+    "agv-2f7f475b",
+    "agv-9db008e3",
+    "agv-5816a4a3",
+    "agv-f1eabf65",
+    "agv-3623dc4f",
+    "agv-cad9d06d",
+    "agv-337fd04b",
+    "agv-4520d1dc",
+    "agv-f940ac69",
+    "agv-ce55d6a0",
+    "agv-73970483",
+    "agv-3ff27a2b",
+    "agv-91e9076a",
+    "agv-7e5c651c",
+    "agv-f677ad58",
+    "agv-d24ceab4",
+    "agv-4451316b",
+    "agv-4f8dac30",
+    "agv-fdd08abc",
+    "agv-4102df29",
+    "agv-2686d59a",
+    "agv-9d5659a4",
+    "agv-d7da6729",
+    "agv-3132fe01",
+    "agv-634c5a84",
+    "agv-d596bca7",
+    "agv-aca171c0",
+    "agv-8975ca43",
+    "agv-55f89d96",
+    "agv-307ffac8",
+    "agv-ddd82568",
+    "agv-ab61cf18",
+    "agv-f2dcde32",
+    "agv-07ebaa1d",
+    "agv-a3aa56ff",
+    "agv-2c9b38ad",
+    "agv-c9283723",
+    "agv-633dc8d0",
+    "agv-43eb8bef",
+    "agv-82e0a611"
+   ],
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "riego-inteligente",
    "label": "Riego y agua",
-   "score": 82,
+   "score": 80,
    "mentions": 178,
-   "recent": 44,
-   "prior": 122,
+   "recent": 42,
+   "prior": 124,
    "direction": "estable",
    "source_kinds": [
     "medio",
@@ -110964,188 +111138,14 @@
     "agv-000c3719",
     "agv-27c2dfdc"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
-  },
-  {
-   "id": "fertilizantes",
-   "label": "Costo de fertilizantes",
-   "score": 82,
-   "mentions": 58,
-   "recent": 14,
-   "prior": 37,
-   "direction": "estable",
-   "source_kinds": [
-    "organismo",
-    "medio",
-    "medio_especializado",
-    "investigacion",
-    "gobierno"
-   ],
-   "primary_sources": 16,
-   "item_ids": [
-    "agv-ca6d73b3",
-    "agv-6e7c64d4",
-    "agv-49a3f041",
-    "agv-534e170e",
-    "agv-52a0be98",
-    "agv-005f50c0",
-    "agv-c46c7697",
-    "agv-3d08c409",
-    "agv-fdec61dc",
-    "agv-9d121aa4",
-    "agv-8cb36837",
-    "agv-7bcb6bd2",
-    "agv-60b5e9e3",
-    "agv-8481957e",
-    "agv-0e47f387",
-    "agv-256a6a49",
-    "agv-a8b1291c",
-    "agv-7d32f52d",
-    "agv-2f7f475b",
-    "agv-9db008e3",
-    "agv-5816a4a3",
-    "agv-f1eabf65",
-    "agv-3623dc4f",
-    "agv-cad9d06d",
-    "agv-337fd04b",
-    "agv-4520d1dc",
-    "agv-f940ac69",
-    "agv-ce55d6a0",
-    "agv-73970483",
-    "agv-3ff27a2b",
-    "agv-91e9076a",
-    "agv-7e5c651c",
-    "agv-f677ad58",
-    "agv-d24ceab4",
-    "agv-4451316b",
-    "agv-4f8dac30",
-    "agv-fdd08abc",
-    "agv-4102df29",
-    "agv-2686d59a",
-    "agv-9d5659a4",
-    "agv-d7da6729",
-    "agv-3132fe01",
-    "agv-634c5a84",
-    "agv-d596bca7",
-    "agv-aca171c0",
-    "agv-8975ca43",
-    "agv-55f89d96",
-    "agv-307ffac8",
-    "agv-ddd82568",
-    "agv-ab61cf18",
-    "agv-f2dcde32",
-    "agv-07ebaa1d",
-    "agv-a3aa56ff",
-    "agv-2c9b38ad",
-    "agv-c9283723",
-    "agv-633dc8d0",
-    "agv-43eb8bef",
-    "agv-82e0a611"
-   ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
-  },
-  {
-   "id": "sanidad",
-   "label": "Sanidad animal y vegetal",
-   "score": 81,
-   "mentions": 77,
-   "recent": 17,
-   "prior": 48,
-   "direction": "estable",
-   "source_kinds": [
-    "medio",
-    "medio_especializado",
-    "investigacion",
-    "gobierno"
-   ],
-   "primary_sources": 4,
-   "item_ids": [
-    "agv-4b5e0956",
-    "agv-3b528108",
-    "agv-66097959",
-    "agv-50a305d8",
-    "agv-2d462b42",
-    "agv-b9b18216",
-    "agv-21782c66",
-    "agv-6d9267bb",
-    "agv-4279f808",
-    "agv-b3ba7ccb",
-    "agv-4bc65a5d",
-    "agv-2c3800be",
-    "agv-c0320e1e",
-    "agv-ce69cdbb",
-    "agv-256a6a49",
-    "agv-a8b1291c",
-    "agv-166653a2",
-    "agv-13d3f4c2",
-    "agv-f52a0457",
-    "agv-2160f661",
-    "agv-46a14059",
-    "agv-743323d5",
-    "agv-2e6f2f66",
-    "agv-5015f95d",
-    "agv-07b32b7d",
-    "agv-919177b6",
-    "agv-6c77c560",
-    "agv-b9f24367",
-    "agv-baf03a7f",
-    "agv-eb2f1aef",
-    "agv-e48e8299",
-    "agv-4b717c73",
-    "agv-3ff27a2b",
-    "agv-d2587ac1",
-    "agv-795c88ce",
-    "agv-c4a75c13",
-    "agv-66269911",
-    "agv-e0663d1e",
-    "agv-299bc5e7",
-    "agv-60be47d1",
-    "agv-5094dc21",
-    "agv-715f8c21",
-    "agv-ce5a12fc",
-    "agv-f11eb445",
-    "agv-5907af3f",
-    "agv-aa5753fd",
-    "agv-e9b76068",
-    "agv-d2b90793",
-    "agv-4f024a08",
-    "agv-6d4a1f01",
-    "agv-ed6a65d3",
-    "agv-7648cf5e",
-    "agv-270c7283",
-    "agv-235e3028",
-    "agv-4c84801f",
-    "agv-cb2a7392",
-    "agv-97cd06c1",
-    "agv-5404639b",
-    "agv-ab5293e8",
-    "agv-bd103c93",
-    "agv-9c72ddda",
-    "agv-f956f1ff",
-    "agv-484feef5",
-    "agv-9372410d",
-    "agv-8f0cef8d",
-    "agv-d439f236",
-    "agv-6c37c1e5",
-    "agv-f1042f56",
-    "agv-6cc37d1d",
-    "agv-1b17c10f",
-    "agv-052fb66d",
-    "agv-69981648",
-    "agv-893d743e",
-    "agv-33614b6b",
-    "agv-5e2e109c",
-    "agv-8ad61a24",
-    "agv-2133c6e4"
-   ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "inversion-agtech",
    "label": "Inversión AgTech",
    "score": 80,
    "mentions": 143,
-   "recent": 30,
+   "recent": 29,
    "prior": 106,
    "direction": "bajando",
    "source_kinds": [
@@ -111300,15 +111300,15 @@
     "agv-7a92124a",
     "agv-5af61025"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "biotecnologia",
    "label": "Biotecnología y semillas",
    "score": 80,
    "mentions": 109,
-   "recent": 20,
-   "prior": 79,
+   "recent": 18,
+   "prior": 81,
    "direction": "bajando",
    "source_kinds": [
     "investigacion",
@@ -111428,16 +111428,16 @@
     "agv-96dd366f",
     "agv-7a92124a"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "maiz",
    "label": "Maíz y granos",
    "score": 80,
    "mentions": 150,
-   "recent": 35,
-   "prior": 103,
-   "direction": "estable",
+   "recent": 27,
+   "prior": 111,
+   "direction": "bajando",
    "source_kinds": [
     "organismo",
     "medio",
@@ -111598,15 +111598,15 @@
     "agv-3e8a6634",
     "agv-05dc6a6c"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "robotica",
    "label": "Robótica agrícola",
-   "score": 76,
+   "score": 75,
    "mentions": 136,
-   "recent": 45,
-   "prior": 87,
+   "recent": 43,
+   "prior": 89,
    "direction": "creciendo",
    "source_kinds": [
     "medio_especializado",
@@ -111752,16 +111752,16 @@
     "agv-5af61025",
     "agv-e8956153"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "comercio-tmec",
    "label": "Comercio y T-MEC",
-   "score": 71,
+   "score": 69,
    "mentions": 79,
-   "recent": 23,
-   "prior": 50,
-   "direction": "creciendo",
+   "recent": 21,
+   "prior": 52,
+   "direction": "estable",
    "source_kinds": [
     "medio",
     "medio_especializado",
@@ -111849,7 +111849,7 @@
     "agv-7d2eb951",
     "agv-b0062c35"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   },
   {
    "id": "precios-alimentos",
@@ -111869,7 +111869,7 @@
     "agv-52a0be98",
     "agv-943d446b"
    ],
-   "computed_at": "2026-12-10T07:15:46.600Z"
+   "computed_at": "2026-12-10T12:47:03.963Z"
   }
  ],
  "companies": [
@@ -120088,12 +120088,17 @@
     "riego-inteligente",
     "fertilizantes"
    ]
+  },
+  {
+   "id": "summary-2026-12-10T12:47:03.963Z",
+   "type": "summary",
+   "at": "2026-12-10T12:47:09.975Z"
   }
  ],
  "meta": {
   "schema_version": 1,
   "created_at": "2026-09-19T15:08:14.372Z",
-  "updated_at": "2026-12-10T07:15:53.510Z",
+  "updated_at": "2026-12-10T12:47:09.975Z",
   "counts": {
    "articles": 991,
    "sources": 258,
@@ -120110,7 +120115,7 @@
    "saved_articles": 0,
    "newsletter_issues": 12,
    "social_posts": 0,
-   "runs": 256
+   "runs": 257
   }
  }
 }
