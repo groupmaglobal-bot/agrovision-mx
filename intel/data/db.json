@@ -19020,7 +19020,9 @@
     "MEXICO": 0
    },
    "duplicate_of": null,
-   "related_ids": [],
+   "related_ids": [
+    "agv-7ea7e92b"
+   ],
    "verification": {
     "evidence": "ALTO",
     "computed_evidence": "ALTO",
@@ -26865,16 +26867,27 @@
     "MEXICO": 0
    },
    "duplicate_of": null,
-   "related_ids": [],
+   "related_ids": [
+    "agv-7ea7e92b"
+   ],
    "verification": {
-    "evidence": "BAJO",
-    "computed_evidence": "BAJO",
-    "status": "NO VERIFICADO",
+    "evidence": "ALTO",
+    "computed_evidence": "ALTO",
+    "status": "VERIFICADO",
     "source_role": "fuente secundaria",
-    "corroborations": [],
+    "corroborations": [
+     {
+      "name": "CIMMYT",
+      "url": "https://www.cimmyt.org/blogs/bundling-innovation-with-insurance-for-climate-resilient-agriculture/",
+      "tier": 1,
+      "type": "primary",
+      "via": "relacionado",
+      "item_id": "agv-7ea7e92b"
+     }
+    ],
     "warnings": []
    },
-   "evidence": "BAJO",
+   "evidence": "ALTO",
    "scoring": {
     "score": 45,
     "priority": 45,
@@ -26894,7 +26907,7 @@
    },
    "score": 45,
    "priority": 45,
-   "status": "NO VERIFICADO",
+   "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
    "suggested_formats": [
@@ -31192,16 +31205,27 @@
     "MEXICO": 0
    },
    "duplicate_of": "agv-58849f63",
-   "related_ids": [],
+   "related_ids": [
+    "agv-7ea7e92b"
+   ],
    "verification": {
-    "evidence": "BAJO",
-    "computed_evidence": "BAJO",
-    "status": "NO VERIFICADO",
+    "evidence": "ALTO",
+    "computed_evidence": "ALTO",
+    "status": "VERIFICADO",
     "source_role": "fuente secundaria",
-    "corroborations": [],
+    "corroborations": [
+     {
+      "name": "CIMMYT",
+      "url": "https://www.cimmyt.org/blogs/bundling-innovation-with-insurance-for-climate-resilient-agriculture/",
+      "tier": 1,
+      "type": "primary",
+      "via": "relacionado",
+      "item_id": "agv-7ea7e92b"
+     }
+    ],
     "warnings": []
    },
-   "evidence": "BAJO",
+   "evidence": "ALTO",
    "scoring": {
     "score": 15,
     "priority": 15,
@@ -31223,7 +31247,7 @@
    },
    "score": 15,
    "priority": 15,
-   "status": "NO VERIFICADO",
+   "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
    "suggested_formats": [
@@ -57503,13 +57527,24 @@
     "MEXICO": 1
    },
    "duplicate_of": null,
-   "related_ids": [],
+   "related_ids": [
+    "agv-b7b9ac2c"
+   ],
    "verification": {
     "evidence": "MEDIO",
     "computed_evidence": "MEDIO",
     "status": "VERIFICADO",
     "source_role": "fuente secundaria",
-    "corroborations": [],
+    "corroborations": [
+     {
+      "name": "Dossier de Prensa MX",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOXzNZMUZfa0lWa2g0TlZsVWNMa1JfWkpFRmFiR2pzbGNJOHV2b0Jla1dNLTZ3bWp2NVZCbHZzaEl3b3ZaWVBwaFphUjZOTi02Rzh6cjZiQTQ2bVJxMFQ0RE4tU01XOEVWeFJYUVVZOUhOMU9zR01Kb295a2I0UnBkbUs3a1dscll2cHJZd2ZWcUxlQlJ0NDJpdlBpNkYzV0pkenhDWmxXeHFOOFlJUTlySEM5YWFtREhDcWt4a1pETE9ieFRxOWt4a2dNS2l6SEU2NG55REQ4ZGluQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-b7b9ac2c"
+     }
+    ],
     "warnings": []
    },
    "evidence": "MEDIO",
@@ -109675,6 +109710,533 @@
    "interview_ideas": [
     "Voz local: productor(a) u organización de Baja California sobre cómo les afecta este tema."
    ]
+  },
+  {
+   "id": "agv-b7b9ac2c",
+   "retrieved_at": "2026-12-12T05:39:11.379Z",
+   "ingested_via": "googlenews",
+   "title_original": "Exhorta Leticia Barrera a Sader y Conagua a implementar acciones preventivas ante sequía y fenómeno de El Niño",
+   "title_agrovision": "",
+   "source_name": "Dossier de Prensa MX",
+   "source_domain": "dossierdeprensa.mx",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOXzNZMUZfa0lWa2g0TlZsVWNMa1JfWkpFRmFiR2pzbGNJOHV2b0Jla1dNLTZ3bWp2NVZCbHZzaEl3b3ZaWVBwaFphUjZOTi02Rzh6cjZiQTQ2bVJxMFQ0RE4tU01XOEVWeFJYUVVZOUhOMU9zR01Kb295a2I0UnBkbUs3a1dscll2cHJZd2ZWcUxlQlJ0NDJpdlBpNkYzV0pkenhDWmxXeHFOOFlJUTlySEM5YWFtREhDcWt4a1pETE9ieFRxOWt4a2dNS2l6SEU2NG55REQ4ZGluQQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "canonical_url": "https://news.google.com/rss/articles/cbmi2gfbvv95cuxoxznzmuzfa0lwa2g0tlzsvwnma1jfwkpfrmfir2pzbgnjohv2b0jla1dnltz3bwp2nvzcbhzzael3b3zawvbwafphujzoti02rzh6cjziqtq2bvjxmfq0re4tu01xoevwefjyuvvzouhomu9zr01kb295a2i0unbkbus3a1dscll2chjzd2zwcuxlqlj0ndjpdlbpnkyzv0pkenhdwmxxehfoofljutlysem5ywftrehdcwt4a1pete9iefrxowt4a2dns2l6seu2ng55req4zgluqq?oc=5&hl=en-us&gl=us&ceid=us:en",
+   "published_at": "2026-12-11",
+   "country": "México",
+   "mx_state": "Nacional",
+   "category": "AGRO",
+   "subcategory": "Clima",
+   "technologies": [],
+   "companies": [],
+   "content": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "MEXICO"
+   ],
+   "relevance": {
+    "AGRO": 0.5,
+    "TECH": 0,
+    "BUSINESS": 0,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-7e49ca7b"
+   ],
+   "verification": {
+    "evidence": "ALTO",
+    "computed_evidence": "ALTO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "Imagen Agropecuaria",
+      "url": "https://imagenagropecuaria.com/2026/delinea-sader-10-acciones-para-afrontar-efectos-de-el-super-nino/",
+      "tier": 2,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-7e49ca7b"
+     }
+    ],
+    "warnings": []
+   },
+   "evidence": "ALTO",
+   "scoring": {
+    "score": 40,
+    "priority": 40,
+    "base": 40,
+    "breakdown": {
+     "agro": 12.5,
+     "tech": 0,
+     "business": 0,
+     "mexico": 15,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {},
+    "penalties": {}
+   },
+   "score": 40,
+   "priority": 40,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-3a4c2e04",
+   "retrieved_at": "2026-12-12T05:39:11.379Z",
+   "ingested_via": "rss",
+   "title_original": "Cultivated meat industry erupts over Rollins’ ‘repeal and roll back’ remarks",
+   "title_agrovision": "",
+   "source_name": "AgFunderNews",
+   "source_domain": "agfundernews.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://agfundernews.com/cultivated-meat-industry-erupts-over-rollins-repeal-and-roll-back-remarks",
+   "canonical_url": "https://agfundernews.com/cultivated-meat-industry-erupts-over-rollins-repeal-and-roll-back-remarks",
+   "published_at": "2026-12-10",
+   "country": "Global",
+   "mx_state": null,
+   "category": "BUSINESS",
+   "subcategory": "Inversión",
+   "technologies": [
+    "Biotecnología"
+   ],
+   "companies": [],
+   "content": "Key stakeholders have reacted with frustration at proposals by USDA/HHS to stymie the cultivated meat industry before it is even out of the starting blocks.\nUSDA secretary Brooke Rollins sent shockwaves through the beleaguered cultivated meat sector this week with a threat to “repeal and roll back” the regulatory framework governing the nascent sector on the grounds that it is “not real food.”\nSpeaking at a press conference about the meatpacking industry with attorney general Todd Blanche on Dec. 10, Rollins observed: “Without a doubt, another serious threat to ranchers is the rise of cell cultured or lab-grown, quote unquote, meat. Let’s be clear: substances grown in the lab are not real food, and they have no business sitting in the meat case next to protein that was raised, harvested, and processed with care by farmers and ranchers.”\nShe added: “Americans understand this as bipartisan polls show the American public is overwhelmingly opposed to these products, and states are answering the call to ban, regulate, and label these products.\n“Soon, my friend Bobby Kennedy and I will be updating the MOU ( memorandum of understanding) between the USDA and the FDA on the regulation of cell-based meat to increase oversight and scrutiny, and to work to repeal and roll that back.”\nIn an accompanying press release, Rollins added that USDA would be “encouraging our state partners to ban these products from store shelves” and “updating our MOU.”\nUSDA did not respond to a question from AgFunderNews asking exactly what this means in practice, but the intent seems clear, say industry stakeholders. Senior government officials are openly seeking to tilt the playing field in favor of an established industry at the expense of startups whose products have already been deemed safe by federal regulators.\nSiddhi Capital cofounder Steven Finn said Rollins’ comments were deeply frustrating and threatened to stymie the nascent industry before it is even out of the starting blocks.\nHe told AgFunderNews : “What’s the threat? Why are they wasting time on this?\n“There is more biotech in conventional chicken in the market than in cultivated chicken, while “real” fish is so laden with mercury, microplastics and parasites that we are supposed to limit consumption.”\nThe Association for Meat, Poultry and Seafood Innovation (AMPS), which is handling comms for startups in the sector, told AgFunderNews that cultivated meat startups should be allowed to compete in a free market, provided their products are safe.\nExecutive director Suzi Gerber, PhD, said: “American farmers and ranchers deserve a fair and competitive marketplace, and so do American food innovators. Supporting one sector of the American food economy should not come at the expense of another.”\nCell-cultivated meat, poultry and seafood offer an opportunity to expand domestic food production, strengthen American food security and build more resilient supply chains, noted Gerber.\n“With global meat demand projected to outpace supply, cultivated meat producers are working alongside farmers and ranchers to strengthen our supply chain and reduce reliance on foreign imports. Restricting American-made cultivated meat directly undermines the goal of putting American agriculture first, risking the loss of American intellectual property, investment and manufacturing jobs to overseas markets at a time when countries like China are aggressively investing in these technologies.”\nAs for Rollins’ suggestion that cultivated meat is not subject to sufficient regulatory scrutiny, the existing regulatory framework —established under the first Trump administration—already subjects cell-cultivated food products to rigorous federal oversight, said Gerber.\n“This includes detailed, product-specific scientific evaluations by FDA in addition to established federal food safety requirements, with continuous USDA inspection and label preapproval for products under USDA jurisdiction. Any changes to that framework should be driven by scientific evidence and food safety, not a government preference for one method of food production over another.”\n“Government-imposed bans on products that meet the highest federal food safety standards set a troubling precedent for American businesses and agricultural innovation. Companies should have the freedom to compete, and the American people, not government mandates, should have the freedom to choose what goes on their plates.” Suzi Gerber, AMPS\nLou Cooperhouse, founder, president and CEO at cell-cultivated seafood company BlueNalu , added that Rollins’ comments were “concerning on several levels, particularly the suggestion that the federal government intends to repeal and roll back an established and robust regulatory framework for an emerging technology that has already undergone extensive scientific scrutiny by its own regulators.”\nTo date, US regulators have given their seal of approval to cultivated meat or seafood products from five companies (GOOD Meat/Eat Just, UPSIDE Foods, Wildtype, Mission Barns, and Believer Meats).\nBlueNalu products and processes, in turn, have undergone extensive scientific and technical review as part of an ongoing FDA premarket consultation, noted Cooperhouse.\n“Companies that invest substantial time, resources, and capital to satisfy rigorous regulatory requirements should have confidence that decisions will be based on scientific evidence, transparency, and consistent standards.”\nThe government, said Cooperhouse, “should be encouraging responsible innovation and ensuring that American companies can compete and commercialize technologies they have invested years developing—not creating additional regulatory uncertainty or allowing political considerations to undermine science-based regulatory decisions.”\nIn the case of cell cultivated seafood, Rollins’ comments about protecting US producers were particularly frustrating, he said, pointing to BlueNalu’s longstanding engagement with the conventional seafood industry. The US National Seafood Association, meanwhile, has described cell-cultivated seafood as “a vital addition” to efforts to increase domestic seafood consumption, he observed.\nFinally, Cooperhouse took issue with Rollins’ loaded choice of terminology (“lab-grown”), noting that “laboratory science, research, and controlled processes have always been fundamental to modern food production.”\nGrowing animal cells in bioreactors instead of animals does not make the resulting food any less “real,” he added, pointing out that scores of familiar foods and ingredients are made in fermentation tanks.\n“The difference is the starting material and the production method, not the legitimacy of the finished food.”\nBMC Ingredients founder Paul Shapiro, who wrote a book on cultivated meat called Clean Meat , said the issue is ultimately very simple: “The administration should stand up for the freedom of American entrepreneurs to bring cultivated meat to market and the freedom of American families to decide what goes on their dinner tables.”\nCultivated meat deep dive: After the crash, who’s still standing?\nExclusive: GOOD Meat’s Singapore cultivated meat assets seized, set for auction\nCultivated meat’s comeback moment? UPSIDE Foods unveils dramatic scale-up, eyes fresh funding",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 0.4,
+    "BUSINESS": 1,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 100,
+    "priority": 100,
+    "base": 70,
+    "breakdown": {
+     "agro": 25,
+     "tech": 8,
+     "business": 20,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "innovacion_concreta": 10,
+     "afecta_productores": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 100,
+   "priority": 100,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?",
+    "Startup que debes conocer",
+    "¿Quién está invirtiendo?",
+    "El negocio detrás del campo"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-db68be36",
+   "retrieved_at": "2026-12-12T05:39:11.379Z",
+   "ingested_via": "rss",
+   "title_original": "AgriFood Signals: Entobel, AgXeed, Azaneo raise funds, Syngenta workforce reductions, Netafim acquired",
+   "title_agrovision": "",
+   "source_name": "AgFunderNews",
+   "source_domain": "agfundernews.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://agfundernews.com/agrifood-signals-entobel-agxeed-azaneo-raise-funds-syngenta-workforce-reductions-netafim-acquired",
+   "canonical_url": "https://agfundernews.com/agrifood-signals-entobel-agxeed-azaneo-raise-funds-syngenta-workforce-reductions-netafim-acquired",
+   "published_at": "2026-12-10",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Robótica",
+   "technologies": [
+    "Robótica",
+    "Software",
+    "Datos",
+    "Biotecnología"
+   ],
+   "companies": [],
+   "content": "Agribusiness giant Syngenta sees new workforce reductions, Orbia sells precision irrigation firm Netafim to Matholding.\nAgFunderNews rounds up the most important fundings, mergers, acquisitions, closures, and industry buzz in agtech and foodtech.\n🇺🇸 Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’ AgFunderNews\n🇻🇳 Mekong Capital puts $25m in Vietnam-based insect protein firm Entobel Startup Wheel\n🇳🇱 AgXeed raises $22.6M to scale autonomous farm robots as 100+ machines go commercial Dealroom\n🇺🇸 Caffree raises $6m to help coffee brands dial down caffeine—and costs AgFunderNews\n🇪🇸 Spain’s Burger Index secures €3.6 million to unify the world’s online food and grocery data EU Startups\n🇦🇺 Wine Australia backs electric weed control in first $2.5M venture bet Dealroom [Disclosure: AgFunderNews’ parent company AgFunder is an investor in Azaneo.]\n🇳🇱 Bionomic secures €1.9 million from biotech booster to scale biological fungicide iGrow News\n🇯🇵 Endophyte secures funds to scale up fungal technology for climate-resilient agriculture AgNavigator\n🇩🇪 Nosh bags funds to scale biomass fermentation platform AgFunderNews\n🇪🇸 🇮🇱 MatHolding signs deal for 70% of Netafim at $1.2 billion valuation Securities\n🇨🇭 🇮🇱 Bühler Group, Ever After Foods partner on modular production platform for cultivated protein Food Engineering Mag\n🇺🇸 Blue Forest raises $17 million to restore western landscapes Impact Alpha\n🇳🇿 BNZ, T&G Global and ChristchurchNZ back Sprout to grow the future of food Sprout Agritech\n🇨🇭 SDG Impact Finance Initiative opens its tenth Call for Proposals, dedicated to resilient agriculture, forests and land use SDG Impact Finance Initiative\n🇩🇰 Agreena appoints Frederik Aagaard as CEO, Simon Haldrup moves on Agreena\n🇨🇭 Syngenta announces workforce reduction Red River Farm Network\n🇨🇭 Nestlé confirms hackers stole sensitive data in cyberattack FoodNavigator\n🇨🇭 Givaudan’s Atom 3.0 to accelerate food reformulation Food and Drink Technology\n🇺🇸 Amyris announces FDA ‘No Questions’ letter for GRAS notice of Oobli’s Thaumatin sweet protein Nutraceuticals World\n🇺🇸 Dyadic puts protein platforms and commercial assets under strategic review Protein Production Technology\n🇩🇪 AMSilk files for insolvency as administrator seeks investor for silk protein biotech Vegconomist\n🇦🇪 World’s first halal certification for lab-grown meat announced in Abu Dhabi Gulf News\n🇺🇸 WWF, FAIRR, and others launch new tool to help investors ‘comprehensively address seafood risks’ AgFunderNews",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO",
+    "BUSINESS"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 1,
+    "BUSINESS": 1,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 100,
+    "priority": 112,
+    "base": 82,
+    "breakdown": {
+     "agro": 25,
+     "tech": 20,
+     "business": 20,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "innovacion_concreta": 10,
+     "impacto_economico": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 100,
+   "priority": 112,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?",
+    "Startup que debes conocer",
+    "¿Quién está invirtiendo?",
+    "¿Cuánto cuesta?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-7ea7e92b",
+   "retrieved_at": "2026-12-12T05:39:11.379Z",
+   "ingested_via": "rss",
+   "title_original": "Bundling Innovation with Insurance for Climate-Resilient Agriculture",
+   "title_agrovision": "",
+   "source_name": "CIMMYT",
+   "source_domain": "cimmyt.org",
+   "source_type": "primary",
+   "source_tier": 1,
+   "source_kind": "investigacion",
+   "url": "https://www.cimmyt.org/blogs/bundling-innovation-with-insurance-for-climate-resilient-agriculture/",
+   "canonical_url": "https://cimmyt.org/blogs/bundling-innovation-with-insurance-for-climate-resilient-agriculture",
+   "published_at": "2026-12-11",
+   "country": "Global",
+   "mx_state": null,
+   "category": "AGRO",
+   "subcategory": "Agricultura",
+   "technologies": [],
+   "companies": [],
+   "content": "Through its Next-Generation Bundled Crop Insurance initiative, CIMMYT, together with partners, is bringing agricultural science, climate intelligence, and financial protection together to help farmers manage risks before they become losses.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.8333333333333334,
+    "TECH": 0,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-a279a8f6",
+    "agv-58849f63",
+    "agv-7ec1a3b4"
+   ],
+   "verification": {
+    "evidence": "ALTO",
+    "computed_evidence": "ALTO",
+    "status": "VERIFICADO",
+    "source_role": "fuente primaria",
+    "corroborations": [
+     {
+      "name": "FoodBev Media",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSm1wSzlvUkdFSzhkNVFsNDRKMXFyeUlJSTcxXzF3eDJ2ckJsRDI1cS11aElKMk1NejF5a3h0MDUzX0RfSmlNcy1qbTBNdTRSanh1VGEwcEdhQlhlNG9PMi1oWl9ENWp2T01mQll0N3c0dG5KTU9Pc0l4WnJibklXRndDLTV4S082Um40bXRRaGQ4VkF1QzQ2WV95SlVTLWJnY3VnZDR5dWJjUEt1d3plSmxUdFctVm9sdlhNb3lqUnN0LVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-58849f63"
+     }
+    ],
+    "warnings": []
+   },
+   "evidence": "ALTO",
+   "scoring": {
+    "score": 51,
+    "priority": 51,
+    "base": 41,
+    "breakdown": {
+     "agro": 20.8,
+     "tech": 0,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 10
+    },
+    "bonuses": {
+     "afecta_productores": 10
+    },
+    "penalties": {}
+   },
+   "score": 51,
+   "priority": 51,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-9fe7e8ed",
+   "retrieved_at": "2026-12-12T05:39:11.379Z",
+   "ingested_via": "rss",
+   "title_original": "Con reducción de cuotas a importación de cerdo, se atienden “legítimas preocupaciones” del sector porcícola nacional: Sader",
+   "title_agrovision": "",
+   "source_name": "Imagen Agropecuaria",
+   "source_domain": "imagenagropecuaria.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://imagenagropecuaria.com/2026/con-reduccion-de-cuotas-a-importacion-de-cerdo-se-atienden-legitimas-preocupaciones-del-sector-porcicola-nacional-sader/",
+   "canonical_url": "https://imagenagropecuaria.com/2026/con-reduccion-de-cuotas-a-importacion-de-cerdo-se-atienden-legitimas-preocupaciones-del-sector-porcicola-nacional-sader",
+   "published_at": "2026-12-11",
+   "country": "México",
+   "mx_state": "Nacional",
+   "category": "BUSINESS",
+   "subcategory": "Importaciones",
+   "technologies": [],
+   "companies": [],
+   "content": "En atención a las “legítimas preocupaciones”· del sector porcícola nacional, a partir de enero del próximo año, el gobierno de México reducirá en 21.6 por ciento el cupo de importación de carne de cerdo libre de arancel para el ejercicio fiscal 2027, al pasar de 51 mil a 40 mil toneladas, informó la Secretaría de &hellip;\nEn atención a las “legítimas preocupaciones”· del sector porcícola nacional, a partir de enero del próximo año, el gobierno de México reducirá en 21.6 por ciento el cupo de importación de carne de cerdo libre de arancel para el ejercicio fiscal 2027, al pasar de 51 mil a 40 mil toneladas, informó la Secretaría de Agricultura y Desarrollo Rural (Sader).\nCabe señalar que la medida aplica solo para países que no tienen un acuerdo comercial con México. Los porcicultores nacionales han señalado que las importaciones procedentes de Brasil pueden significar una fuerte competencia dado que en el país sudamericano los costos de producción se ubican 30% abajo respecto a los de nuestro país, por lo que han reconocido la medida como una respuesta positiva del gobierno federal.\nEn un comunicado, la Sader puntualizó que para aplicar la medida, en enero de 2027 se tiene prevista la publicación de las bases de licitación pública para la asignación del cupo y “en este procedimiento podrán participar las empresas procesadoras de productos cárnicos establecidas en territorio nacional que cuenten con antecedentes de compras nacionales y de importación, con el propósito de fortalecer la vinculación entre la industria y los productores mexicanos”.\nLa dependencia destacó que dicha reducción de cuotas se tomó bajo criterios que buscan incentivar las compras nacionales, además que se mantiene un seguimiento permanente, en coordinación con la Secretaría de Economía, del comportamiento de los precios, los costos de producción, las importaciones, las exportaciones y el consumo nacional de carne de cerdo.\nLo anterior con el propósito de identificar alternativas que contribuyan a mejorar la rentabilidad de la actividad porcícola, particularmente de las unidades de producción de pequeña y mediana escala.\nLa dependencia federal, cuya titular, Columba López Gutiérrez, ha realizado gestiones para atender los planteamientos de este sector productivo, “reconoce las legítimas preocupaciones de las y los porcicultores del país y refrenda su disposición de mantener abiertos los canales de diálogo y concertación con las asociaciones, uniones ganaderas, organizaciones y personas productoras de todas las regiones de México”.\nLa Organización de Porcicultores Mexicanos (Opormex), que preside José Luis Pérez Gómez, destacó el acompañamiento de la dependencia en la atención de los planteamientos del sector y también ha expresado la “empatía” y sensibilidad que ha tenido para dar respuesta a sus demandas.\nLa definición de las cuotas fue resultado de reuniones entre productores y de las gestiones realizadas por la Sader, en coordinación con las secretarías de Economía y de Hacienda y Crédito Público, en atención a los planteamientos del sector productivo nacional, destacó la Sader.\nLa institución anotó que en forma complementaria, desde mayo de 2026, Columba López y funcionarios de la dependencia han sostenido seis encuentros de trabajo con Opormex, Mexican Pork y asociaciones regionales de porcicultores, para abordar alternativas de financiamiento, sanidad, comercialización y fortalecimiento productivo.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO",
+    "MEXICO"
+   ],
+   "relevance": {
+    "AGRO": 0.6666666666666666,
+    "TECH": 0,
+    "BUSINESS": 1,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 99,
+    "priority": 99,
+    "base": 69,
+    "breakdown": {
+     "agro": 16.7,
+     "tech": 0,
+     "business": 20,
+     "mexico": 15,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "impacto_economico": 10,
+     "afecta_productores": 10,
+     "aplicacion_practica": 10
+    },
+    "penalties": {}
+   },
+   "score": 99,
+   "priority": 99,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "¿Cuánto cuesta?",
+    "El negocio detrás del campo"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
   }
  ],
  "sources": [
@@ -109732,7 +110294,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 160
+   "article_count": 161
   },
   {
    "domain": "cimmyt.org",
@@ -109740,7 +110302,7 @@
    "tier": 1,
    "type": "primary",
    "kind": "investigacion",
-   "article_count": 47
+   "article_count": 48
   },
   {
    "domain": "cepal.org",
@@ -109780,7 +110342,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 181
+   "article_count": 183
   },
   {
    "domain": "agriculteca.com",
@@ -111773,6 +112335,14 @@
    "type": "secondary",
    "kind": "desconocido",
    "article_count": 1
+  },
+  {
+   "domain": "dossierdeprensa.mx",
+   "name": "Dossier de Prensa MX",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
   }
  ],
  "topics": [
@@ -112011,7 +112581,7 @@
     "agv-ddbb07fd",
     "agv-8504a4fc"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "ia-agricola",
@@ -112241,14 +112811,111 @@
     "agv-00fe1358",
     "agv-3c0f50bf"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
+  },
+  {
+   "id": "sanidad",
+   "label": "Sanidad animal y vegetal",
+   "score": 82,
+   "mentions": 78,
+   "recent": 18,
+   "prior": 48,
+   "direction": "estable",
+   "source_kinds": [
+    "medio",
+    "medio_especializado",
+    "investigacion",
+    "gobierno"
+   ],
+   "primary_sources": 4,
+   "item_ids": [
+    "agv-4b5e0956",
+    "agv-3b528108",
+    "agv-66097959",
+    "agv-50a305d8",
+    "agv-2d462b42",
+    "agv-b9b18216",
+    "agv-21782c66",
+    "agv-6d9267bb",
+    "agv-4279f808",
+    "agv-b3ba7ccb",
+    "agv-4bc65a5d",
+    "agv-2c3800be",
+    "agv-c0320e1e",
+    "agv-ce69cdbb",
+    "agv-256a6a49",
+    "agv-a8b1291c",
+    "agv-166653a2",
+    "agv-13d3f4c2",
+    "agv-f52a0457",
+    "agv-2160f661",
+    "agv-46a14059",
+    "agv-743323d5",
+    "agv-2e6f2f66",
+    "agv-5015f95d",
+    "agv-07b32b7d",
+    "agv-919177b6",
+    "agv-6c77c560",
+    "agv-b9f24367",
+    "agv-baf03a7f",
+    "agv-eb2f1aef",
+    "agv-e48e8299",
+    "agv-4b717c73",
+    "agv-3ff27a2b",
+    "agv-d2587ac1",
+    "agv-795c88ce",
+    "agv-c4a75c13",
+    "agv-66269911",
+    "agv-e0663d1e",
+    "agv-299bc5e7",
+    "agv-60be47d1",
+    "agv-5094dc21",
+    "agv-715f8c21",
+    "agv-ce5a12fc",
+    "agv-f11eb445",
+    "agv-5907af3f",
+    "agv-aa5753fd",
+    "agv-e9b76068",
+    "agv-d2b90793",
+    "agv-4f024a08",
+    "agv-6d4a1f01",
+    "agv-ed6a65d3",
+    "agv-7648cf5e",
+    "agv-270c7283",
+    "agv-235e3028",
+    "agv-4c84801f",
+    "agv-cb2a7392",
+    "agv-97cd06c1",
+    "agv-5404639b",
+    "agv-ab5293e8",
+    "agv-bd103c93",
+    "agv-9c72ddda",
+    "agv-f956f1ff",
+    "agv-484feef5",
+    "agv-9372410d",
+    "agv-8f0cef8d",
+    "agv-d439f236",
+    "agv-6c37c1e5",
+    "agv-f1042f56",
+    "agv-6cc37d1d",
+    "agv-1b17c10f",
+    "agv-052fb66d",
+    "agv-69981648",
+    "agv-893d743e",
+    "agv-33614b6b",
+    "agv-5e2e109c",
+    "agv-8ad61a24",
+    "agv-2133c6e4",
+    "agv-9fe7e8ed"
+   ],
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "riego-inteligente",
    "label": "Riego y agua",
    "score": 81,
-   "mentions": 180,
-   "recent": 43,
+   "mentions": 182,
+   "recent": 45,
    "prior": 125,
    "direction": "estable",
    "source_kinds": [
@@ -112438,105 +113105,11 @@
     "agv-000c3719",
     "agv-27c2dfdc",
     "agv-00fe1358",
-    "agv-e69fff7d"
+    "agv-e69fff7d",
+    "agv-b7b9ac2c",
+    "agv-db68be36"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
-  },
-  {
-   "id": "sanidad",
-   "label": "Sanidad animal y vegetal",
-   "score": 81,
-   "mentions": 77,
-   "recent": 17,
-   "prior": 48,
-   "direction": "estable",
-   "source_kinds": [
-    "medio",
-    "medio_especializado",
-    "investigacion",
-    "gobierno"
-   ],
-   "primary_sources": 4,
-   "item_ids": [
-    "agv-4b5e0956",
-    "agv-3b528108",
-    "agv-66097959",
-    "agv-50a305d8",
-    "agv-2d462b42",
-    "agv-b9b18216",
-    "agv-21782c66",
-    "agv-6d9267bb",
-    "agv-4279f808",
-    "agv-b3ba7ccb",
-    "agv-4bc65a5d",
-    "agv-2c3800be",
-    "agv-c0320e1e",
-    "agv-ce69cdbb",
-    "agv-256a6a49",
-    "agv-a8b1291c",
-    "agv-166653a2",
-    "agv-13d3f4c2",
-    "agv-f52a0457",
-    "agv-2160f661",
-    "agv-46a14059",
-    "agv-743323d5",
-    "agv-2e6f2f66",
-    "agv-5015f95d",
-    "agv-07b32b7d",
-    "agv-919177b6",
-    "agv-6c77c560",
-    "agv-b9f24367",
-    "agv-baf03a7f",
-    "agv-eb2f1aef",
-    "agv-e48e8299",
-    "agv-4b717c73",
-    "agv-3ff27a2b",
-    "agv-d2587ac1",
-    "agv-795c88ce",
-    "agv-c4a75c13",
-    "agv-66269911",
-    "agv-e0663d1e",
-    "agv-299bc5e7",
-    "agv-60be47d1",
-    "agv-5094dc21",
-    "agv-715f8c21",
-    "agv-ce5a12fc",
-    "agv-f11eb445",
-    "agv-5907af3f",
-    "agv-aa5753fd",
-    "agv-e9b76068",
-    "agv-d2b90793",
-    "agv-4f024a08",
-    "agv-6d4a1f01",
-    "agv-ed6a65d3",
-    "agv-7648cf5e",
-    "agv-270c7283",
-    "agv-235e3028",
-    "agv-4c84801f",
-    "agv-cb2a7392",
-    "agv-97cd06c1",
-    "agv-5404639b",
-    "agv-ab5293e8",
-    "agv-bd103c93",
-    "agv-9c72ddda",
-    "agv-f956f1ff",
-    "agv-484feef5",
-    "agv-9372410d",
-    "agv-8f0cef8d",
-    "agv-d439f236",
-    "agv-6c37c1e5",
-    "agv-f1042f56",
-    "agv-6cc37d1d",
-    "agv-1b17c10f",
-    "agv-052fb66d",
-    "agv-69981648",
-    "agv-893d743e",
-    "agv-33614b6b",
-    "agv-5e2e109c",
-    "agv-8ad61a24",
-    "agv-2133c6e4"
-   ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "fertilizantes",
@@ -112614,14 +113187,14 @@
     "agv-43eb8bef",
     "agv-82e0a611"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "agricultura-digital",
    "label": "Agricultura digital y datos",
    "score": 81,
-   "mentions": 232,
-   "recent": 57,
+   "mentions": 233,
+   "recent": 58,
    "prior": 162,
    "direction": "estable",
    "source_kinds": [
@@ -112866,16 +113439,17 @@
     "agv-96ca1e46",
     "agv-00fe1358",
     "agv-3c0f50bf",
-    "agv-e575348e"
+    "agv-e575348e",
+    "agv-db68be36"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "inversion-agtech",
    "label": "Inversión AgTech",
    "score": 80,
-   "mentions": 147,
-   "recent": 30,
+   "mentions": 149,
+   "recent": 32,
    "prior": 106,
    "direction": "bajando",
    "source_kinds": [
@@ -113032,18 +113606,20 @@
     "agv-00fe1358",
     "agv-317a2783",
     "agv-3c0f50bf",
-    "agv-e575348e"
+    "agv-e575348e",
+    "agv-3a4c2e04",
+    "agv-db68be36"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "biotecnologia",
    "label": "Biotecnología y semillas",
    "score": 80,
-   "mentions": 114,
-   "recent": 23,
+   "mentions": 116,
+   "recent": 25,
    "prior": 80,
-   "direction": "bajando",
+   "direction": "estable",
    "source_kinds": [
     "investigacion",
     "medio_especializado",
@@ -113166,9 +113742,11 @@
     "agv-00fe1358",
     "agv-317a2783",
     "agv-3c0f50bf",
-    "agv-e575348e"
+    "agv-e575348e",
+    "agv-3a4c2e04",
+    "agv-db68be36"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "maiz",
@@ -113339,14 +113917,14 @@
     "agv-05dc6a6c",
     "agv-3c0f50bf"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "robotica",
    "label": "Robótica agrícola",
    "score": 75,
-   "mentions": 137,
-   "recent": 42,
+   "mentions": 138,
+   "recent": 43,
    "prior": 91,
    "direction": "creciendo",
    "source_kinds": [
@@ -113492,16 +114070,17 @@
     "agv-0603014c",
     "agv-5af61025",
     "agv-e8956153",
-    "agv-00fe1358"
+    "agv-00fe1358",
+    "agv-db68be36"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "comercio-tmec",
    "label": "Comercio y T-MEC",
-   "score": 68,
-   "mentions": 79,
-   "recent": 20,
+   "score": 69,
+   "mentions": 80,
+   "recent": 21,
    "prior": 53,
    "direction": "estable",
    "source_kinds": [
@@ -113589,9 +114168,10 @@
     "agv-82e0a611",
     "agv-7572518e",
     "agv-7d2eb951",
-    "agv-b0062c35"
+    "agv-b0062c35",
+    "agv-9fe7e8ed"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   },
   {
    "id": "precios-alimentos",
@@ -113611,7 +114191,7 @@
     "agv-52a0be98",
     "agv-943d446b"
    ],
-   "computed_at": "2026-12-11T13:28:28.213Z"
+   "computed_at": "2026-12-12T05:39:11.379Z"
   }
  ],
  "companies": [
@@ -114981,7 +115561,8 @@
     "agv-96ca1e46",
     "agv-00fe1358",
     "agv-3c0f50bf",
-    "agv-e575348e"
+    "agv-e575348e",
+    "agv-db68be36"
    ]
   },
   {
@@ -115169,7 +115750,8 @@
     "agv-00fe1358",
     "agv-317a2783",
     "agv-3c0f50bf",
-    "agv-e575348e"
+    "agv-e575348e",
+    "agv-db68be36"
    ]
   },
   {
@@ -115312,7 +115894,8 @@
     "agv-0603014c",
     "agv-5af61025",
     "agv-e8956153",
-    "agv-00fe1358"
+    "agv-00fe1358",
+    "agv-db68be36"
    ]
   },
   {
@@ -115418,7 +116001,9 @@
     "agv-00fe1358",
     "agv-317a2783",
     "agv-3c0f50bf",
-    "agv-e575348e"
+    "agv-e575348e",
+    "agv-3a4c2e04",
+    "agv-db68be36"
    ]
   },
   {
@@ -116032,7 +116617,8 @@
     "agv-9372410d",
     "agv-444ffc72",
     "agv-348d1043",
-    "agv-fddb13fa"
+    "agv-fddb13fa",
+    "agv-3a4c2e04"
    ]
   },
   {
@@ -116064,7 +116650,8 @@
     "agv-ff790ec7",
     "agv-9cf5dd9d",
     "agv-d3588ae0",
-    "agv-bfbb3f08"
+    "agv-bfbb3f08",
+    "agv-9fe7e8ed"
    ]
   },
   {
@@ -116632,7 +117219,9 @@
     "agv-c329a376",
     "agv-decb51d2",
     "agv-e69fff7d",
-    "agv-128a633c"
+    "agv-128a633c",
+    "agv-b7b9ac2c",
+    "agv-9fe7e8ed"
    ]
   },
   {
@@ -117034,7 +117623,10 @@
     "agv-00fe1358",
     "agv-317a2783",
     "agv-3c0f50bf",
-    "agv-e575348e"
+    "agv-e575348e",
+    "agv-3a4c2e04",
+    "agv-db68be36",
+    "agv-7ea7e92b"
    ]
   },
   {
@@ -117378,7 +117970,9 @@
     "agv-8504a4fc",
     "agv-f6fc1443",
     "agv-decb51d2",
-    "agv-e69fff7d"
+    "agv-e69fff7d",
+    "agv-b7b9ac2c",
+    "agv-9fe7e8ed"
    ]
   },
   {
@@ -121906,15 +122500,25 @@
    "id": "summary-2026-12-11T13:28:28.213Z",
    "type": "summary",
    "at": "2026-12-11T13:28:35.610Z"
+  },
+  {
+   "id": "daily-2026-12-12T05:39:11.379Z",
+   "type": "daily",
+   "at": "2026-12-12T05:40:49.387Z",
+   "added": 5,
+   "skipped": 397,
+   "feeds_ok": 18,
+   "feeds_failed": 2,
+   "duplicates": 93
   }
  ],
  "meta": {
   "schema_version": 1,
   "created_at": "2026-09-19T15:08:14.372Z",
-  "updated_at": "2026-12-11T13:28:35.611Z",
+  "updated_at": "2026-12-12T05:40:49.387Z",
   "counts": {
-   "articles": 1007,
-   "sources": 262,
+   "articles": 1012,
+   "sources": 263,
    "topics": 12,
    "trends": 12,
    "companies": 111,
@@ -121928,7 +122532,7 @@
    "saved_articles": 0,
    "newsletter_issues": 12,
    "social_posts": 0,
-   "runs": 260
+   "runs": 261
   }
  }
 }
