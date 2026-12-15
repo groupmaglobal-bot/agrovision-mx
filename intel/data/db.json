@@ -115134,7 +115134,7 @@
     "agv-ddbb07fd",
     "agv-8504a4fc"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "ia-agricola",
@@ -115368,7 +115368,7 @@
     "agv-f21b0a0a",
     "agv-052e4e7b"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "riego-inteligente",
@@ -115576,7 +115576,7 @@
     "agv-4eb26ef4",
     "agv-a4908e9f"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "sanidad",
@@ -115674,7 +115674,7 @@
     "agv-9fe7e8ed",
     "agv-f1444cba"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "fertilizantes",
@@ -115752,7 +115752,7 @@
     "agv-43eb8bef",
     "agv-82e0a611"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "inversion-agtech",
@@ -115923,7 +115923,7 @@
     "agv-91893df2",
     "agv-0d939b1b"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "biotecnologia",
@@ -116061,7 +116061,7 @@
     "agv-b2ce28aa",
     "agv-91893df2"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "agricultura-digital",
@@ -116318,7 +116318,7 @@
     "agv-5b1d8385",
     "agv-f1444cba"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "maiz",
@@ -116493,7 +116493,7 @@
     "agv-91893df2",
     "agv-a4908e9f"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "robotica",
@@ -116651,7 +116651,7 @@
     "agv-3bbb0e11",
     "agv-052e4e7b"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "comercio-tmec",
@@ -116750,7 +116750,7 @@
     "agv-9fe7e8ed",
     "agv-482b6eb3"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   },
   {
    "id": "precios-alimentos",
@@ -116770,7 +116770,7 @@
     "agv-52a0be98",
     "agv-943d446b"
    ],
-   "computed_at": "2026-12-15T13:36:01.801Z"
+   "computed_at": "2026-12-15T18:06:23.278Z"
   }
  ],
  "companies": [
@@ -125245,12 +125245,17 @@
     "sanidad",
     "fertilizantes"
    ]
+  },
+  {
+   "id": "summary-2026-12-15T18:06:23.278Z",
+   "type": "summary",
+   "at": "2026-12-15T18:06:33.388Z"
   }
  ],
  "meta": {
   "schema_version": 1,
   "created_at": "2026-09-19T15:08:14.372Z",
-  "updated_at": "2026-12-15T13:36:11.314Z",
+  "updated_at": "2026-12-15T18:06:33.388Z",
   "counts": {
    "articles": 1035,
    "sources": 271,
@@ -125267,7 +125272,7 @@
    "saved_articles": 0,
    "newsletter_issues": 13,
    "social_posts": 0,
-   "runs": 272
+   "runs": 273
   }
  }
 }
