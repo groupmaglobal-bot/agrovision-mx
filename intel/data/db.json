@@ -85407,7 +85407,13 @@
    "companies": [],
    "content": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
    "metrics": [],
-   "corroborating_sources": [],
+   "corroborating_sources": [
+    {
+     "name": "La Crónica de Hoy",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSmFReFdFcWlZdHpYSkRUak5ZNVNzQXEyS0M4SVdQVkoyR3RpMUtRcWgyemtTXzFHbXIyMDRQRVZ3TU1OdHFnRHJxVmE4aW9uR2xEV2dsVkxIZ19vcnNwdTQtVnh4V0F1YmlIMWc0U0NicFNLSUJ0QXJ6elc0bXZRZThRMmMtc0ppakJBdk5yeDhEOVJMTnhiQlA1V1BkQnFCRkNnOTNzblVOcC1rN2dkZm1oYy1BeVp5YW40dDJQTFo2Um1GNDNmUXlXdUlxejR4TFhwN0NTVzhxRjJQajBzMXBVZHVnTlVkbGZQcXZuUkFGaGcybWUw?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "via": "duplicado"
+    }
+   ],
    "contradictions": null,
    "verification_notes": "",
    "verified_by_fetch": true,
@@ -85455,12 +85461,11 @@
     "source_role": "fuente secundaria",
     "corroborations": [
      {
-      "name": "Tecnoempresa",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWlGQW9ucmhIMjZMdDRodE1FWnREdURrbkdERzhvOEZUdDd4Y1pBT0VRWXhWUzFUam5SOGVibC1kY2w0NXJuVS1XUXAzOFJQdHl3ZThZOFpST3hBMUFpQUtJS01vemlyb1pOTGJ4OXM4SmptNG85UXZkc3ZiblBDdA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "name": "La Crónica de Hoy",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSmFReFdFcWlZdHpYSkRUak5ZNVNzQXEyS0M4SVdQVkoyR3RpMUtRcWgyemtTXzFHbXIyMDRQRVZ3TU1OdHFnRHJxVmE4aW9uR2xEV2dsVkxIZ19vcnNwdTQtVnh4V0F1YmlIMWc0U0NicFNLSUJ0QXJ6elc0bXZRZThRMmMtc0ppakJBdk5yeDhEOVJMTnhiQlA1V1BkQnFCRkNnOTNzblVOcC1rN2dkZm1oYy1BeVp5YW40dDJQTFo2Um1GNDNmUXlXdUlxejR4TFhwN0NTVzhxRjJQajBzMXBVZHVnTlVkbGZQcXZuUkFGaGcybWUw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "tier": 0,
       "type": "secondary",
-      "via": "relacionado",
-      "item_id": "agv-10c8c134"
+      "via": "analista"
      }
     ],
     "warnings": []
@@ -108678,13 +108683,24 @@
     "MEXICO": 1
    },
    "duplicate_of": null,
-   "related_ids": [],
+   "related_ids": [
+    "agv-11345f59"
+   ],
    "verification": {
     "evidence": "MEDIO",
     "computed_evidence": "MEDIO",
     "status": "VERIFICADO",
     "source_role": "fuente secundaria",
-    "corroborations": [],
+    "corroborations": [
+     {
+      "name": "Debate",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRFZNTVU2dUhIVmJoZURBbEpBMEVHRXYwN293MzI4TUpCejBqaEstUTh0Y18xcGhWRlZVLWdJNVhsV0FodmNNZDNmcUh6VWEtbDkxRVZzQU80TG5KalpWb0E0ek9QTE1JYm1STWhqak9rbDRTYzBONTVlb0pPTXRrYUNudWV3RVNKVk1CNWt1UTY2QVNHVV8zbm4xUklIQmhNWFQ0Wk5uLXNhN2R3Uk5mQkpKYmdFUWdibVJUVnhIN00zajNjS2g0RXdB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-11345f59"
+     }
+    ],
     "warnings": []
    },
    "evidence": "MEDIO",
@@ -110340,7 +110356,8 @@
    "duplicate_of": null,
    "related_ids": [
     "agv-17157d1e",
-    "agv-dff96c9b"
+    "agv-dff96c9b",
+    "agv-4eb26ef4"
    ],
    "verification": {
     "evidence": "MEDIO",
@@ -110773,7 +110790,8 @@
    },
    "duplicate_of": null,
    "related_ids": [
-    "agv-daca3d1d"
+    "agv-daca3d1d",
+    "agv-4eb26ef4"
    ],
    "verification": {
     "evidence": "MEDIO",
@@ -111469,6 +111487,1245 @@
    ],
    "suggested_content": [],
    "interview_ideas": []
+  },
+  {
+   "id": "agv-5b1d8385",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "googlenews",
+   "title_original": "Agrow Analytics, la startup malagueña que utiliza la IA para combatir la sequía desde la agricultura",
+   "title_agrovision": "",
+   "source_name": "El Español",
+   "source_domain": "elespanol.com",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNWd6VzNSTDd6d1JrbUZOZDVSdUlCVTl1ek1VaWhWNnJiV0tSQzNfUm1OS0NGYUxicVZkQkEzOHJRYnNsNll3SVNJa2h6U29mSkdDakZUd3FqRzZYSUxTamc2dzh4R0k5VlFPc29tNHRjVU5CN09rSkE0RDRJSUYybjhfand5NmdaYzNST0kwc0pQNkR3N3lMOV9MYTJMNkZmZFY5ZXRnRkFBYXNjSVFOclFTdnNtVTFSWU5HVjhuR09qbzJyM0RlQmpsMXlSWDI0WUREekh2Y1BfNGZXMklRM2FiLTlzYU1Cd0Vz0gHwAUFVX3lxTE9mQnQ0VEJhQkZWQW8tYjN5RVVOZTRfeGRPWWVyZEZCOGRacnJkSmlvS1pxWW1SLU1BZGFZS3ZYYmI5NkFqbkdmeG5NWU43OS00T2lQQUIyNlpiTENpeTVWdWRlcEFCbjhURDY2cE4zeDFET012YlFoMUZjekQ1bGdiYUl6ZllkRE9sT3hFV196NWcxSEd5eGxvdDBON3M5VW5iZnp2dWI3YUZYR09MdWozNFdxU0Z3MmJpMDFnRVZvano4VTY4Y2ZGaW1sYnJSQ202elNweUJVWlZja0w0V3V4amE4VGVVaHZudnJtam9YNg?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "canonical_url": "https://news.google.com/rss/articles/cbmi6wfbvv95cuxpnwd6vznstdd6d1jrbuzozdvsdulcvtl1ek1vawhwnnjiv0tsqznfum1os0ngyuxicvzkqkezohjrynnsnll3svnja2h6u29mskddakzud3fqrzzysuxtamc2dzh4r0k5vlfpc29tnhrjvu5cn09rske0rdrjsuyybjhfand5nmdayznst0kwc0pqnkr3n3lmov9mytjmnkzmzfy5zxrnrkfbyxnjsvfoclftdnntvtfswu5hvjhur09qbzjym0rlqmpsmxlswdi0wureekh2y1bfngzxmklrm2filtlzyu1cd0vz0ghwaufvx3lxte9mqnq0vejhqkzwqw8tyjn5rvvoztrfegrpwwvyzezcogracnjksmlvs1pxww1slu1bzgfzs3zyymi5nkfqbkdmeg5nwu43os00t2lqquiynlpitenpetvwdwrlcefcbjhurdy2ce4zedfet012ylfomuzjekq1bgdiyul6zllkre9st3hfv196nwcxsed5egxvddbon3m5vw5iznp2dwi3yuzyr09mdwoznfdxu0z3mmjpmdfnrvzvano4vty4y2zgaw1synjsq202elnweujvwlzja0w0v3v4ame4vgvvahzudnjtam9yng?oc=5&hl=en-us&gl=us&ceid=us:en",
+   "published_at": "2026-12-14",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Inteligencia Artificial",
+   "technologies": [
+    "Inteligencia Artificial",
+    "Datos"
+   ],
+   "companies": [],
+   "content": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 0.8,
+    "BUSINESS": 0.16666666666666666,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 60,
+    "priority": 60,
+    "base": 40,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 16,
+     "business": 3.3,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "aplicacion_practica": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 60,
+   "priority": 60,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?",
+    "Startup que debes conocer"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-2b9cbdb0",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "googlenews",
+   "title_original": "De un mes a seis días de trabajo: ¿Qué resultados presenta DJI Agriculture por el uso de drones en el campo mexicano?",
+   "title_agrovision": "",
+   "source_name": "La Crónica de Hoy",
+   "source_domain": "cronica.com.mx",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSmFReFdFcWlZdHpYSkRUak5ZNVNzQXEyS0M4SVdQVkoyR3RpMUtRcWgyemtTXzFHbXIyMDRQRVZ3TU1OdHFnRHJxVmE4aW9uR2xEV2dsVkxIZ19vcnNwdTQtVnh4V0F1YmlIMWc0U0NicFNLSUJ0QXJ6elc0bXZRZThRMmMtc0ppakJBdk5yeDhEOVJMTnhiQlA1V1BkQnFCRkNnOTNzblVOcC1rN2dkZm1oYy1BeVp5YW40dDJQTFo2Um1GNDNmUXlXdUlxejR4TFhwN0NTVzhxRjJQajBzMXBVZHVnTlVkbGZQcXZuUkFGaGcybWUw?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "canonical_url": "https://news.google.com/rss/articles/cbmi9wfbvv95cuxosmfrefdfcwlzdhpyskruak5znvnzqxeys0m4svdqvkoyr3rpmutrcwgyemttxzfhbxiymdrqrvz3tu1odhfnrhjxvme4aw9ur2xev2dsvkxiz19vcnnwdtqtvnh4v0f1ymlimwc0u0nicfnlsuj0qxj6elc0bxzrzthrmmmtc0ppakjbdk5yedheovjmtnhiqla1v1bkqnfcrknnotnzblvocc1rn2dkzm1oyy1bevp5yw40ddjqtfo2um1gndnmuxlxdulxejr4tfhwn0ntvzhxrjjqajbzmxbvzhvntlvkbgzqcxzuukfgagcybwuw?oc=5&hl=en-us&gl=us&ceid=us:en",
+   "published_at": "2026-12-15",
+   "country": "México",
+   "mx_state": "Nacional",
+   "category": "TECH",
+   "subcategory": "Drones",
+   "technologies": [
+    "Drones"
+   ],
+   "companies": [],
+   "content": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "MEXICO"
+   ],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 0.4,
+    "BUSINESS": 0,
+    "MEXICO": 0.6666666666666666
+   },
+   "duplicate_of": "agv-6e2a9a7f",
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 30,
+    "priority": 30,
+    "base": 40,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 8,
+     "business": 0,
+     "mexico": 12,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "innovacion_concreta": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {
+     "duplicado": -30
+    }
+   },
+   "score": 30,
+   "priority": 30,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-4eb26ef4",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "googlenews",
+   "title_original": "Aguascalientes, el primer estado en contar con un distrito de riego tecnificado por completo",
+   "title_agrovision": "",
+   "source_name": "DESDElared",
+   "source_domain": "desdelared.com.mx",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaGo5TUJialpZUVZZRWVYNlRFWU5aSDNYc2hJN0NJRXhLN1RzeVUyODBaRXljYlJ3NjBOR1djS3RfY2ZlUmMybk5VN2FCUThfanQyNnMyU2tFcTAyeTVOb3hEczVZVExWVEtBMmRQUnBJTkxhUm5abWQzZW1tbnowWGNfZFhib2swT1lhbllZb091eFE2NHNJMlh3cmhqd09nc0JTQUdpZ0dKa3VfU1phX0N5MHEtZ1N4RWZJX1h5blc3N0w5SkdGU005U2VObHUwYnduMFpkY2dldWlZeHR5dUF3TVZ6VGpINUNN?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "canonical_url": "https://news.google.com/rss/articles/cbmi6wfbvv95cuxoago5tujialpzuvzzrwvynlrfwu5asdnyc2hjn0njrxhln1rzevuyodbarxljylj3njbor1djs3rfy2zlummybk5vn2fcuthfanqynnmyu2tfctayetvob3heczvzvexwvetbmmrqunbjtkxhum5abwqzzw1tbnowwgnfzfhib2swt1lhbllzb091efe2nhnjmlh3cmhqd09nc0jtqudpz0dka3vfu1phx0n5mhetz1n4rwzjx1h5blc3n0w5skdgu005u2vobhuwyndumfpky2dldwlzehr5duf3tvz6vgpinunn?oc=5&hl=en-us&gl=us&ceid=us:en",
+   "published_at": "2026-12-14",
+   "country": "México",
+   "mx_state": "Aguascalientes",
+   "category": "MEXICO",
+   "subcategory": "Aguascalientes",
+   "technologies": [],
+   "companies": [],
+   "content": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 0,
+    "BUSINESS": 0,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-daca3d1d",
+    "agv-dff96c9b"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "NW Noticias",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVGpHNl9PbWdqS0xzbmVaTHM5UmVxQ3JNajFLRDJPTElfNDJxUjFJbktPaGF3Ry1NSkNYZl83RU94RWdfbVFnaVoydUZqbzZPc3BHMThabktXU19vLWJQenBybjlOV25iT3Ytekk2b0IyU29KUTE3amZEWVpPcmthOGFEV01EaDIwM08xeVV6YllIUGZrMFk3blhjN0JXalNCbEJTWWlaNUlHSVNkaXVsWXVDMVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-daca3d1d"
+     }
+    ],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 35,
+    "priority": 35,
+    "base": 35,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 0,
+     "business": 0,
+     "mexico": 15,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {},
+    "penalties": {}
+   },
+   "score": 35,
+   "priority": 35,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": [
+    "Voz local: productor(a) u organización de Aguascalientes sobre cómo les afecta este tema."
+   ]
+  },
+  {
+   "id": "agv-a17b6cf7",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "googlenews",
+   "title_original": "AGRICULTURA da a conocer el plan de siembras del año agrícola 2026-2027 para el valle de Mexicali",
+   "title_agrovision": "",
+   "source_name": "Hoja de Ruta Digital",
+   "source_domain": "hojaderutadigital.mx",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMTQ3TUQtb2I4aktiWnBTYzBnOGo1alZKWjRKNW9uVU5tSG93dHVYYUxOVUlkVlgtYTJaZlZBbmxXSHk2dC01eHdFQ1paTkkwWXBSTkFNbW9YMUJiZjU2UlFVYlZvZ2QybmdTbWczMEJmVzUzTkRLQU5STWJvTWM5SHdMM1NDbm9LbzRia3hHeUltcEZ4eHYydlNhUzh4N1d1TzVEV2dXVnBzMWNBMEV1V0Qzbklqcmk3SHVXYzFHQjBRVnY3VGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "canonical_url": "https://news.google.com/rss/articles/cbmixgfbvv95cuxomtq3tuqtb2i4aktiwnbtyzbnogo1alzkwjrknw9uvu5tsg93dhvyyuxovulkvlgtytjazlzbbmxxshk2dc01ehdfq1patkkwwxbstkfnbw9ymujizju2ulfvylzvz2qybmdtbwczmejmvzuztkrlqu5stwjvtwm5shdmm1ndbm9lbzria3hheultcez4ehyydlnhuzh4n1d1tzvev2dxvnbzmwnbmev1v0qzbklqcmk3shvxyzfhqjbrvny3vgc?oc=5&hl=en-us&gl=us&ceid=us:en",
+   "published_at": "2026-12-14",
+   "country": "México",
+   "mx_state": "Baja California",
+   "category": "MEXICO",
+   "subcategory": "Baja California",
+   "technologies": [],
+   "companies": [],
+   "content": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 0,
+    "BUSINESS": 0,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-a4908e9f"
+   ],
+   "verification": {
+    "evidence": "ALTO",
+    "computed_evidence": "ALTO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "Imagen Agropecuaria",
+      "url": "https://imagenagropecuaria.com/2026/trigo-ocupara-la-mitad-de-superficie-sembrada-en-el-valle-de-mexicali-para-el-otono-invierno-2026-2027/",
+      "tier": 2,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-a4908e9f"
+     }
+    ],
+    "warnings": []
+   },
+   "evidence": "ALTO",
+   "scoring": {
+    "score": 35,
+    "priority": 35,
+    "base": 35,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 0,
+     "business": 0,
+     "mexico": 15,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {},
+    "penalties": {}
+   },
+   "score": 35,
+   "priority": 35,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": [
+    "Voz local: productor(a) u organización de Baja California sobre cómo les afecta este tema."
+   ]
+  },
+  {
+   "id": "agv-11345f59",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "googlenews",
+   "title_original": "Sader analiza alternativas de semilla de algodón para 8,000 hectáreas en Mexicali",
+   "title_agrovision": "",
+   "source_name": "Debate",
+   "source_domain": "debate.com.mx",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRFZNTVU2dUhIVmJoZURBbEpBMEVHRXYwN293MzI4TUpCejBqaEstUTh0Y18xcGhWRlZVLWdJNVhsV0FodmNNZDNmcUh6VWEtbDkxRVZzQU80TG5KalpWb0E0ek9QTE1JYm1STWhqak9rbDRTYzBONTVlb0pPTXRrYUNudWV3RVNKVk1CNWt1UTY2QVNHVV8zbm4xUklIQmhNWFQ0Wk5uLXNhN2R3Uk5mQkpKYmdFUWdibVJUVnhIN00zajNjS2g0RXdB?oc=5&hl=en-US&gl=US&ceid=US:en",
+   "canonical_url": "https://news.google.com/rss/articles/cbmiygfbvv95cuxqrfzntvu2duhivmjozurbbepbmevhrxywn293mzi4tupcejbqaestuth0y18xcghwrlzvlwdjnvhsv0fodmnnzdnmcuh6vwetbdkxrvzzqu80tg5kalpwb0e0ek9qte1jym1stwhqak9rbdrtyzbontvlb0pptxrryunudwv3rvnkvk1cnwt1uty2qvnhvv8zbm4xukliqmhnwfq0wk5ulxnhn2r3uk5mqkpkymdfuwdibvjuvnhin00zajnjs2g0rxdb?oc=5&hl=en-us&gl=us&ceid=us:en",
+   "published_at": "2026-12-14",
+   "country": "México",
+   "mx_state": "Baja California",
+   "category": "MEXICO",
+   "subcategory": "Baja California",
+   "technologies": [],
+   "companies": [],
+   "content": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.16666666666666666,
+    "TECH": 0,
+    "BUSINESS": 0.16666666666666666,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-c329a376"
+   ],
+   "verification": {
+    "evidence": "ALTO",
+    "computed_evidence": "ALTO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "Imagen Agropecuaria",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNjlKaWVzZU80OE5sVnVrZFMwZ0RmOThpUHhsN01QNzhBM0hvdHRhM2pNTDJ6STNsajNuY0pNWUo0RU1OVHFBUkVBb0ZIX3cwenI0US1KbHdnWE9xS2RjdFlxSU56RTNIV01NN1hSR1Y4MjljNkprWkpkakszd2hINGNyc1ktU28wVGR0dU5JMndYd0RQUUtKMHZNS3AwMm5HcEFnbW51YVhnWGhHOHZZdzhMOUtyWjUwTV80Z1ZhRVFDd0psY25EemQ2bk1ZTk5MbXJ5U1ln?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 2,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-c329a376"
+     }
+    ],
+    "warnings": []
+   },
+   "evidence": "ALTO",
+   "scoring": {
+    "score": 35,
+    "priority": 35,
+    "base": 35,
+    "breakdown": {
+     "agro": 4.2,
+     "tech": 0,
+     "business": 3.3,
+     "mexico": 15,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {},
+    "penalties": {}
+   },
+   "score": 35,
+   "priority": 35,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": [
+    "Voz local: productor(a) u organización de Baja California sobre cómo les afecta este tema."
+   ]
+  },
+  {
+   "id": "agv-f21b0a0a",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "googlenews",
+   "title_original": "From AI microdramas to smarter farms: What China and Brazil can bring to global AI cooperation",
+   "title_agrovision": "",
+   "source_name": "Global Times",
+   "source_domain": "globaltimes.cn",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sUTRtemRyRWMtVTM2OExJUnJkM3N0cDMtbWJrQWFKQ1ZLT1E1MzkyaGlRd0FUdlN5UmxvcnZuWnp2RllRS3lwV2E0d2hiWFR6VElmQzl2U3A2ZWdoMVFfSnl3?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmiykfvx3lxte1sutrtemryrwmtvtm2oexjunjkm3n0cdmtbwjrqwfkq1zlt1e1mzkyaglrd0fudln5umxvcnzuwnp2rllrs3lwv2e0d2hiwfr6velmqzl2u3a2zwdomvffsnl3?oc=5",
+   "published_at": "2026-12-14",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Inteligencia Artificial",
+   "technologies": [
+    "Inteligencia Artificial"
+   ],
+   "companies": [],
+   "content": "From AI microdramas to smarter farms: What China and Brazil can bring to global AI cooperation &nbsp;&nbsp; Global Times",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 10,
+    "priority": 10,
+    "base": 40,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 10,
+   "priority": 10,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-91893df2",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "rss",
+   "title_original": "Gas fermentation gets an $80m boost as Unibio JV advances Saudi mega-plant",
+   "title_agrovision": "",
+   "source_name": "AgFunderNews",
+   "source_domain": "agfundernews.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://agfundernews.com/gas-fermentation-gets-an-80m-boost-as-unibio-jv-advances-saudi-mega-plant",
+   "canonical_url": "https://agfundernews.com/gas-fermentation-gets-an-80m-boost-as-unibio-jv-advances-saudi-mega-plant",
+   "published_at": "2026-12-14",
+   "country": "Global",
+   "mx_state": null,
+   "category": "BUSINESS",
+   "subcategory": "Inversión",
+   "technologies": [
+    "Biotecnología"
+   ],
+   "companies": [],
+   "content": "BioProtein has secured an $80m loan from the Saudi Industrial Development Fund to build the world’s largest single-cell protein plant.\nBioProtein—a joint venture between Danish gas fermentation firm Unibio and petrochemical giant Saudi Industrial Investment Group (SIIG)—has secured a SAR 300 million ($80 million) loan from state-backed industrial development lender Saudi Industrial Development Fund to build what it claims is the world’s largest single-cell protein plant in Saudi Arabia.\nThe plant—which will use the region’s abundant supply of natural gas as feedstock—will produce an initial 50,000 tons of protein annually with plans to increase capacity to over 300,000 tons in the coming years, reducing Saudi Arabia’s dependency on animal feed imports as food security moves up the agenda, said Unibio CEO David Henstrom in a LinkedIn post .\n“[This is] an excellent milestone and a strong endorsement of our project’s potential.”\nThe protein—brand name: Uniprotein—is approved for aquaculture in Saudi Arabia and for feed in the EU and has additional registrations globally.\nHenstrom, who spoke to AgFunderNews about the project earlier this year, noted that a gas allocation for the plant had been secured from the Saudi Ministry of Energy, with commercialization planned in 2028.\nAccording to Unibio, which first started working with SIIG in 2023 after securing a $70 million investment, the JV is 80% owned by SIIG and 20% by Unibio. The partners will jointly market and sell Uniprotein, targeting aquaculture markets in the Middle East and Asia and pet food customers in Europe.\nUnibio is one of a small but high-profile group of startups attempting to decouple food and feed production from agricultural land via gas fermentation, using gases instead of purified sugars to feed microbes that produce protein.\nWhile their fortunes have been mixed ( Novonutrients and Arkeon have called it quits and Calysta’s joint venture partner in China has pulled its funding ), Unibio’s tech has already been proven at an industrial scale at a plant in Russia developed by licensee Protelux and was just getting started as Russia invaded Ukraine in 2022. This prompted the firm to focus efforts on the Middle East, where growing interest in food security is driving demand for novel solutions.\nAs to why gas fermentation is potentially more efficient or sustainable than using sugary feedstocks, Henstrom explained in a recent interview: “Coming from Cargill, I was trained in sugar-based fermentation. With gas fermentation, we’re converting a non-edible abundant source of carbon into protein, and we’re not using any land [to grow corn or other sources of sugars for fermentation].\n“If you just look at the cost of carbon per ton of protein that you produce, it’s three times the cost to use glucose or dextrose vs methane. And then there isn’t the same risk of contamination [from unwanted microbes that feed on sugar]. This means you can run longer campaigns and run a continuous fermentation, which has its own set of benefits.”\n👉 Unibio has developed a patented vertical “U-Loop” bioreactor designed to maximize gas/liquid transfer in a continuous biomass fermentation process.\n👉 It is growing a non-GMO bacterium, a methanotroph (microorganism that metabolizes methane as its primary source of carbon and energy) that naturally produces a lot of protein. It grows it, harvests the whole biomass, centrifuges it, and dries it.\n👉 For inputs it needs methane, oxygen, nitrogen from an ammonia source, and some salts.\n👉According to Unibio CEO David Henstrom: “We think we have the most efficient reactor design for gas fermentation. One of the benefits of the design is that you can take advantage of the mass transfer [the movement of gases from the gas phase into the liquid phase], with the pressure that’s in a vertical system versus a horizontal system. That helps the bubbles stay in solution rather than accumulate, for example, at the top of a horizontal system. We expect to hit 8 kg/m3/hr in 2026 in terms of productivity of our microorganism.”\nExclusive: Calysta hires new CEO, seeks new capital as JV partner ends financial support\nGas fermentation startup Novonutrients calls it quits, seeks buyer for assets: ‘The technology’s potential remains unchanged’\nGas fermentation: the future of sustainable protein, or hot air? In conversation with Aerbio\nBreaking: Gas fermentation ‘protein from air’ startup Arkeon files for insolvency… ‘Every failure teaches us something new’\nGas fermentation co LanzaTech enters food arena: ‘We’ve developed a path to mass producing protein from CO2’",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 0.4,
+    "BUSINESS": 1,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 90,
+    "priority": 90,
+    "base": 70,
+    "breakdown": {
+     "agro": 25,
+     "tech": 8,
+     "business": 20,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "impacto_economico": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 90,
+   "priority": 90,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?",
+    "Startup que debes conocer",
+    "¿Quién está invirtiendo?",
+    "¿Cuánto cuesta?",
+    "El negocio detrás del campo"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-0d939b1b",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "rss",
+   "title_original": "Sweeteners emerge as flashpoint in US ultra-processed foods debate",
+   "title_agrovision": "",
+   "source_name": "AgFunderNews",
+   "source_domain": "agfundernews.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://agfundernews.com/sweeteners-emerge-as-flashpoint-in-us-ultra-processed-foods-debate",
+   "canonical_url": "https://agfundernews.com/sweeteners-emerge-as-flashpoint-in-us-ultra-processed-foods-debate",
+   "published_at": "2026-12-14",
+   "country": "Global",
+   "mx_state": null,
+   "category": "AGRO",
+   "subcategory": "Alimentos",
+   "technologies": [],
+   "companies": [],
+   "content": "A yogurt containing added sugar could qualify as “healthy” under the proposed definition, while replacing that sugar with stevia would automatically render it ultra-processed.\nPredictably, given the complexity—and arguably intractability—of the task, the US health department’s long-awaited “research definition ” of ultra-processed foods has already generated more heat than light.\nWhile some stakeholders say the 10-page document is a good starting point , others argue that it “ ushers in a slew of undefined terms” and “will be next to impossible to operationalize.”\nThe Department of Health and Human Services (HHS) does not explain how a finalized definition (which will follow a public comment period ) will inform public policy, food labeling, or procurement, and stresses that states—who have been busy developing their own definitions— should not rely on it.\nSo what does it mean in practice, and which aspects of it are generating the most debate?\nOne immediate bone of contention is sweeteners, as the proposed definition automatically classifies foods containing non-nutritive sweeteners as ultra-processed, whether the sweeteners in question are extracted from a plant, made in a fermentation tank, or produced by chemical synthesis.\nAs such, any product containing a high-intensity sweetener, whether it is considered “natural” (eg. stevia, monk fruit extract, sweet proteins such as brazzein, monellin, and thaumatin) or “artificial” (eg. aspartame, sucralose, saccharin) would be classified as ultra-processed.\nIn practice this means that a yogurt sweetened with a small amount of sugar could escape an ultra-processed classification if it meets FDA’s “healthy” criteria, whereas the same yogurt reformulated with brazzein to eliminate added sugar would be ultra-processed.\nBy contrast, bio-identical flavors, colors or other ingredients produced via precision fermentation may be considered as “natural food additives” under the proposed definition (although this is not spelled out) as long as they are “not sweet” and as such would not trigger an ultra-processed classification in a finished food.\nNon-nutritive sweeteners are therefore a “flashpoint in this draft,” Dr. Kantha Shelke , principal at food science and research firm Corvus Blue and senior lecturer, food safety regulations at Johns Hopkins University , tells AgFunderNews .\n“Making them automatic triggers will confuse consumers and punish the companies doing what public health has asked of them, which is cutting sugar. At best it will be an expensive distraction. At worst it sends the industry into a misguided round of reformulation.”\nFor firms such as Oregon-based Icon Foods —which supplies a range of sweeteners—the lack of nuance is profoundly frustrating, founder Thom King tells AgFunderNews .\n“Automatically classifying a food as ultra-processed because it contains steviol glycosides, monk fruit extract or sweet proteins such as thaumatin demonstrates a fundamental disconnect between food chemistry, nutritional science and the practical realities of food formulation.\n“These are chemically and physiologically distinct compounds. Lumping them into a single category based solely on their ability to impart sweetness with negligible caloric contribution is a scientifically questionable approach.”\nThe unintended consequence of this approach “could be the dismantling of decades of progress in sugar reduction and nutritional innovation,” he warns.\nThat is not to suggest that every non-nutritive sweetener is beyond scientific scrutiny, he cautions. “Quite the contrary. Each should be evaluated on its individual merits, including its chemistry, metabolism, toxicology, dose-response relationship and demonstrated impact on human health. We should also evaluate the nutritional composition of the finished food, its food matrix and its role in the broader diet.\n“We should be regulating demonstrated risk, not manufacturing fear around ingredient statements.”\nAs a food scientist, he adds, “I take exception to the wholesale demonization of non-nutritive sweeteners and sugar alcohols. These compounds have distinctly different chemistries, metabolic pathways and physiological effects. If a little stevia makes a nutrient-dense, high-protein yogurt more appealing to a child while reducing added sugar, where exactly is the nutritional crime? Context matters. Dosage matters.\n“The nutritional composition of the finished food is key, in my humble opinion. And let’s not forget that the healthiest school lunch on the planet has zero nutritional value if it ends up in the garbage can.”\nThe biggest problem, according to the Consumer Brands Association, which represents leading food manufacturers , is that the definition “does not consider what matters most: nutrients and overall diet.”\nThe Institute of Food Technologists meanwhile, notes that the definition—which categorizes foods as ultra-processed based on the presence of certified food colors, non nutritive sweeteners, chemical preservatives, or added ingredients that modify sweetness, flavor, or texture—conflates food processing and food formulation.\nAs chief science and technology officer Brendan Niemira, PhD, points out, “Conflating them risks oversimplifying a highly complex scientific issue and may obscure factors that are truly associated with health outcomes.”\nSimilarly, excluding products from the definition should they meet the criteria for “healthy” claims would “further entangle processing, formulation (ingredients), and nutrition rather than isolate them,” he argues.\n“If foods are categorized as ultra-processed only when they contain certain ingredients and fail to meet FDA healthy nutrient criteria, research would not indicate if observed associations are a result of processing, specific ingredients, or nutrient criteria.”\nNotably, the wording in the definition does not require an ingredient to be industrially manufactured, chemically modified, or synthetic to render a food containing it as ultra-processed. It instead focuses on an ingredient’s technical function in a finished food.\nThis means that startups developing clean-label emulsifiers, upcycled fibers or other naturally derived texturizers could find that their products confer exactly the same “ultra-processed” status on finished foods as the “artificial” ingredients they are designed to replace.\nConversely, a protein produced by a GM microbe could potentially be incorporated into a food that is not considered ultra-processed, while a sweetener extracted from a plant might automatically render a food ultra-processed.\nAs a result, says Niemira, “This approach would add confusion rather than clarity. A research definition should instead help separate these dimensions of risk, so that the effects of specific ingredients or processes could be untangled and causal relationships with diet-related noncommunicable diseases, if any, could be identified.”\nWith the bulk of the US food supply categorized as ultra-processed under this definition, the “broad and overly simplistic correlations associated with this complex, heterogeneous category offer little insight into the true mechanisms linked to diet-related noncommunicable diseases,” he claims.\nCrucially, the extent of processing, how a food is formulated for taste and appeal, and how nutritious it is are three distinctly different questions,” claims Shelke at Corvus Blue.\n“When a research definition folds in nutrition rules like FDA’s “healthy” standard, it further paralyzes scientists who simply cannot isolate the effect of a specific ingredient or process. It also erodes public trust in both food and government even more.”\nAnd language that says a food is ultra-processed if it “contains a chemical preservative (21 CFR 101.22(a)(5)) or an added ingredient with the physical or technical functional effects described in 21 CFR 170.3(o) that imparts sweetness, flavor, or texture to a food” is so broad that “by most estimates it would label about 60% of the food supply ultra-processed,” observes Shelke.\n“A category that broad will not help shoppers. It also misreads how food is made. It treats additives that keep food safe and stable the same as additives used to make food attractive. The calcium chloride that keeps canned beans firm* and the emulsifier that keeps oat milk from separating could end up in the same bucket as the dye in candy.”\nOne nutrition expert who asked to remain anonymous, adds: “You can see the RFK Jr, signature in there with the allowance for beef tallow and attempts to exempt dietary supplements. I have trouble taking this seriously because I cannot take him seriously. And a definition for researchers? That’s a joke. Researchers already use NOVA , which this document does not even mention directly.\n“Researchers need more granularity, specifically ways to parse precise mechanisms of action linked to specific ultra-processed attributes.”\n*Editor’s note: Canned beans containing firming agents could potentially escape an ultra-processed classification if they meet FDA’s criteria for “healthy” foods, although many products exceed the permitted sodium thresholds.\nAs the canned beans example illustrates, determining whether a given product meets the proposed definition is far from straightforward, potentially requiring a detailed assessment of the technical function of individual ingredients, whether they are necessary for food safety, and whether the finished product meets FDA’s criteria for “healthy” foods.\nAccording to the proposed research definition , an ultra-processed food means a processed food that:\n👉 Contains a certified color as defined in 21 CFR part 74 or a nonnutritive sweetener as defined in 21 CFR 170.3(o)(19).\n👉 Contains a chemical preservative (21 CFR 101.22(a)(5)) or an added ingredient with the physical or technical functional effects described in 21 CFR 170.3(o) that imparts sweetness, flavor, or texture to a food.\n👉 Is a whole food or a combination of whole foods, which may have been processed to alter particle-size, lower the moisture content, remove inedible or undesirable components or which may have been subjected to cleaning, refrigerating, freezing, heating (e.g., canning, baking), drying, juicing, leavening (e.g., baking soda, yeast), or fermentation. Foods otherwise meeting this description may contain added ingredients that are necessary to ensure food safety.\n👉 Is a single ingredient food. Foods otherwise meeting this description may contain added ingredients that are necessary to ensure food safety.\n👉 Natural food additives: HHS seeks comment on whether “natural herbs, seeds, spices, seasonings, blends, extracts, and flavorings” that “are not sweet” are acceptable.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 0,
+    "BUSINESS": 0.16666666666666666,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 45,
+    "priority": 45,
+    "base": 45,
+    "breakdown": {
+     "agro": 25,
+     "tech": 0,
+     "business": 3.3,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {},
+    "penalties": {}
+   },
+   "score": 45,
+   "priority": 45,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "Startup que debes conocer",
+    "¿Quién está invirtiendo?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-052e4e7b",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "rss",
+   "title_original": "Mounted smart weeder producer? Come forward!",
+   "title_agrovision": "",
+   "source_name": "Future Farming",
+   "source_domain": "futurefarming.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/mounted-smart-weeder-producer-come-forward/",
+   "canonical_url": "https://futurefarming.com/crop-solutions/weed-pest-control/mounted-smart-weeder-producer-come-forward",
+   "published_at": "2026-12-15",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Inteligencia Artificial",
+   "technologies": [
+    "Inteligencia Artificial",
+    "Robótica"
+   ],
+   "companies": [],
+   "content": "Are you commercially offering an AI supported smart weeder somewhere in the world in 2027? Get your tractor mounted smart weeder listed in the free Future Farming Smart Weeders catalogue and buyers’ guide.\nAre you commercially offering an AI supported smart weeder somewhere in the world in 2027? Then read on and get in touch.\nHow about extending your reach to more potential European, North and South American and Australian customers, importers and dealers? The online Future Farming Smart Weeders catalogue and buyers’ guide is an excellent and free of charge option to help you grow your audience and client base.\nYou can help us build the most comprehensive overview of commercially available tractor mounted physical AI supported smart weeders in the world. Across the complete scope of technologies including mechanical hoeing, laser weeding, spot spraying and electrocution. As long as the machines are tractor mounted, using AI to detect and select individual weeds (or plants) and are commercially available somewhere across the globe in 2027. Autonomous weeding robots are part of one of our other catalogues .\nThe Future Farming editorial team is currently approaching 30 different manufacturers of smart weeders across the world. So have a look in your (general company) inbox if you have received our question to update your existing listing or to add your smart weeder to the online buyers’ guide.\nAlternatively, send a short e-mail with your tractor mounted smart weeder offering(s) and relevant contact details to [email protected] . Make sure to contact us until 21 December.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO"
+   ],
+   "relevance": {
+    "AGRO": 0.5,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 60,
+    "priority": 60,
+    "base": 50,
+    "breakdown": {
+     "agro": 12.5,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 60,
+   "priority": 60,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-9f951c58",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "rss",
+   "title_original": "New manufacturer aims for market leadership in laser weeders with Artlinum",
+   "title_agrovision": "",
+   "source_name": "Future Farming",
+   "source_domain": "futurefarming.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/new-manufacturer-aims-for-market-leadership-in-laser-weeders-with-artlinum/",
+   "canonical_url": "https://futurefarming.com/crop-solutions/weed-pest-control/new-manufacturer-aims-for-market-leadership-in-laser-weeders-with-artlinum",
+   "published_at": "2026-12-14",
+   "country": "Global",
+   "mx_state": null,
+   "category": "BUSINESS",
+   "subcategory": "Mercados",
+   "technologies": [
+    "Software"
+   ],
+   "companies": [],
+   "content": "Dutch company OFB Group, known for the brands Vlastuin and D-TEC, is developing its own laser weeder. The Artlinum laser weeder seems to come out of nowhere, but it is very well thought out.\nDutch company OFB Group, known for the brands Vlastuin and D-TEC, is developing its own laser weeder. The Artlinum laser weeder seems to come out of nowhere, but it is very well thought out. The first pre-series will run in the Netherlands next season.\nChances are the brand and company name ‘Artlinum’ means nothing to you yet. But if it is up to Gerrit van Vlastuin, director of family business OFB Group in Kesteren, the Netherlands, that will soon change.\nVan Vlastuin wants Artlinum to become the market leader in the European laser weeder market. The first pre-series will run in the Netherlands next season.\nOFB Group is also a new name. It is an abbreviation of Ons FamilieBedrijf (‘Our Family Business’). Since this year, it has been the umbrella name for the company that is best known in agriculture for the brands Vlastuin and D-TEC. Vlastuin sells and services trucks, trailers and tractors. D-TEC produces container trailers, (manure) tank trailers and tipping trailers.\nAccording to the company, D-TEC makes it the market leader in the Netherlands, with a market share of around 40% in container trailers and around 80% in manure trailers. That says something about the potential and ambitions of Artlinum, the business unit that was set up only a year ago. A nice detail: ‘linum’ is the Latin word for flax.\nGerrit van Vlastuin recently gave Future Farming an exclusive look at the process, from the idea for Artlinum and the founding of the company to the current state of the technology. More on that, and on the remarkable choice to develop a laser weeder, will follow later.\nBased on current experience in the market, Artlinum has opted for blue diode lasers, because according to the manufacturer their energy is best absorbed by the cell structure of (weed) plants. “In addition, moisture and water on the plant and/or on the field have no influence on the effectiveness and operation of the lasers. That is not the case with other types of lasers,” says Van Vlastuin.\nLast season, the company collected more than 28,500 photos of over 30 crops from a group of interested growers in the Netherlands. These are used to test cameras and to develop and train the algorithms needed to detect and recognise crop plants and weeds. This now works for weeds from 2 millimetres.\nVan Vlastuin considered sourcing the algorithms elsewhere, but ran into a lack of cooperation and speed. “That is why we are doing this ourselves as well.” And there is more: OFB Group, which is strong in in-house production – also for other machinery manufacturers – will develop and produce the laser modules itself. “Because of their availability, but also to reduce the cost price and to keep software development in-house,” says Van Vlastuin.\nArtlinum will initially develop one type of laser weeder, to be mounted behind the tractor. It will have ten laser modules combined with a working width of 1.50 to 3.00 metres. The laser beams measure 3.5 millimetres and can now be aimed with 1 millimetre precision via the mirrors in the laser modules.\nDepending on weed pressure, the working speed should reach up to 1.8 km/h. With 80 weeds per square metre, this results in a capacity of up to 0.45 hectares per hour and 10 hectares per day.\nIncluding the liquid-cooled laser modules, the PTO-driven machine weighs 800 kilos. The track width of the wheels can be adjusted from 1.50 to 3.30 metres. Next season, five selected Dutch growers will test the pre-series of the Artlinum laser weeder and help develop it further.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 0.4,
+    "BUSINESS": 1,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 90,
+    "priority": 90,
+    "base": 70,
+    "breakdown": {
+     "agro": 25,
+     "tech": 8,
+     "business": 20,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "afecta_productores": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 90,
+   "priority": 90,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?",
+    "¿Cuánto cuesta?",
+    "El negocio detrás del campo"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-f1444cba",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "rss",
+   "title_original": "Prevé USDA reanudar cruce de ganado mexicano por Ciudad Acuña, en enero de 2027",
+   "title_agrovision": "",
+   "source_name": "Imagen Agropecuaria",
+   "source_domain": "imagenagropecuaria.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://imagenagropecuaria.com/2026/preve-usda-reanudar-cruces-de-ganado-mexican-por-ciudad-acuna-del-rio-en-enero-de-2027/",
+   "canonical_url": "https://imagenagropecuaria.com/2026/preve-usda-reanudar-cruces-de-ganado-mexican-por-ciudad-acuna-del-rio-en-enero-de-2027",
+   "published_at": "2026-12-14",
+   "country": "México",
+   "mx_state": "Nuevo León",
+   "category": "TECH",
+   "subcategory": "Datos",
+   "technologies": [
+    "Datos"
+   ],
+   "companies": [],
+   "content": "La Confederación Nacional de Organizaciones Ganaderas (CNOG) celebra el anuncio del Servicio de Inspección de Sanidad Animal y Vegetal (APHIS) del Departamento de Agricultura de los Estados Unidos (USDA, por sus siglas en inglés), que prevé reabrir el 25 de enero de 2027 el cruce Ciudad Acuña, Coahuila, hacia Del Río, Texas, a la importación &hellip;\nLa Confederación Nacional de Organizaciones Ganaderas (CNOG) celebra el anuncio del Servicio de Inspección de Sanidad Animal y Vegetal (APHIS) del Departamento de Agricultura de los Estados Unidos (USDA, por sus siglas en inglés), que prevé reabrir el 25 de enero de 2027 el cruce Ciudad Acuña, Coahuila, hacia Del Río, Texas, a la importación de ganado bovino en pie procedente de México.\nEn un comunicado, la CNOG consideró que este anuncio “es un avance de fondo para el sector, ya que dará una vía de salida a los ganaderos de Coahuila y de otros estados del norte del país que hasta ahora no contaban con un punto de cruce cercano. Con ello, los beneficios de la reapertura llegarán a más regiones productoras y a más familias ganaderas”.\nDe acuerdo con el USDA, la fecha está sujeta a que concluyan los pasos pendientes, entre ellos la preparación de las instalaciones, la identificación electrónica y la trazabilidad del ganado, la disponibilidad de personal y la coordinación entre las autoridades de ambos países.\nLa CNOG puntualiza que el ganado deberá recibir tratamiento preventivo contra el gusano barrenador del ganado (GBG), pasar por inspecciones antes de llegar a la frontera y contar con identificación y documentación sanitaria verificadas. Por ello, exhortó a los productores interesados a preparar desde ahora el cumplimiento de estos requisitos.\nLa organuiación gandera aseguró que seguirá trabajando con el gobierno de México y las uniones ganaderas para lograr también la apertura de Colombia, Nuevo León–Laredo, Texas, con la sanidad y la trazabilidad como condiciones para sostener este comercio en el largo plazo.\nEn su comunicación agradeció a la presidenta Claudia Sheinbaum Pardo por las gestiones y la coordinación con el gobierno de Estados Unidos que han permitido avanzar, paso a paso, en la reapertura de la frontera al ganado mexicano.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO",
+    "MEXICO"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 0.6,
+    "BUSINESS": 1,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 100,
+    "priority": 109,
+    "base": 89,
+    "breakdown": {
+     "agro": 25,
+     "tech": 12,
+     "business": 20,
+     "mexico": 15,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "afecta_productores": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 100,
+   "priority": 109,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": [
+    "Voz local: productor(a) u organización de Nuevo León sobre cómo les afecta este tema."
+   ]
+  },
+  {
+   "id": "agv-a4908e9f",
+   "retrieved_at": "2026-12-15T09:55:12.742Z",
+   "ingested_via": "rss",
+   "title_original": "Trigo ocupará la mitad de superficie sembrada en el Valle de Mexicali para el otoño-invierno 2026-2027",
+   "title_agrovision": "",
+   "source_name": "Imagen Agropecuaria",
+   "source_domain": "imagenagropecuaria.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://imagenagropecuaria.com/2026/trigo-ocupara-la-mitad-de-superficie-sembrada-en-el-valle-de-mexicali-para-el-otono-invierno-2026-2027/",
+   "canonical_url": "https://imagenagropecuaria.com/2026/trigo-ocupara-la-mitad-de-superficie-sembrada-en-el-valle-de-mexicali-para-el-otono-invierno-2026-2027",
+   "published_at": "2026-12-14",
+   "country": "México",
+   "mx_state": "Baja California",
+   "category": "AGRO",
+   "subcategory": "Agricultura",
+   "technologies": [],
+   "companies": [],
+   "content": "La secretaria de Agricultura y Desarrollo Rural (Sader) dio conocer el plan de siembras para el año agrícola 2026-2027 autorizado para el valle de Mexicali, el cual establece 137 mil 942 hectáreas (ha), donde destaca el trigo, al concentrar más de la mitad de toda la superficie programada para el ciclo invernal. En lo que &hellip;\nLa secretaria de Agricultura y Desarrollo Rural (Sader) dio conocer el plan de siembras para el año agrícola 2026-2027 autorizado para el valle de Mexicali, el cual establece 137 mil 942 hectáreas (ha), donde destaca el trigo, al concentrar más de la mitad de toda la superficie programada para el ciclo invernal.\nEn lo que corresponde al ciclo otoño-invierno 2026-2027 se contemplan 55 mil 206 ha; mientras que para el primavera-verano 2027, 33 mil 809 ha; en tanto, los cultivos perennes, dispondrán de 48 mil 927 ha.\nLa superficie fue autorizada por los módulos de riego pertenecientes al Distrito de Riego 014, Río Colorado, y validada por el Comité Hidráulico, informó el titular de la Oficina de Representación de la Sader en Baja California (OREF), José Antonio Ramírez Gómez.\nEn un comunicado la dependencia, que encabeza Columba López Gutiérrez, detalló que de la superficie total proyectada para el ciclo agrícola otoño-invierno 2026-2027 –cuyas labores de siembra comenzaron el 1 de octubre del presente año–, el trigo dispondrá de 29,372 ha, es decir, 53.20 % de la superficie; seguida de avena con 10,505 ha, 19.03 % y cultivos varios (principalmente hortalizas), con 9,997 ha, 18.11 %.\nTambién se contempla que de cebollín se cultivarán 4,014 ha, 7.27 %; Rye-grass, 1,023 ha, 1.85 %; cártamo, 235 ha, 0.43 % y cebada 60 ha, 0.11 %\nDe acuerdo con la Sader, para el ciclo primavera-verano 2027 se contempla la siembra de 9 mil 551 ha de sorgo forrajero y 2 mil 626 ha de sorgo grano en la modalidad de temprano y tardío, 8 mil 443 ha de algodón, 6 mil 182 ha de cebollín, 3 mil 732 ha de maíz y 3 mil 275 ha de diversos cultivos, principalmente hortalizas.\nRespecto a los cultivos perennes —aquellos que permanecen establecidos todo el año o durante varios ciclos agrícolas—, agregó que se proyecta una superficie de 39 mil 971 ha de alfalfa, 5 mil 15 hectáreas de zacate bermuda, mil 862 hectáreas de palma datilera, mil 105 hectáreas de frutales, 946 hectáreas de espárrago y 28 hectáreas de vid.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "MEXICO"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 0,
+    "BUSINESS": 0,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-a17b6cf7"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "Hoja de Ruta Digital",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMTQ3TUQtb2I4aktiWnBTYzBnOGo1alZKWjRKNW9uVU5tSG93dHVYYUxOVUlkVlgtYTJaZlZBbmxXSHk2dC01eHdFQ1paTkkwWXBSTkFNbW9YMUJiZjU2UlFVYlZvZ2QybmdTbWczMEJmVzUzTkRLQU5STWJvTWM5SHdMM1NDbm9LbzRia3hHeUltcEZ4eHYydlNhUzh4N1d1TzVEV2dXVnBzMWNBMEV1V0Qzbklqcmk3SHVXYzFHQjBRVnY3VGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-a17b6cf7"
+     }
+    ],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 57,
+    "priority": 57,
+    "base": 57,
+    "breakdown": {
+     "agro": 25,
+     "tech": 0,
+     "business": 0,
+     "mexico": 15,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {},
+    "penalties": {}
+   },
+   "score": 57,
+   "priority": 57,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": [
+    "Voz local: productor(a) u organización de Baja California sobre cómo les afecta este tema."
+   ]
   }
  ],
  "sources": [
@@ -111526,7 +112783,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 161
+   "article_count": 163
   },
   {
    "domain": "cimmyt.org",
@@ -111574,7 +112831,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 184
+   "article_count": 186
   },
   {
    "domain": "agriculteca.com",
@@ -111646,7 +112903,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 73
+   "article_count": 75
   },
   {
    "domain": "newaginternational.com",
@@ -111862,7 +113119,7 @@
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
-   "article_count": 15
+   "article_count": 16
   },
   {
    "domain": "eleconomista.com.mx",
@@ -112182,7 +113439,7 @@
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
-   "article_count": 20
+   "article_count": 21
   },
   {
    "domain": "luznoticias.mx",
@@ -112782,7 +114039,7 @@
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
-   "article_count": 2
+   "article_count": 3
   },
   {
    "domain": "mibolsillo.com",
@@ -113615,6 +114872,30 @@
    "type": "secondary",
    "kind": "desconocido",
    "article_count": 1
+  },
+  {
+   "domain": "elespanol.com",
+   "name": "El Español",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "desdelared.com.mx",
+   "name": "DESDElared",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "globaltimes.cn",
+   "name": "Global Times",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
   }
  ],
  "topics": [
@@ -113853,14 +115134,14 @@
     "agv-ddbb07fd",
     "agv-8504a4fc"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "ia-agricola",
    "label": "IA agrícola",
-   "score": 83,
-   "mentions": 209,
-   "recent": 55,
+   "score": 84,
+   "mentions": 212,
+   "recent": 58,
    "prior": 143,
    "direction": "estable",
    "source_kinds": [
@@ -114082,16 +115363,19 @@
     "agv-02882f78",
     "agv-00fe1358",
     "agv-3c0f50bf",
-    "agv-b2ce28aa"
+    "agv-b2ce28aa",
+    "agv-5b1d8385",
+    "agv-f21b0a0a",
+    "agv-052e4e7b"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "riego-inteligente",
    "label": "Riego y agua",
-   "score": 81,
-   "mentions": 186,
-   "recent": 45,
+   "score": 82,
+   "mentions": 189,
+   "recent": 48,
    "prior": 128,
    "direction": "estable",
    "source_kinds": [
@@ -114287,18 +115571,21 @@
     "agv-daca3d1d",
     "agv-dff96c9b",
     "agv-51a63c19",
-    "agv-3bbb0e11"
+    "agv-3bbb0e11",
+    "agv-5b1d8385",
+    "agv-4eb26ef4",
+    "agv-a4908e9f"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "sanidad",
    "label": "Sanidad animal y vegetal",
    "score": 80,
-   "mentions": 78,
-   "recent": 15,
+   "mentions": 79,
+   "recent": 16,
    "prior": 51,
-   "direction": "bajando",
+   "direction": "estable",
    "source_kinds": [
     "medio",
     "medio_especializado",
@@ -114384,9 +115671,10 @@
     "agv-5e2e109c",
     "agv-8ad61a24",
     "agv-2133c6e4",
-    "agv-9fe7e8ed"
+    "agv-9fe7e8ed",
+    "agv-f1444cba"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "fertilizantes",
@@ -114464,16 +115752,16 @@
     "agv-43eb8bef",
     "agv-82e0a611"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "inversion-agtech",
    "label": "Inversión AgTech",
    "score": 80,
-   "mentions": 149,
-   "recent": 31,
+   "mentions": 152,
+   "recent": 34,
    "prior": 106,
-   "direction": "bajando",
+   "direction": "estable",
    "source_kinds": [
     "medio_especializado",
     "medio",
@@ -114630,16 +115918,19 @@
     "agv-3c0f50bf",
     "agv-e575348e",
     "agv-3a4c2e04",
-    "agv-db68be36"
+    "agv-db68be36",
+    "agv-5b1d8385",
+    "agv-91893df2",
+    "agv-0d939b1b"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "biotecnologia",
    "label": "Biotecnología y semillas",
    "score": 80,
-   "mentions": 117,
-   "recent": 25,
+   "mentions": 118,
+   "recent": 26,
    "prior": 81,
    "direction": "estable",
    "source_kinds": [
@@ -114767,16 +116058,17 @@
     "agv-e575348e",
     "agv-3a4c2e04",
     "agv-db68be36",
-    "agv-b2ce28aa"
+    "agv-b2ce28aa",
+    "agv-91893df2"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "agricultura-digital",
    "label": "Agricultura digital y datos",
    "score": 80,
-   "mentions": 233,
-   "recent": 53,
+   "mentions": 235,
+   "recent": 55,
    "prior": 166,
    "direction": "estable",
    "source_kinds": [
@@ -115022,16 +116314,18 @@
     "agv-00fe1358",
     "agv-3c0f50bf",
     "agv-e575348e",
-    "agv-db68be36"
+    "agv-db68be36",
+    "agv-5b1d8385",
+    "agv-f1444cba"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "maiz",
    "label": "Maíz y granos",
    "score": 80,
-   "mentions": 153,
-   "recent": 26,
+   "mentions": 155,
+   "recent": 28,
    "prior": 115,
    "direction": "bajando",
    "source_kinds": [
@@ -115195,16 +116489,18 @@
     "agv-05dc6a6c",
     "agv-3c0f50bf",
     "agv-b2ce28aa",
-    "agv-290be291"
+    "agv-290be291",
+    "agv-91893df2",
+    "agv-a4908e9f"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "robotica",
    "label": "Robótica agrícola",
    "score": 74,
-   "mentions": 139,
-   "recent": 40,
+   "mentions": 140,
+   "recent": 41,
    "prior": 94,
    "direction": "estable",
    "source_kinds": [
@@ -115352,9 +116648,10 @@
     "agv-e8956153",
     "agv-00fe1358",
     "agv-db68be36",
-    "agv-3bbb0e11"
+    "agv-3bbb0e11",
+    "agv-052e4e7b"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "comercio-tmec",
@@ -115453,7 +116750,7 @@
     "agv-9fe7e8ed",
     "agv-482b6eb3"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   },
   {
    "id": "precios-alimentos",
@@ -115473,7 +116770,7 @@
     "agv-52a0be98",
     "agv-943d446b"
    ],
-   "computed_at": "2026-12-14T12:13:23.055Z"
+   "computed_at": "2026-12-15T09:55:12.742Z"
   }
  ],
  "companies": [
@@ -116656,7 +117953,10 @@
     "agv-02882f78",
     "agv-00fe1358",
     "agv-3c0f50bf",
-    "agv-b2ce28aa"
+    "agv-b2ce28aa",
+    "agv-5b1d8385",
+    "agv-f21b0a0a",
+    "agv-052e4e7b"
    ]
   },
   {
@@ -116845,7 +118145,9 @@
     "agv-00fe1358",
     "agv-3c0f50bf",
     "agv-e575348e",
-    "agv-db68be36"
+    "agv-db68be36",
+    "agv-5b1d8385",
+    "agv-f1444cba"
    ]
   },
   {
@@ -117034,7 +118336,8 @@
     "agv-317a2783",
     "agv-3c0f50bf",
     "agv-e575348e",
-    "agv-db68be36"
+    "agv-db68be36",
+    "agv-9f951c58"
    ]
   },
   {
@@ -117179,7 +118482,8 @@
     "agv-e8956153",
     "agv-00fe1358",
     "agv-db68be36",
-    "agv-3bbb0e11"
+    "agv-3bbb0e11",
+    "agv-052e4e7b"
    ]
   },
   {
@@ -117288,7 +118592,8 @@
     "agv-e575348e",
     "agv-3a4c2e04",
     "agv-db68be36",
-    "agv-b2ce28aa"
+    "agv-b2ce28aa",
+    "agv-91893df2"
    ]
   },
   {
@@ -117812,6 +119117,42 @@
    ]
   },
   {
+   "id": "mercados",
+   "name": "Mercados",
+   "article_ids": [
+    "agv-72f8387d",
+    "agv-99ba38d6",
+    "agv-db693a04",
+    "agv-3d08c409",
+    "agv-e35eee62",
+    "agv-a43d9b74",
+    "agv-dcef31d4",
+    "agv-a96aca60",
+    "agv-d78cb59b",
+    "agv-52cb4dbc",
+    "agv-21ff981d",
+    "agv-3623dc4f",
+    "agv-0d8758a4",
+    "agv-69fc454a",
+    "agv-76e35964",
+    "agv-d8bb890e",
+    "agv-ff4ef4f0",
+    "agv-29212614",
+    "agv-aca171c0",
+    "agv-791dba7e",
+    "agv-f35965f1",
+    "agv-1bb75315",
+    "agv-20064bf9",
+    "agv-091053af",
+    "agv-7fb906b3",
+    "agv-98bfb155",
+    "agv-5d99027f",
+    "agv-43eb8bef",
+    "agv-36b12aff",
+    "agv-9f951c58"
+   ]
+  },
+  {
    "id": "exportaciones",
    "name": "Exportaciones",
    "article_ids": [
@@ -117847,41 +119188,6 @@
    ]
   },
   {
-   "id": "mercados",
-   "name": "Mercados",
-   "article_ids": [
-    "agv-72f8387d",
-    "agv-99ba38d6",
-    "agv-db693a04",
-    "agv-3d08c409",
-    "agv-e35eee62",
-    "agv-a43d9b74",
-    "agv-dcef31d4",
-    "agv-a96aca60",
-    "agv-d78cb59b",
-    "agv-52cb4dbc",
-    "agv-21ff981d",
-    "agv-3623dc4f",
-    "agv-0d8758a4",
-    "agv-69fc454a",
-    "agv-76e35964",
-    "agv-d8bb890e",
-    "agv-ff4ef4f0",
-    "agv-29212614",
-    "agv-aca171c0",
-    "agv-791dba7e",
-    "agv-f35965f1",
-    "agv-1bb75315",
-    "agv-20064bf9",
-    "agv-091053af",
-    "agv-7fb906b3",
-    "agv-98bfb155",
-    "agv-5d99027f",
-    "agv-43eb8bef",
-    "agv-36b12aff"
-   ]
-  },
-  {
    "id": "inversion",
    "name": "Inversión",
    "article_ids": [
@@ -117906,7 +119212,8 @@
     "agv-444ffc72",
     "agv-348d1043",
     "agv-fddb13fa",
-    "agv-3a4c2e04"
+    "agv-3a4c2e04",
+    "agv-91893df2"
    ]
   },
   {
@@ -118517,7 +119824,12 @@
     "agv-290be291",
     "agv-482b6eb3",
     "agv-c5a6b8f1",
-    "agv-51a63c19"
+    "agv-51a63c19",
+    "agv-4eb26ef4",
+    "agv-a17b6cf7",
+    "agv-11345f59",
+    "agv-f1444cba",
+    "agv-a4908e9f"
    ]
   },
   {
@@ -118924,7 +120236,13 @@
     "agv-db68be36",
     "agv-7ea7e92b",
     "agv-b2ce28aa",
-    "agv-3bbb0e11"
+    "agv-3bbb0e11",
+    "agv-5b1d8385",
+    "agv-f21b0a0a",
+    "agv-91893df2",
+    "agv-0d939b1b",
+    "agv-052e4e7b",
+    "agv-9f951c58"
    ]
   },
   {
@@ -119501,6 +120819,25 @@
    ]
   },
   {
+   "id": "baja-california",
+   "name": "Baja California",
+   "article_ids": [
+    "agv-22381ee4",
+    "agv-db4852b2",
+    "agv-c0320e1e",
+    "agv-46a14059",
+    "agv-750ff178",
+    "agv-8f0cef8d",
+    "agv-4f52d97e",
+    "agv-0ecc7d7b",
+    "agv-3c8ec6ea",
+    "agv-c329a376",
+    "agv-a17b6cf7",
+    "agv-11345f59",
+    "agv-a4908e9f"
+   ]
+  },
+  {
    "id": "yucatan",
    "name": "Yucatán",
    "article_ids": [
@@ -119517,19 +120854,14 @@
    ]
   },
   {
-   "id": "baja-california",
-   "name": "Baja California",
+   "id": "aguascalientes",
+   "name": "Aguascalientes",
    "article_ids": [
-    "agv-22381ee4",
-    "agv-db4852b2",
-    "agv-c0320e1e",
-    "agv-46a14059",
-    "agv-750ff178",
-    "agv-8f0cef8d",
-    "agv-4f52d97e",
-    "agv-0ecc7d7b",
-    "agv-3c8ec6ea",
-    "agv-c329a376"
+    "agv-bc2898c6",
+    "agv-17157d1e",
+    "agv-daca3d1d",
+    "agv-dff96c9b",
+    "agv-4eb26ef4"
    ]
   },
   {
@@ -119544,21 +120876,19 @@
    ]
   },
   {
-   "id": "aguascalientes",
-   "name": "Aguascalientes",
-   "article_ids": [
-    "agv-bc2898c6",
-    "agv-17157d1e",
-    "agv-daca3d1d",
-    "agv-dff96c9b"
-   ]
-  },
-  {
    "id": "estado-de-mexico",
    "name": "Estado de México",
    "article_ids": [
     "agv-cf8e0224",
     "agv-2763cec2"
+   ]
+  },
+  {
+   "id": "nuevo-leon",
+   "name": "Nuevo León",
+   "article_ids": [
+    "agv-ce69cdbb",
+    "agv-f1444cba"
    ]
   },
   {
@@ -119574,13 +120904,6 @@
    "name": "Ciudad de México",
    "article_ids": [
     "agv-4279f808"
-   ]
-  },
-  {
-   "id": "nuevo-leon",
-   "name": "Nuevo León",
-   "article_ids": [
-    "agv-ce69cdbb"
    ]
   }
  ],
@@ -123900,15 +125223,25 @@
    "id": "summary-2026-12-14T12:13:23.055Z",
    "type": "summary",
    "at": "2026-12-14T12:13:29.633Z"
+  },
+  {
+   "id": "daily-2026-12-15T09:55:12.742Z",
+   "type": "daily",
+   "at": "2026-12-15T09:56:58.054Z",
+   "added": 12,
+   "skipped": 431,
+   "feeds_ok": 18,
+   "feeds_failed": 2,
+   "duplicates": 95
   }
  ],
  "meta": {
   "schema_version": 1,
   "created_at": "2026-09-19T15:08:14.372Z",
-  "updated_at": "2026-12-14T12:13:29.634Z",
+  "updated_at": "2026-12-15T09:56:58.054Z",
   "counts": {
-   "articles": 1023,
-   "sources": 268,
+   "articles": 1035,
+   "sources": 271,
    "topics": 12,
    "trends": 12,
    "companies": 111,
@@ -123922,7 +125255,7 @@
    "saved_articles": 0,
    "newsletter_issues": 13,
    "social_posts": 0,
-   "runs": 270
+   "runs": 271
   }
  }
 }
