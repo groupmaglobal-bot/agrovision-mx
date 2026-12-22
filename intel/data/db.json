@@ -9213,7 +9213,8 @@
    "duplicate_of": null,
    "related_ids": [
     "agv-1ee00262",
-    "agv-29ac2a62"
+    "agv-29ac2a62",
+    "agv-db689f96"
    ],
    "verification": {
     "evidence": "MEDIO",
@@ -9324,16 +9325,27 @@
     "MEXICO": 0
    },
    "duplicate_of": null,
-   "related_ids": [],
+   "related_ids": [
+    "agv-db689f96"
+   ],
    "verification": {
-    "evidence": "BAJO",
-    "computed_evidence": "BAJO",
-    "status": "NO VERIFICADO",
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
     "source_role": "fuente secundaria",
-    "corroborations": [],
+    "corroborations": [
+     {
+      "name": "Comercio y Justicia",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZmtfU0xfNzZQNm55bEVvZ1ZmOEJldlVvRVJTaHlkdDhiTktqMjNvRm5rZUJXa3VhUzg1WFU4QU8zakJzUGgzZVJacWlsMzIxOGFqcUI2emF6Zlp0SDBQRmhibkcwdURJTUhmUFhCUmF6aGJRSGtSZ3kwWHdkSGh6bEhyc0NEOVZiSDRxb0Jra2Z3NnNHY2R6Y2dvTkYyVlFZeU56NUpvQVlIMTBXMENMYklvUXJYWjlpa3JnXzZOUFdFaHF0VDdnNm1vSWRRd3FaSEsxb1ZMbW1tR3h2UzFqYUpB?oc=5",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-db689f96"
+     }
+    ],
     "warnings": []
    },
-   "evidence": "BAJO",
+   "evidence": "MEDIO",
    "scoring": {
     "score": 42,
     "priority": 42,
@@ -9353,7 +9365,7 @@
    },
    "score": 42,
    "priority": 42,
-   "status": "NO VERIFICADO",
+   "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
    "suggested_formats": [
@@ -17656,7 +17668,9 @@
     "MEXICO": 0
    },
    "duplicate_of": null,
-   "related_ids": [],
+   "related_ids": [
+    "agv-26961b90"
+   ],
    "verification": {
     "evidence": "BAJO",
     "computed_evidence": "BAJO",
@@ -22634,15 +22648,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 49,
-    "priority": 49,
-    "base": 39,
+    "score": 47,
+    "priority": 47,
+    "base": 37,
     "breakdown": {
      "agro": 12.5,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {
@@ -22650,8 +22664,8 @@
     },
     "penalties": {}
    },
-   "score": 49,
-   "priority": 49,
+   "score": 47,
+   "priority": 47,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -22737,15 +22751,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 49,
-    "priority": 49,
-    "base": 39,
+    "score": 47,
+    "priority": 47,
+    "base": 37,
     "breakdown": {
      "agro": 12.5,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {
@@ -22753,8 +22767,8 @@
     },
     "penalties": {}
    },
-   "score": 49,
-   "priority": 49,
+   "score": 47,
+   "priority": 47,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -22860,15 +22874,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 49,
-    "priority": 49,
-    "base": 39,
+    "score": 47,
+    "priority": 47,
+    "base": 37,
     "breakdown": {
      "agro": 12.5,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {
@@ -22876,8 +22890,8 @@
     },
     "penalties": {}
    },
-   "score": 49,
-   "priority": 49,
+   "score": 47,
+   "priority": 47,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -23162,22 +23176,22 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 29,
-    "priority": 29,
-    "base": 29,
+    "score": 27,
+    "priority": 27,
+    "base": 27,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 3.3,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 29,
-   "priority": 29,
+   "score": 27,
+   "priority": 27,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -23972,15 +23986,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 66,
-    "priority": 66,
-    "base": 56,
+    "score": 64,
+    "priority": 64,
+    "base": 54,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 20,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {
@@ -23988,8 +24002,8 @@
     },
     "penalties": {}
    },
-   "score": 66,
-   "priority": 66,
+   "score": 64,
+   "priority": 64,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -24288,15 +24302,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 65,
-    "priority": 65,
-    "base": 55,
+    "score": 63,
+    "priority": 63,
+    "base": 53,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 6.7,
      "mexico": 12,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {
@@ -24304,8 +24318,8 @@
     },
     "penalties": {}
    },
-   "score": 65,
-   "priority": 65,
+   "score": 63,
+   "priority": 63,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -24585,14 +24599,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 100,
-    "priority": 126,
-    "base": 76,
+    "priority": 124,
+    "base": 74,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 20,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {
@@ -24605,7 +24619,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 126,
+   "priority": 124,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -24911,15 +24925,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 91,
-    "priority": 91,
-    "base": 71,
+    "score": 89,
+    "priority": 89,
+    "base": 69,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 20,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {
@@ -24928,8 +24942,8 @@
     },
     "penalties": {}
    },
-   "score": 91,
-   "priority": 91,
+   "score": 89,
+   "priority": 89,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -25032,15 +25046,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 49,
-    "priority": 49,
-    "base": 39,
+    "score": 47,
+    "priority": 47,
+    "base": 37,
     "breakdown": {
      "agro": 12.5,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {
@@ -25048,8 +25062,8 @@
     },
     "penalties": {}
    },
-   "score": 49,
-   "priority": 49,
+   "score": 47,
+   "priority": 47,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -25129,22 +25143,22 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 25,
-    "priority": 25,
-    "base": 25,
+    "score": 23,
+    "priority": 23,
+    "base": 23,
     "breakdown": {
      "agro": 16.7,
      "tech": 0,
      "business": 0,
      "mexico": 0,
-     "recency": 4,
+     "recency": 2,
      "source": 4
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 25,
-   "priority": 25,
+   "score": 23,
+   "priority": 23,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -25757,22 +25771,22 @@
    },
    "evidence": "ALTO",
    "scoring": {
-    "score": 29,
-    "priority": 29,
-    "base": 29,
+    "score": 27,
+    "priority": 27,
+    "base": 27,
     "breakdown": {
      "agro": 0,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 10
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 29,
-   "priority": 29,
+   "score": 27,
+   "priority": 27,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -26190,14 +26204,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 0,
-    "priority": -3,
-    "base": 27,
+    "priority": -5,
+    "base": 25,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 0,
      "mexico": 12,
-     "recency": 4,
+     "recency": 2,
      "source": 7
     },
     "bonuses": {},
@@ -26206,7 +26220,7 @@
     }
    },
    "score": 0,
-   "priority": -3,
+   "priority": -5,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -26297,22 +26311,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 32,
-    "priority": 32,
-    "base": 32,
+    "score": 30,
+    "priority": 30,
+    "base": 30,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 6.7,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 32,
-   "priority": 32,
+   "score": 30,
+   "priority": 30,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -26609,22 +26623,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 26,
-    "priority": 26,
-    "base": 26,
+    "score": 24,
+    "priority": 24,
+    "base": 24,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 0,
      "mexico": 12,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 26,
-   "priority": 26,
+   "score": 24,
+   "priority": 24,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -26702,22 +26716,22 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 34,
-    "priority": 34,
-    "base": 34,
+    "score": 32,
+    "priority": 32,
+    "base": 32,
     "breakdown": {
      "agro": 12.5,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 4,
+     "recency": 2,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 34,
-   "priority": 34,
+   "score": 32,
+   "priority": 32,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -68442,7 +68456,8 @@
     "agv-ed6a65d3",
     "agv-6d4a1f01",
     "agv-270c7283",
-    "agv-235e3028"
+    "agv-235e3028",
+    "agv-8c78abd6"
    ],
    "verification": {
     "evidence": "ALTO",
@@ -87719,22 +87734,22 @@
    },
    "evidence": "ALTO",
    "scoring": {
-    "score": 29,
-    "priority": 29,
-    "base": 29,
+    "score": 26,
+    "priority": 26,
+    "base": 26,
     "breakdown": {
      "agro": 8.3,
      "tech": 0,
      "business": 0,
      "mexico": 12,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 29,
-   "priority": 29,
+   "score": 26,
+   "priority": 26,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -88022,15 +88037,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 57,
-    "priority": 57,
-    "base": 37,
+    "score": 54,
+    "priority": 54,
+    "base": 34,
     "breakdown": {
      "agro": 8.3,
      "tech": 8,
      "business": 0,
      "mexico": 12,
-     "recency": 7,
+     "recency": 4,
      "source": 2
     },
     "bonuses": {
@@ -88039,8 +88054,8 @@
     },
     "penalties": {}
    },
-   "score": 57,
-   "priority": 57,
+   "score": 54,
+   "priority": 54,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -88363,22 +88378,22 @@
    },
    "evidence": "ALTO",
    "scoring": {
-    "score": 36,
-    "priority": 36,
-    "base": 36,
+    "score": 33,
+    "priority": 33,
+    "base": 33,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 0,
      "mexico": 15,
-     "recency": 7,
+     "recency": 4,
      "source": 10
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 36,
-   "priority": 36,
+   "score": 33,
+   "priority": 33,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -98030,7 +98045,8 @@
    },
    "duplicate_of": null,
    "related_ids": [
-    "agv-7f29fe2e"
+    "agv-7f29fe2e",
+    "agv-121d48e1"
    ],
    "verification": {
     "evidence": "MEDIO",
@@ -111826,15 +111842,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 30,
-    "priority": 30,
-    "base": 40,
+    "score": 27,
+    "priority": 27,
+    "base": 37,
     "breakdown": {
      "agro": 8.3,
      "tech": 8,
      "business": 0,
      "mexico": 12,
-     "recency": 10,
+     "recency": 7,
      "source": 2
     },
     "bonuses": {
@@ -111845,8 +111861,8 @@
      "duplicado": -30
     }
    },
-   "score": 30,
-   "priority": 30,
+   "score": 27,
+   "priority": 27,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -112550,15 +112566,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 60,
-    "priority": 60,
-    "base": 50,
+    "score": 57,
+    "priority": 57,
+    "base": 47,
     "breakdown": {
      "agro": 12.5,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -112566,8 +112582,8 @@
     },
     "penalties": {}
    },
-   "score": 60,
-   "priority": 60,
+   "score": 57,
+   "priority": 57,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -113082,22 +113098,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 35,
-    "priority": 35,
-    "base": 35,
+    "score": 32,
+    "priority": 32,
+    "base": 32,
     "breakdown": {
      "agro": 0,
      "tech": 0,
      "business": 3.3,
      "mexico": 15,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 35,
-   "priority": 35,
+   "score": 32,
+   "priority": 32,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -113399,22 +113415,22 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 35,
-    "priority": 35,
-    "base": 35,
+    "score": 32,
+    "priority": 32,
+    "base": 32,
     "breakdown": {
      "agro": 4.2,
      "tech": 0,
      "business": 3.3,
      "mexico": 15,
-     "recency": 10,
+     "recency": 7,
      "source": 2
     },
     "bonuses": {},
     "penalties": {}
    },
-   "score": 35,
-   "priority": 35,
+   "score": 32,
+   "priority": 32,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -113591,14 +113607,14 @@
    "evidence": "MEDIO",
    "scoring": {
     "score": 100,
-    "priority": 105,
-    "base": 65,
+    "priority": 102,
+    "base": 62,
     "breakdown": {
      "agro": 8.3,
      "tech": 20,
      "business": 20,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -113610,7 +113626,7 @@
     "penalties": {}
    },
    "score": 100,
-   "priority": 105,
+   "priority": 102,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -113698,15 +113714,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 68,
-    "priority": 68,
-    "base": 58,
+    "score": 65,
+    "priority": 65,
+    "base": 55,
     "breakdown": {
      "agro": 20.8,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -113714,8 +113730,8 @@
     },
     "penalties": {}
    },
-   "score": 68,
-   "priority": 68,
+   "score": 65,
+   "priority": 65,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -113803,15 +113819,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 99,
-    "priority": 99,
-    "base": 69,
+    "score": 96,
+    "priority": 96,
+    "base": 66,
     "breakdown": {
      "agro": 25,
      "tech": 20,
      "business": 6.7,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -113821,8 +113837,8 @@
     },
     "penalties": {}
    },
-   "score": 99,
-   "priority": 99,
+   "score": 96,
+   "priority": 96,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -114556,15 +114572,15 @@
    },
    "evidence": "MEDIO",
    "scoring": {
-    "score": 72,
-    "priority": 72,
-    "base": 52,
+    "score": 69,
+    "priority": 69,
+    "base": 49,
     "breakdown": {
      "agro": 25,
      "tech": 0,
      "business": 10,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 7
     },
     "bonuses": {
@@ -114573,8 +114589,8 @@
     },
     "penalties": {}
    },
-   "score": 72,
-   "priority": 72,
+   "score": 69,
+   "priority": 69,
    "status": "VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -115353,15 +115369,15 @@
    },
    "evidence": "BAJO",
    "scoring": {
-    "score": 10,
-    "priority": 10,
-    "base": 40,
+    "score": 7,
+    "priority": 7,
+    "base": 37,
     "breakdown": {
      "agro": 8.3,
      "tech": 20,
      "business": 0,
      "mexico": 0,
-     "recency": 10,
+     "recency": 7,
      "source": 2
     },
     "bonuses": {
@@ -115371,8 +115387,8 @@
      "sin_evidencia": -40
     }
    },
-   "score": 10,
-   "priority": 10,
+   "score": 7,
+   "priority": 7,
    "status": "NO VERIFICADO",
    "analysis_complete": false,
    "publishable": false,
@@ -120094,6 +120110,1591 @@
    ],
    "suggested_content": [],
    "interview_ideas": []
+  },
+  {
+   "id": "agv-ca007252",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Perú lidera el mercado de arándanos en Estados Unidos con el 56% de las importaciones",
+   "title_agrovision": "",
+   "source_name": "Portal Agro Chile",
+   "source_domain": "portalagrochile.cl",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQR2QxNmMxZ2lzSFhvN21OVWh6ZmFIZkRTcXBoazI3bnNZQlpadGdFX0xmejY5eTJ3amJxS21UU0ZoMFg4SGI2WDVTRU1VdVpWYWFVajdwRnM0LVI1eGNtel9JZlNvMmh5VkRTQWpaZVk1alM3RERnN090NnNvTGhacGJrOXB0alpuaVNKSW1hVmhvSWZRblRwS0dQSmIyTXMyS3Y5dldld0psV3NndDBYenRtQmFyOWlqeTdXenJTenoxT1U5Nnc?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmixgfbvv95cuxqr2qxnmmxz2lzsfhvn21ovwh6zmfizkrtcxboazi3bnnzqlpadgdfx0xmejy5etj3amjxs21uu0zomfg4sgi2wdvtru1vdvpwywfvajdwrnm0lvi1egntel9jzlnvmmh5vkrtqwpazvk1alm3rernn090nnnvtghacgjroxb0alpuavnksw1hvmhvswzrblrws0dqsmiytxmys3y5dldld0psv3nnddbyenrtqmfyowlqetdxenjtenoxt1u5nnc?oc=5",
+   "published_at": "2026-12-17",
+   "country": "Global",
+   "mx_state": null,
+   "category": "BUSINESS",
+   "subcategory": "Mercados",
+   "technologies": [],
+   "companies": [],
+   "content": "Perú lidera el mercado de arándanos en Estados Unidos con el 56% de las importaciones &nbsp;&nbsp; Portal Agro Chile",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.16666666666666666,
+    "TECH": 0,
+    "BUSINESS": 0.6666666666666666,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 0,
+    "priority": -10,
+    "base": 30,
+    "breakdown": {
+     "agro": 4.2,
+     "tech": 0,
+     "business": 13.3,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {},
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 0,
+   "priority": -10,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "El negocio detrás del campo"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-1ddfdc3b",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Drones en viñedos: desarrollan una tecnología para detectar el estrés hídrico y ajustar el riego",
+   "title_agrovision": "",
+   "source_name": "AgroLatam",
+   "source_domain": "agrolatam.com",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQS0FBaVl5ODYxRGhBYmdrTnZPWF9WYUI3clk1V3BSQVd1ejZna29Sd2QzeVZyX21nV1JvOUhrUzZBTmZLS0xHUVFkMnExNWNzQmgtSHpUZlJtcThqbU1aQjEtQWdnci13YlB2OF9JN3NfRG80YlFWNEtjREZzalUtdGNJb2dpRVdxdlN5M0JpMVFxZWtNUEw1Y25ENTlia3lNRjJ6MWQ3akxLcjRIR2NJRE1ZdXhYVDdZY3JXakdmZjhmZ3kycnoyZm82djdHZ1A4MWtpSWl4Qk1xc1B1?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmi3afbvv95cuxqs0fbavl5odyxrghbymdrtnzpwf9wyui3clk1v3bsqvd1ejzna29sd2qzevzyx21nv1jvouhruzzbtmzls0xhuvfkmnexnwnzqmgtshpuzljtcthqbu1aqjetqwdnci13ylb2of9jn3nfrg80ylfwnetjrezzalutdgnjb2dprvdxdln5m0jpmvfxzwtnuew1y25entlia3lnrjj6mwq3akxlcjrir2njre1zdxhyvddzy3jxakdmzjhmz3kycnoyzm82djdhz1a4mwtpswl4qk1xc1b1?oc=5",
+   "published_at": "2026-12-22",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Drones",
+   "technologies": [
+    "Drones"
+   ],
+   "companies": [],
+   "content": "Drones en viñedos: desarrollan una tecnología para detectar el estrés hídrico y ajustar el riego &nbsp;&nbsp; AgroLatam",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO"
+   ],
+   "relevance": {
+    "AGRO": 0.6666666666666666,
+    "TECH": 0.6,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 11,
+    "priority": 11,
+    "base": 41,
+    "breakdown": {
+     "agro": 16.7,
+     "tech": 12,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 11,
+   "priority": 11,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-db689f96",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "AgTech 2026-2027: la inteligencia artificial, los drones y la biotecnología redefinen el negocio agropecuario",
+   "title_agrovision": "",
+   "source_name": "Comercio y Justicia",
+   "source_domain": "comercioyjusticia.info",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZmtfU0xfNzZQNm55bEVvZ1ZmOEJldlVvRVJTaHlkdDhiTktqMjNvRm5rZUJXa3VhUzg1WFU4QU8zakJzUGgzZVJacWlsMzIxOGFqcUI2emF6Zlp0SDBQRmhibkcwdURJTUhmUFhCUmF6aGJRSGtSZ3kwWHdkSGh6bEhyc0NEOVZiSDRxb0Jra2Z3NnNHY2R6Y2dvTkYyVlFZeU56NUpvQVlIMTBXMENMYklvUXJYWjlpa3JnXzZOUFdFaHF0VDdnNm1vSWRRd3FaSEsxb1ZMbW1tR3h2UzFqYUpB?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmi4gfbvv95cuxpzmtfu0xfnzzqnm55bevvz1zmoejldlvvrvjtahlkddhitktqmjnvrm5rzujxa3vhuzg1wfu4qu8zakjzuggzzvjacwlsmzixogfqcui2emf6zlp0sdbqrmhibkcwdurjtuhmufhcumf6agjrsgtsz3kwwhdksgh6behyc0neovzisdrxb0jra2z3nnnhy2r6y2dvtkyyvlfzeu56nupvqvlimtbxmenmyklvuxjywjlpa3jnxzzoufdfahf0vddnnm1vswrrd3fasesxb1zmbw1tr3h2uzfqyupb?oc=5",
+   "published_at": "2026-12-22",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Inteligencia Artificial",
+   "technologies": [
+    "Inteligencia Artificial",
+    "Drones",
+    "Biotecnología"
+   ],
+   "companies": [],
+   "content": "AgTech 2026-2027: la inteligencia artificial, los drones y la biotecnología redefinen el negocio agropecuario &nbsp;&nbsp; Comercio y Justicia",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-ced5838d",
+    "agv-6765688f"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "Profesional AGRO",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV204MzFTc01vcDV2QzJxQTdPOGtrZE4wTEtkaXNDaEdpMFVqOHVxWWpuN25rdzBOeUZRU1NlSXJfa3VpYlFrQlMtdm1nT20td09HTFFQSkZWRGU0LU5lSFdpblhrdS1Rbk9GRE9raFBGYW1mVGF1YVR4MWZNNk92ck1ZTjRBRGhiM0djTnMwZkZZYlhVTGF1R1RseDJRUjh1Q3M4Zl93R1lvcmFfT21sbXE2MFpwVkFuNkVXT3htNW9zX21Xc3Vtbnd0bDFVTjJGY3VqMXN4T1EtUE5kZ2c?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-ced5838d"
+     }
+    ],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 0,
+    "priority": -8,
+    "base": 32,
+    "breakdown": {
+     "agro": 0,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {},
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 0,
+   "priority": -8,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-8c78abd6",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Capacita AGRICULTURA a más de 250 técnicos para fortalecer la sanidad e inocuidad del aguacate michoacano",
+   "title_agrovision": "",
+   "source_name": "Alcaldes de México",
+   "source_domain": "alcaldesdemexico.com",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUmVqcTdiX1FKc2F5RXZuNDhIUlBVOWxRQkJnc0ozYnNXRmIybzUzQUhsM0l2SVZWNEtjbGFVbklHbXcza3VkV1VmWWo2Y3JMNThIcXJBODBUYmN3dXd6SW1IWG5QMW10LTZCZEtoTElSYW5ldnBwREdmT0ViQWVyVll1WDhYSHVQREtSTXJid0Q4cHZmSTQ4SWowYjF1aFFrSXNGT1pjNkJtb0s0MVlCclpBSjBXUWw4TVZHZVlLYzFrSDQ4aWZVUDlaOEJsX3BTc3hjV2t0WlAteW1Sa2ZzRmxYYWw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmi5afbvv95cuxqumvqctdix1fkc2f5rxzundhiulbvowxrqkjnc0ozynnxrmiybzuzquhsm0l2svzwnetjbgfvbklhbxcza3vkv1vmwwo2y3jmnthicxjbodbuymn3dxd6sw1iwg5qmw10ltzczetotelsyw5ldnbwredmt0viqwvyvll1wdhyshvqretstxjid0q4chzmstq4swowyjf1affrsxngt1pjnkjtb0s0mvlcclpbsjbxuww4tvzhzvllyzfrsdq4awzvudlaoejsx3btc3hjv2t0wlatew1sa2zzrmxyyww?oc=5",
+   "published_at": "2026-12-22",
+   "country": "México",
+   "mx_state": "Nacional",
+   "category": "AGRO",
+   "subcategory": "Agricultura",
+   "technologies": [],
+   "companies": [],
+   "content": "Capacita AGRICULTURA a más de 250 técnicos para fortalecer la sanidad e inocuidad del aguacate michoacano &nbsp;&nbsp; Alcaldes de México",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "MEXICO"
+   ],
+   "relevance": {
+    "AGRO": 0.6666666666666666,
+    "TECH": 0,
+    "BUSINESS": 0,
+    "MEXICO": 0.6666666666666666
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-4f024a08"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "24-horas",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUkRhck1fS0QwMHgtUGV4U3k4YlhIckpmOEVpSHRNel85TnJoRHNqeDBNSUd1WlZqblBDeE5nZGdyblVzRzhGcnVlOWRpN1d2NlFBcWNIV3ZTZ2RHUEFkTUJHQ3NRYWVzdFVpQmZlOXhXc3UtMGpmbXc5NW95eWxPXzMxbUcyVGxUaFR5TG9LaldiUmVha29SQ1JjSTMtSGo0MjV4Tw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-4f024a08"
+     }
+    ],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 1,
+    "priority": 1,
+    "base": 41,
+    "breakdown": {
+     "agro": 16.7,
+     "tech": 0,
+     "business": 0,
+     "mexico": 12,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {},
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 1,
+   "priority": 1,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-2c1596fd",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Apoyan a 122 productores del campo con inversión de 6 mdp en Pedro Escobedo",
+   "title_agrovision": "",
+   "source_name": "Amanecer Querétaro",
+   "source_domain": "amanecerqro.com",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZekFDM0ZlRzRIZm5ReGJpQ3lzT2sybXZtdEhyU2t1YllQTUthTlk5Zm04cEo5aHNuNk8yLWxydExXaFFJRVZQd0JoNm8xLUN2Z0VoT28tcnhuX3BaT1c5cGtyaFZ1TTRCd3hVSG1SZ1lJZw?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmickfvx3lxte5zekfdm0zlrzrizm5regjpq3lzt2sybxztdehyu2t1yllqtuthtlk5zm04ceo5ahnunk8ylwxydexxaffjrvzqd0jonm8xlun2z0vot28tcnhux3bat1c5cgtyafz1ttrcd3hvsg1sz1ljzw?oc=5",
+   "published_at": "2026-12-16",
+   "country": "México",
+   "mx_state": "Querétaro",
+   "category": "MEXICO",
+   "subcategory": "Querétaro",
+   "technologies": [],
+   "companies": [],
+   "content": "Apoyan a 122 productores del campo con inversión de 6 mdp en Pedro Escobedo &nbsp;&nbsp; Amanecer Querétaro",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 0,
+    "BUSINESS": 0.3333333333333333,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 22,
+    "priority": 22,
+    "base": 42,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 0,
+     "business": 6.7,
+     "mexico": 15,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "impacto_economico": 10,
+     "afecta_productores": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 22,
+   "priority": 22,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "¿Quién está invirtiendo?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": [
+    "Voz local: productor(a) u organización de Querétaro sobre cómo les afecta este tema."
+   ]
+  },
+  {
+   "id": "agv-b3d07cee",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "La ciudad de Ho Chi Minh propone destinar 10.000 millones de VND por mercado mayorista para apoyar el control de la seguridad alimentaria.",
+   "title_agrovision": "",
+   "source_name": "Vietnam.vn",
+   "source_domain": "vietnam.vn",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS0cyYUUwa0pOMmlOWnctX21JN1V6RlcwNlRHU0ZSNTBwQXdaLVJLSzd5dk1lT3otRjhxUUxHUnRiWk9SdGx4alI0RXRHSTZkTm1XMTR4UGt3T1RnTzVlU3k5d0tXeGhrRzBwNEhGSWc4MjdYY2pFSktPdU5XOWxmcl9lUXByZjZ2MWJGOFhqejBWSUtjemdmTlVnZW15Q3dTYmJ3?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmiowfbvv95cuxns0cyyuuwa0pommlownctx21jn1v6rlcwnlrhu0zsntbwqxdalvjlszd5dk1lt3otrjhxuuxhunriwk9sdgx4ali0rxrhstzktm1xmtr4ugt3t1rntzvlu3k5d0txeghrrzbwnehgswc4mjdyy2pfsktpdu5xowxmcl9luxbyzjz2mwjgofhqejbwsutjemdmtlvnzw15q3dtymj3?oc=5",
+   "published_at": "2026-12-22",
+   "country": "Global",
+   "mx_state": null,
+   "category": "AGRO",
+   "subcategory": "Alimentos",
+   "technologies": [],
+   "companies": [],
+   "content": "La ciudad de Ho Chi Minh propone destinar 10.000 millones de VND por mercado mayorista para apoyar el control de la seguridad alimentaria. &nbsp;&nbsp; Vietnam.vn",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.6666666666666666,
+    "TECH": 0,
+    "BUSINESS": 0.3333333333333333,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 5,
+    "priority": 5,
+    "base": 35,
+    "breakdown": {
+     "agro": 16.7,
+     "tech": 0,
+     "business": 6.7,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "impacto_economico": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 5,
+   "priority": 5,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-bdc105e7",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Simple tricks can fool the AI cameras guiding farm robots, researchers find",
+   "title_agrovision": "",
+   "source_name": "University of Florida",
+   "source_domain": "news.ufl.edu",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VkVWc2NIOUFXaFhvYWtQMGRGcF9ZSHZsMV9jUGdPbWw4MHBVQjF0R3Nod0FwVmxXQkNxd3E0VjFVaTh4TmlNVEYyNzVqOEhqcHp5NjFKc0pJUnE5?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmixefvx3lxte95vkvwc2nioufxafhvywtqmgrgcf9zshzsmv9jugdpbww4mhbvqjf0r3nod0fwvmxxqknxd3e0vjfvath4tmlnveyynzvqoehqchp5njfkc0pjune5?oc=5",
+   "published_at": "2026-12-21",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Inteligencia Artificial",
+   "technologies": [
+    "Inteligencia Artificial",
+    "Robótica"
+   ],
+   "companies": [],
+   "content": "Simple tricks can fool the AI cameras guiding farm robots, researchers find &nbsp;&nbsp; University of Florida",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 10,
+    "priority": 10,
+    "base": 40,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 10,
+   "priority": 10,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-5102482e",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Burro closes Series B funding to launch more collaborative field robots",
+   "title_agrovision": "",
+   "source_name": "The Robot Report",
+   "source_domain": "therobotreport.com",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcXhxTk9QOUtMNFR0b0duc0NVenEwQUtTcFRJMXZxZEthZUozdDFiRGQ4bnowcC1OYXJkSHVqa3dtMmpHWEFLYkxoSlhaemdnTDNlVkJqeU54NnpoMEM4N2RqRFg3bkxuQW1qd3ZSWXJ4d2FlOHNRMi1WVHgxZkNWcDFNNi1MZFZ6S0diSjJCdXNweW1XdU9kVWRvQVYxSlhzVVE?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmiogfbvv95cuxqcxhxtk9qoutmnfr0b0duc0nvenewquttcfrjmxzxzethzuozddfirgq4bnowcc1oyxjkshvqa3dtmmphweflykxoslhaemdntdnlvkjqeu54nnpomem4n2rqrfg3bkxuqw1qd3zswxj4d2flohnrmi1wvhgxzknwcdfnni1mzfz6s0disjjcdxnwew1xdu9kvwrvqvyxslhzvve?oc=5",
+   "published_at": "2026-12-20",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Robótica",
+   "technologies": [
+    "Robótica"
+   ],
+   "companies": [],
+   "content": "Burro closes Series B funding to launch more collaborative field robots &nbsp;&nbsp; The Robot Report",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "TECH"
+   ],
+   "relevance": {
+    "AGRO": 0,
+    "TECH": 0.8,
+    "BUSINESS": 0.6666666666666666,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 11,
+    "priority": 11,
+    "base": 41,
+    "breakdown": {
+     "agro": 0,
+     "tech": 16,
+     "business": 13.3,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "innovacion_concreta": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 11,
+   "priority": 11,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-29f68f2b",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "B&B Steel, N.thing to Develop Robot Automation Model for Vertical Farms",
+   "title_agrovision": "",
+   "source_name": "매일경제",
+   "source_domain": "mk.co.kr",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sRko3OHV0cFJGRllPZ0xsOTRQb25LQTR4WHp2aVFERHFfUWdLUEY0TFBJN2NOLUZGaTFUaUtQNFdUM2RSNEtpa29nUHM0Zmt1TXc?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmiukfvx3lxte5srko3ohv0cfjgrllpz0xsotrqb25lqtr4whp2avferhffuwdluey0tfbjn2noluzgatfuautqnfdum2rsnetpa29nuhm0zmt1txc?oc=5",
+   "published_at": "2026-12-18",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Robótica",
+   "technologies": [
+    "Robótica",
+    "Automatización"
+   ],
+   "companies": [],
+   "content": "B&B Steel, N.thing to Develop Robot Automation Model for Vertical Farms &nbsp;&nbsp; 매일경제",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-d1697182"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmeWxLSUNLclR4VXVtOENaZndVNFpZb21Cbjd2bFNicWhocFEzUzFDYnliRk9tVzRxVURUUkRYZTFUY0R1NmFPakxjazNjRzFZZEVON2dVeFpMdmdaMXZpNXJlbTk4R1U3eXRSMWZUeVM?oc=5",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-d1697182"
+     }
+    ],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 10,
+    "priority": 10,
+    "base": 40,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 10,
+   "priority": 10,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-d1697182",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Robots Enter 'Vertical Farms'... B&B Steel, N.thing Begin Automation Demonstration",
+   "title_agrovision": "",
+   "source_name": "아시아경제",
+   "source_domain": "asiae.co.kr",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmeWxLSUNLclR4VXVtOENaZndVNFpZb21Cbjd2bFNicWhocFEzUzFDYnliRk9tVzRxVURUUkRYZTFUY0R1NmFPakxjazNjRzFZZEVON2dVeFpMdmdaMXZpNXJlbTk4R1U3eXRSMWZUeVM?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmicefvx3lxtfbmewxlsunlclr4vxvtoenazndvnfpzb21cbjd2bfnicwhocfezuzfdynlirk9tvzrxvuruukryztfuy0r1nmfpakxjaznjrzfzzevon2dvefpmdmdamxzpnxjlbtk4r1u3exrsmwzuevm?oc=5",
+   "published_at": "2026-12-20",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Robótica",
+   "technologies": [
+    "Robótica",
+    "Automatización"
+   ],
+   "companies": [],
+   "content": "Robots Enter 'Vertical Farms'... B&B Steel, N.thing Begin Automation Demonstration &nbsp;&nbsp; 아시아경제",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-29f68f2b"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5sRko3OHV0cFJGRllPZ0xsOTRQb25LQTR4WHp2aVFERHFfUWdLUEY0TFBJN2NOLUZGaTFUaUtQNFdUM2RSNEtpa29nUHM0Zmt1TXc?oc=5",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-29f68f2b"
+     }
+    ],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 10,
+    "priority": 10,
+    "base": 40,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 10,
+   "priority": 10,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-121d48e1",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "From data to decisions: How AI is reshaping agricultural equipment",
+   "title_agrovision": "",
+   "source_name": "Ohio's Country Journal",
+   "source_domain": "ocj.com",
+   "source_type": "secondary",
+   "source_tier": 0,
+   "source_kind": "desconocido",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTGxOSWlQbFoybjg5Vkw5U2RxbDVjcUJabWg3QldNakx4TXUyNkJWZ0dwVmFSUGJzSE9fcDZzUy00a2tWdktMNXJIRHA3YzJNZ1VDZVZZUjAxbjJEdjN4SU5lMnVTQm41ZWtIMGdXYmRnOF9MY044NVpOYi0tbE5XUUFoWkVGRmI3bWRLbzZ4Yy0wRFQz?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmilafbvv95cuxntgxoswlqbfoybjg5vkw5u2rxbdvjcujabwg3qldnakx4txuynkjwz0dwvmfsugjzse9fcdzzuy00a2twdktmnxjirha3yzjnz1vdzvzzujaxbjjedjn4su5lmnvtqm41zwtimgdxymrnof9my044nvpoyi0tbe5xuufowkvgrmi3bwrlbzz4yy0wrfqz?oc=5",
+   "published_at": "2026-12-20",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Inteligencia Artificial",
+   "technologies": [
+    "Inteligencia Artificial",
+    "Datos"
+   ],
+   "companies": [],
+   "content": "From data to decisions: How AI is reshaping agricultural equipment &nbsp;&nbsp; Ohio's Country Journal",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.3333333333333333,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-2fe6937a"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [
+     {
+      "name": "The Conversation",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEFtU0s3Y0M2VUN1dlFDZjZSOFJUcElTdU9ZeVZIMUdUWUlQbVJFZ1MzaHpOc0ViY2ZldHUybC1HaWVVQzE3Q2xWMm5MR2d2UWZtcnFaaTVpTmlLd0RVa0tHODlza18yLUFSMUJ5ZnExdjNadnYwUmxrempIdlFHZFhQd1VrdUlfZXVkU2x6Qnp4Sjk0cG1rVTI4RUFxNk1YTjBGWDFDY3VBU1k?oc=5",
+      "tier": 0,
+      "type": "secondary",
+      "via": "relacionado",
+      "item_id": "agv-2fe6937a"
+     }
+    ],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 10,
+    "priority": 10,
+    "base": 40,
+    "breakdown": {
+     "agro": 8.3,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 2
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 10,
+   "priority": 10,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-df1ed096",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "googlenews",
+   "title_original": "Farmers Put AI and Autonomy to the Test in 2026",
+   "title_agrovision": "",
+   "source_name": "DTN Progressive Farmer",
+   "source_domain": "dtnpf.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWlKQmR4M3hUUG53N1gtSDl1N2lYMjllVHlrTl84NVFGa1N5UUsyQW1obGtnVU05S1VvMmhXR0FmT096RXozMXNjclJIaHQ2N1dRM29mekZXMW1rRFdEdEpub19OZWY5dnpfclRKbmJDWnJtU2p0dFNPUUc1Q3hORVhVY3U5Z0FvUHJTYzBkUEhLRnVnanBpTGhlVldSYXR1bmJ0RXlR?oc=5",
+   "canonical_url": "https://news.google.com/rss/articles/cbmipgfbvv95cuxnqwlkqmr4m3huug53n1gtsdl1n2lymjllvhlrtl84nvfga1n5uusyqw1obgtnvu05s1vvmmhxr0fmt096rxozmxnjcljiahq2n1drm29mekzxmw1rrfdedepub19ozwy5dnpfclrkbmjdwnjtu2p0dfnpuuc1q3horvhvy3u5z0fvuhjtyzbkuehlrnvnanbptghlvldsyxr1bmj0rxlr?oc=5",
+   "published_at": "2026-12-18",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Inteligencia Artificial",
+   "technologies": [
+    "Inteligencia Artificial",
+    "Robótica"
+   ],
+   "companies": [],
+   "content": "Farmers Put AI and Autonomy to the Test in 2026 &nbsp;&nbsp; DTN Progressive Farmer",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": false,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0,
+    "TECH": 1,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "BAJO",
+    "computed_evidence": "BAJO",
+    "status": "NO VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": [
+     "La URL principal no se pudo abrir durante la verificación."
+    ]
+   },
+   "evidence": "BAJO",
+   "scoring": {
+    "score": 7,
+    "priority": 7,
+    "base": 37,
+    "breakdown": {
+     "agro": 0,
+     "tech": 20,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "afecta_productores": 10
+    },
+    "penalties": {
+     "sin_evidencia": -40
+    }
+   },
+   "score": 7,
+   "priority": 7,
+   "status": "NO VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-26961b90",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "rss",
+   "title_original": "Is your field robot available in 2027? Get it listed in Future Farming’s Buyers’ Guide",
+   "title_agrovision": "",
+   "source_name": "Future Farming",
+   "source_domain": "futurefarming.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://www.futurefarming.com/tech-in-focus/field-robots/is-your-field-robot-available-in-2027-get-it-listed-in-future-farming-s-buyers-guide/",
+   "canonical_url": "https://futurefarming.com/tech-in-focus/field-robots/is-your-field-robot-available-in-2027-get-it-listed-in-future-farming-s-buyers-guide",
+   "published_at": "2026-12-22",
+   "country": "Global",
+   "mx_state": null,
+   "category": "TECH",
+   "subcategory": "Robótica",
+   "technologies": [
+    "Robótica"
+   ],
+   "companies": [],
+   "content": "Manufacturers of field robots available in 2027 can submit their machines for the 7th edition of Future Farming’s international Field Robots Buyers’ Guide.\nFuture Farming is inviting manufacturers and suppliers of agricultural field robots that will be available for purchase or hire in 2027 to submit their machines for inclusion in the next edition of its international Field Robots Buyers’ Guide.\nSince launching its first edition in 2020, Future Farming has been tracking the rapidly evolving market for agricultural robots worldwide. The 2027 edition will be the seventh of what remains the only dedicated international buyers’ guide for commercially available field robots in open-field crop production.\nWith more than 70 field robots currently listed , the guide helps farmers, growers and agricultural contractors compare available robots, their capabilities, technical specifications, working capacities and prices before making an investment decision.\nTo qualify for inclusion, field robots must be available for purchase or hire in 2027. Worldwide availability is not required. Robots offered commercially in just one country, region or even a local market are equally welcome in the Buyers’ Guide. Robots offered through a Robotics-as-a-Service (RaaS) business model are also welcome.\nPrototypes and research projects that are not yet commercially available will not be included in the Buyers’ Guide. However, these innovations may well be of interest to Future Farming’s editorial team and its international readership. Developers are therefore also encouraged to share details of promising new technologies, field trials and upcoming commercial launches for potential editorial coverage.\nBoth established manufacturers and newcomers to the agricultural robotics market are encouraged to submit their machines. Suppliers already featured in the guide are also invited to provide updated specifications, prices, availability and details of new models.\nIs your field robot missing from our Buyers’ Guide? Or are you introducing a new commercially available model in 2027?\nPlease contact Future Farming’s agricultural robotics expert René Groeneveld at [email protected] . He will guide you through the submission process and help collect the information and images required for inclusion in the 2027 edition.\nSubscribe to our newsletter to stay updated about all the need-to-know content in the agricultural sector, two times a week.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "AGRO",
+    "BUSINESS"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 1,
+    "BUSINESS": 1,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [
+    "agv-b822a566"
+   ],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 100,
+    "priority": 112,
+    "base": 82,
+    "breakdown": {
+     "agro": 25,
+     "tech": 20,
+     "business": 20,
+     "mexico": 0,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "innovacion_concreta": 10,
+     "afecta_productores": 10,
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 100,
+   "priority": 112,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?",
+    "¿Cuánto cuesta?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-414c23d1",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "rss",
+   "title_original": "CIMMYT, BISA and MSSRF join forces to make Indian agriculture more sustainable, resilient and profitable",
+   "title_agrovision": "",
+   "source_name": "CIMMYT",
+   "source_domain": "cimmyt.org",
+   "source_type": "primary",
+   "source_tier": 1,
+   "source_kind": "investigacion",
+   "url": "https://www.cimmyt.org/news/cimmyt-bisa-and-mssrf-join-forces-to-make-indian-agriculture-more-sustainable-resilient-and-profitable/",
+   "canonical_url": "https://cimmyt.org/news/cimmyt-bisa-and-mssrf-join-forces-to-make-indian-agriculture-more-sustainable-resilient-and-profitable",
+   "published_at": "2026-12-22",
+   "country": "Global",
+   "mx_state": null,
+   "category": "AGRO",
+   "subcategory": "Agricultura",
+   "technologies": [],
+   "companies": [],
+   "content": "New partnership will strive to take climate-resilient and nutritionally enriched crops and regenerative practices to the farmers' fields.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [],
+   "relevance": {
+    "AGRO": 0.8333333333333334,
+    "TECH": 0,
+    "BUSINESS": 0,
+    "MEXICO": 0
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "ALTO",
+    "computed_evidence": "ALTO",
+    "status": "VERIFICADO",
+    "source_role": "fuente primaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "ALTO",
+   "scoring": {
+    "score": 51,
+    "priority": 51,
+    "base": 41,
+    "breakdown": {
+     "agro": 20.8,
+     "tech": 0,
+     "business": 0,
+     "mexico": 0,
+     "recency": 10,
+     "source": 10
+    },
+    "bonuses": {
+     "afecta_productores": 10
+    },
+    "penalties": {}
+   },
+   "score": 51,
+   "priority": 51,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [],
+   "suggested_content": [],
+   "interview_ideas": []
+  },
+  {
+   "id": "agv-483e199e",
+   "retrieved_at": "2026-12-22T19:01:36.761Z",
+   "ingested_via": "rss",
+   "title_original": "Inaugura el primer quiosco y sistema de captación de agua de lluvia en San Quintín, Baja California",
+   "title_agrovision": "",
+   "source_name": "Imagen Agropecuaria",
+   "source_domain": "imagenagropecuaria.com",
+   "source_type": "secondary",
+   "source_tier": 2,
+   "source_kind": "medio_especializado",
+   "url": "https://imagenagropecuaria.com/2026/inaugura-el-primer-quiosco-y-sistema-de-captacion-de-agua-de-lluvia-en-san-quintin-baja-california/",
+   "canonical_url": "https://imagenagropecuaria.com/2026/inaugura-el-primer-quiosco-y-sistema-de-captacion-de-agua-de-lluvia-en-san-quintin-baja-california",
+   "published_at": "2026-12-21",
+   "country": "México",
+   "mx_state": "Baja California",
+   "category": "AGRO",
+   "subcategory": "Agua",
+   "technologies": [
+    "Automatización"
+   ],
+   "companies": [],
+   "content": "La Comisión Nacional del Agua (Conagua) inauguró el primer quiosco y sistema de captación de agua de lluvia en el municipio de San Quintín, Baja California. En el marco del Acuerdo Nacional por el Derecho Humano al Agua y la Sustentabilidad y del programa Agua para Todos, esta iniciativa suma los esfuerzos federales con los &hellip;\nLa Comisión Nacional del Agua (Conagua) inauguró el primer quiosco y sistema de captación de agua de lluvia en el municipio de San Quintín, Baja California.\nEn el marco del Acuerdo Nacional por el Derecho Humano al Agua y la Sustentabilidad y del programa Agua para Todos, esta iniciativa suma los esfuerzos federales con los de los gobiernos estatal y municipal, así como de la Fundación Coca-Cola.\nEn un comunicado, la Conagua informó que como parte del Plan de Justicia para Trabajadores Agrícolas de San Quintín, este proyecto contempla la instalación de 55 sistemas de captación de lluvia en las escuelas de San Quintín, de los cuales tres ya están en operación, lo que permitirá aprovechar mejor el agua y contribuir al abastecimiento de las familias.\nAñadió que con esta infraestructura se beneficiará a 33 mil habitantes, fortaleciendo el acceso a este recurso mediante soluciones adaptadas a las condiciones de la región.\nDetalló que,a demás, se han construido tres de 10 quioscos de agua purificada, destinados a reforzar el acceso para consumo humano y contribuir al bienestar de 45 mil habitantes. Cada quiosco tiene la capacidad de llenar hasta 300 garrafones diarios, mediante un sistema automatizado que, además, cuenta con paneles solares que lo hacen autosuficiente.\nEn estos espacios, las familias podrán llenar un garrafón de 20 litros en cuestión de minutos, por tan solo 7 pesos, esto representa un ahorro muy importante para la economía de los hogares”.\nLa Conagua resaltó que el gobierno de México impulsa estas acciones en las comunidades más vulnerables para garantizar el derecho humano al agua y contribuir a una sociedad más justa.",
+   "metrics": [],
+   "corroborating_sources": [],
+   "contradictions": null,
+   "verification_notes": "",
+   "verified_by_fetch": true,
+   "analyst_evidence": null,
+   "flags": {},
+   "given": {
+    "category": null,
+    "subcategory": null,
+    "mx_state": null,
+    "country": null,
+    "technologies": []
+   },
+   "summary": "",
+   "why_matters": "",
+   "what_changed": "",
+   "key_fact": "",
+   "impact_producers": "",
+   "impact_business": "",
+   "impact_mexico": "",
+   "business_opportunity": "",
+   "problem": null,
+   "solution_tech": null,
+   "who": null,
+   "small_producer_access": null,
+   "investment": null,
+   "regulation": null,
+   "secondary_categories": [
+    "MEXICO"
+   ],
+   "relevance": {
+    "AGRO": 1,
+    "TECH": 0.4,
+    "BUSINESS": 0,
+    "MEXICO": 1
+   },
+   "duplicate_of": null,
+   "related_ids": [],
+   "verification": {
+    "evidence": "MEDIO",
+    "computed_evidence": "MEDIO",
+    "status": "VERIFICADO",
+    "source_role": "fuente secundaria",
+    "corroborations": [],
+    "warnings": []
+   },
+   "evidence": "MEDIO",
+   "scoring": {
+    "score": 75,
+    "priority": 75,
+    "base": 65,
+    "breakdown": {
+     "agro": 25,
+     "tech": 8,
+     "business": 0,
+     "mexico": 15,
+     "recency": 10,
+     "source": 7
+    },
+    "bonuses": {
+     "agro_mas_tech": 10
+    },
+    "penalties": {}
+   },
+   "score": 75,
+   "priority": 75,
+   "status": "VERIFICADO",
+   "analysis_complete": false,
+   "publishable": false,
+   "suggested_formats": [
+    "AgroTech de la semana",
+    "Tecnología explicada",
+    "¿Cómo funciona?"
+   ],
+   "suggested_content": [],
+   "interview_ideas": [
+    "Voz local: productor(a) u organización de Baja California sobre cómo les afecta este tema."
+   ]
   }
  ],
  "sources": [
@@ -120151,7 +121752,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 173
+   "article_count": 174
   },
   {
    "domain": "cimmyt.org",
@@ -120159,7 +121760,7 @@
    "tier": 1,
    "type": "primary",
    "kind": "investigacion",
-   "article_count": 49
+   "article_count": 50
   },
   {
    "domain": "cepal.org",
@@ -120271,7 +121872,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 77
+   "article_count": 78
   },
   {
    "domain": "newaginternational.com",
@@ -120391,7 +121992,7 @@
    "tier": 2,
    "type": "secondary",
    "kind": "medio_especializado",
-   "article_count": 2
+   "article_count": 3
   },
   {
    "domain": "hawaii.edu",
@@ -120719,7 +122320,7 @@
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
-   "article_count": 15
+   "article_count": 16
   },
   {
    "domain": "vozenred.com",
@@ -121095,7 +122696,7 @@
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
-   "article_count": 1
+   "article_count": 2
   },
   {
    "domain": "mundostartups.com",
@@ -121663,7 +123264,7 @@
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
-   "article_count": 1
+   "article_count": 2
   },
   {
    "domain": "revistachacra.com.ar",
@@ -122327,7 +123928,7 @@
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
-   "article_count": 2
+   "article_count": 3
   },
   {
    "domain": "newsreportmx.com",
@@ -122348,6 +123949,62 @@
   {
    "domain": "vanguardia.com.mx",
    "name": "vanguardia.com.mx",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "comercioyjusticia.info",
+   "name": "Comercio y Justicia",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "amanecerqro.com",
+   "name": "Amanecer Querétaro",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "news.ufl.edu",
+   "name": "University of Florida",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "therobotreport.com",
+   "name": "The Robot Report",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "mk.co.kr",
+   "name": "매일경제",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "asiae.co.kr",
+   "name": "아시아경제",
+   "tier": 0,
+   "type": "secondary",
+   "kind": "desconocido",
+   "article_count": 1
+  },
+  {
+   "domain": "ocj.com",
+   "name": "Ohio's Country Journal",
    "tier": 0,
    "type": "secondary",
    "kind": "desconocido",
@@ -122517,9 +124174,9 @@
   {
    "id": "ia-agricola",
    "label": "IA agrícola",
-   "score": 85,
-   "mentions": 227,
-   "recent": 66,
+   "score": 86,
+   "mentions": 231,
+   "recent": 70,
    "prior": 148,
    "direction": "creciendo",
    "source_kinds": [
@@ -122759,18 +124416,22 @@
     "agv-62542745",
     "agv-1c571bcb",
     "agv-7e9ad219",
-    "agv-fa5c5f64"
+    "agv-fa5c5f64",
+    "agv-db689f96",
+    "agv-bdc105e7",
+    "agv-121d48e1",
+    "agv-df1ed096"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "drones",
    "label": "Drones agrícolas",
    "score": 85,
-   "mentions": 59,
-   "recent": 16,
-   "prior": 37,
-   "direction": "estable",
+   "mentions": 61,
+   "recent": 17,
+   "prior": 38,
+   "direction": "creciendo",
    "source_kinds": [
     "medio",
     "medio_especializado",
@@ -122837,16 +124498,18 @@
     "agv-0cb29db9",
     "agv-d4c45ec6",
     "agv-ddbb07fd",
-    "agv-8504a4fc"
+    "agv-8504a4fc",
+    "agv-1ddfdc3b",
+    "agv-db689f96"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "robotica",
    "label": "Robótica agrícola",
-   "score": 82,
-   "mentions": 150,
-   "recent": 44,
+   "score": 84,
+   "mentions": 156,
+   "recent": 50,
    "prior": 98,
    "direction": "creciendo",
    "source_kinds": [
@@ -123006,16 +124669,22 @@
     "agv-7e9ad219",
     "agv-e207e44d",
     "agv-fa5c5f64",
-    "agv-0f5a01d5"
+    "agv-0f5a01d5",
+    "agv-bdc105e7",
+    "agv-5102482e",
+    "agv-29f68f2b",
+    "agv-d1697182",
+    "agv-df1ed096",
+    "agv-26961b90"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "biotecnologia",
    "label": "Biotecnología y semillas",
    "score": 82,
-   "mentions": 124,
-   "recent": 29,
+   "mentions": 125,
+   "recent": 30,
    "prior": 80,
    "direction": "estable",
    "source_kinds": [
@@ -123150,412 +124819,17 @@
     "agv-3d359b29",
     "agv-fe1b7e93",
     "agv-37a16bab",
-    "agv-7def66f2"
+    "agv-7def66f2",
+    "agv-db689f96"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
-  },
-  {
-   "id": "riego-inteligente",
-   "label": "Riego y agua",
-   "score": 81,
-   "mentions": 196,
-   "recent": 46,
-   "prior": 134,
-   "direction": "estable",
-   "source_kinds": [
-    "medio",
-    "gobierno",
-    "medio_especializado",
-    "investigacion"
-   ],
-   "primary_sources": 24,
-   "item_ids": [
-    "agv-85c802cd",
-    "agv-1f125245",
-    "agv-2763cec2",
-    "agv-50a305d8",
-    "agv-943d446b",
-    "agv-f6e2effd",
-    "agv-2db51231",
-    "agv-bc2898c6",
-    "agv-21782c66",
-    "agv-4279f808",
-    "agv-bdfe3b8e",
-    "agv-2de3dcbc",
-    "agv-13ddddac",
-    "agv-cc77e85d",
-    "agv-612274af",
-    "agv-9d987fb2",
-    "agv-c46c7697",
-    "agv-23d881e1",
-    "agv-9d121aa4",
-    "agv-7bcb6bd2",
-    "agv-60b5e9e3",
-    "agv-14a64592",
-    "agv-cc6d0995",
-    "agv-75b47020",
-    "agv-7ddbccee",
-    "agv-1f87f1be",
-    "agv-da0a42f6",
-    "agv-c4d0e41b",
-    "agv-11c0ecaf",
-    "agv-9c982826",
-    "agv-ef6b3f14",
-    "agv-caf470f5",
-    "agv-1de47408",
-    "agv-476a4f03",
-    "agv-7454d4ad",
-    "agv-a310a88b",
-    "agv-f42d898d",
-    "agv-5e9d353a",
-    "agv-2c3800be",
-    "agv-e1000d57",
-    "agv-0e47f387",
-    "agv-c0320e1e",
-    "agv-256a6a49",
-    "agv-a8b1291c",
-    "agv-f3242953",
-    "agv-1db12304",
-    "agv-8d7e27dd",
-    "agv-b398abc9",
-    "agv-166653a2",
-    "agv-a85c8e98",
-    "agv-26b794e0",
-    "agv-f52a0457",
-    "agv-505daa08",
-    "agv-69fa9f07",
-    "agv-ea06dc36",
-    "agv-2f7f475b",
-    "agv-9db008e3",
-    "agv-46a14059",
-    "agv-6945b365",
-    "agv-e5b4bcea",
-    "agv-d0c4345c",
-    "agv-743323d5",
-    "agv-def5707f",
-    "agv-2e6f2f66",
-    "agv-17157d1e",
-    "agv-a37b3577",
-    "agv-94561825",
-    "agv-0f5d0261",
-    "agv-4d83371b",
-    "agv-919177b6",
-    "agv-130d7840",
-    "agv-60f299b1",
-    "agv-cad9d06d",
-    "agv-e3cbfb31",
-    "agv-7d5bc3a1",
-    "agv-3f023dbc",
-    "agv-06468c62",
-    "agv-a3d5c7a4",
-    "agv-4520d1dc",
-    "agv-3ef8e8db",
-    "agv-921ff154",
-    "agv-8e693f4c",
-    "agv-68b2e86b",
-    "agv-f940ac69",
-    "agv-ce55d6a0",
-    "agv-1979c483",
-    "agv-ac82cb6b",
-    "agv-d9be6fee",
-    "agv-eb2f1aef",
-    "agv-3ff27a2b",
-    "agv-d2587ac1",
-    "agv-91e9076a",
-    "agv-3e9f9404",
-    "agv-294fe04a",
-    "agv-e26ae79d",
-    "agv-81b5008a",
-    "agv-5d65a278",
-    "agv-77661b93",
-    "agv-b3820d8a",
-    "agv-66269911",
-    "agv-bb087722",
-    "agv-60be47d1",
-    "agv-dca041db",
-    "agv-a81e2198",
-    "agv-cfd70713",
-    "agv-4f8dac30",
-    "agv-8a8d49fd",
-    "agv-1d825408",
-    "agv-fb625c91",
-    "agv-7e49ca7b",
-    "agv-715f8c21",
-    "agv-045e7440",
-    "agv-4102df29",
-    "agv-8d26ecde",
-    "agv-075312f4",
-    "agv-6bebc497",
-    "agv-9203cee3",
-    "agv-e031921f",
-    "agv-240aae6b",
-    "agv-7d8afa9c",
-    "agv-81bd0335",
-    "agv-b0bdd446",
-    "agv-edb56a30",
-    "agv-7c8879e7",
-    "agv-ab5293e8",
-    "agv-d7da6729",
-    "agv-1cb89bf8",
-    "agv-919e262e",
-    "agv-3132fe01",
-    "agv-04315add",
-    "agv-1f347d5b",
-    "agv-d596bca7",
-    "agv-53def783",
-    "agv-234ca416",
-    "agv-b4c810f5",
-    "agv-f956f1ff",
-    "agv-2b58b682",
-    "agv-f4ecef5d",
-    "agv-f8d38a14",
-    "agv-2f8fa2e6",
-    "agv-125c2dac",
-    "agv-636411c1",
-    "agv-d5e073ba",
-    "agv-1fdc7dcc",
-    "agv-091053af",
-    "agv-65c3c3b3",
-    "agv-ab61cf18",
-    "agv-de226bf5",
-    "agv-c0848f77",
-    "agv-f1042f56",
-    "agv-0e18f917",
-    "agv-4f52d97e",
-    "agv-6cc37d1d",
-    "agv-2ff4127e",
-    "agv-c3ee575f",
-    "agv-f85cc898",
-    "agv-3917fc56",
-    "agv-f8abef29",
-    "agv-245dca26",
-    "agv-8c5cc1a1",
-    "agv-679d4a4a",
-    "agv-55f18f84",
-    "agv-893d743e",
-    "agv-ac7de12c",
-    "agv-cbd57c95",
-    "agv-5a082d0e",
-    "agv-97470aa1",
-    "agv-4ed78654",
-    "agv-64feb136",
-    "agv-3a2b36b3",
-    "agv-79468b44",
-    "agv-cff9c709",
-    "agv-cd3192d9",
-    "agv-7572518e",
-    "agv-32a46d6b",
-    "agv-7a28fb7a",
-    "agv-000c3719",
-    "agv-27c2dfdc",
-    "agv-00fe1358",
-    "agv-e69fff7d",
-    "agv-b7b9ac2c",
-    "agv-db68be36",
-    "agv-daca3d1d",
-    "agv-dff96c9b",
-    "agv-51a63c19",
-    "agv-3bbb0e11",
-    "agv-5b1d8385",
-    "agv-4eb26ef4",
-    "agv-a4908e9f",
-    "agv-60fb8b4b",
-    "agv-c2010f3c",
-    "agv-aed19dac",
-    "agv-57a0bb97",
-    "agv-d2405859",
-    "agv-b7553f77",
-    "agv-7def66f2"
-   ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
-  },
-  {
-   "id": "inversion-agtech",
-   "label": "Inversión AgTech",
-   "score": 81,
-   "mentions": 162,
-   "recent": 37,
-   "prior": 105,
-   "direction": "estable",
-   "source_kinds": [
-    "medio_especializado",
-    "medio",
-    "organismo",
-    "investigacion"
-   ],
-   "primary_sources": 4,
-   "item_ids": [
-    "agv-5ef80d76",
-    "agv-797fbb63",
-    "agv-272728e6",
-    "agv-0177d6c1",
-    "agv-66097959",
-    "agv-be95f754",
-    "agv-ce7aae71",
-    "agv-195dd156",
-    "agv-dd3cd7f6",
-    "agv-72f8387d",
-    "agv-b3422860",
-    "agv-f6976a0f",
-    "agv-2bfff340",
-    "agv-005f50c0",
-    "agv-c03c94de",
-    "agv-0d11e761",
-    "agv-f76fcd35",
-    "agv-99ba38d6",
-    "agv-8395760d",
-    "agv-cbe5818b",
-    "agv-768144ac",
-    "agv-f533ff5b",
-    "agv-5ecd780e",
-    "agv-2d272dbb",
-    "agv-23d881e1",
-    "agv-fdec61dc",
-    "agv-9d121aa4",
-    "agv-8cb36837",
-    "agv-7bcb6bd2",
-    "agv-67dc2f9f",
-    "agv-60b5e9e3",
-    "agv-e35eee62",
-    "agv-755b8186",
-    "agv-5cfb4d52",
-    "agv-a43d9b74",
-    "agv-cc6d0995",
-    "agv-bc6e7995",
-    "agv-467a2802",
-    "agv-542f7885",
-    "agv-a26868fb",
-    "agv-9b72e9e0",
-    "agv-237dfe6d",
-    "agv-3176805c",
-    "agv-8a4a260c",
-    "agv-e5654e4e",
-    "agv-a310a88b",
-    "agv-f42d898d",
-    "agv-a96aca60",
-    "agv-0e47f387",
-    "agv-c0c05e94",
-    "agv-73d8c522",
-    "agv-a85c8e98",
-    "agv-e0fa80ec",
-    "agv-69fa9f07",
-    "agv-4285d99e",
-    "agv-63d8026a",
-    "agv-9e3efc2a",
-    "agv-22e6e709",
-    "agv-d78cb59b",
-    "agv-ed3552d4",
-    "agv-c39c44a8",
-    "agv-21ff981d",
-    "agv-b136db31",
-    "agv-9a12ca95",
-    "agv-df17dd98",
-    "agv-60f299b1",
-    "agv-0a5e2cdd",
-    "agv-0d8758a4",
-    "agv-4520d1dc",
-    "agv-9b69c7c4",
-    "agv-526cbda3",
-    "agv-41c1485f",
-    "agv-c4e61eac",
-    "agv-73970483",
-    "agv-e0d2f2af",
-    "agv-d9be6fee",
-    "agv-7e5c651c",
-    "agv-294fe04a",
-    "agv-e19ee0ba",
-    "agv-f677ad58",
-    "agv-81b5008a",
-    "agv-77661b93",
-    "agv-d24ceab4",
-    "agv-3cfe08b2",
-    "agv-4451316b",
-    "agv-bb0540ad",
-    "agv-84490339",
-    "agv-b1a2cc7c",
-    "agv-8049d342",
-    "agv-13e95f19",
-    "agv-bbeb4d1d",
-    "agv-3342fc9d",
-    "agv-5eb6654a",
-    "agv-866ce90b",
-    "agv-5094dc21",
-    "agv-d5693673",
-    "agv-2ebde5f4",
-    "agv-b7bdb141",
-    "agv-c9903539",
-    "agv-6c8b4a35",
-    "agv-9203cee3",
-    "agv-533d8aa4",
-    "agv-f3a6e2b4",
-    "agv-ef0a2ba6",
-    "agv-05f64268",
-    "agv-d8bb890e",
-    "agv-ff4ef4f0",
-    "agv-89aaf27e",
-    "agv-29212614",
-    "agv-918f636c",
-    "agv-ffb7d6a3",
-    "agv-3132fe01",
-    "agv-4f4cc12a",
-    "agv-d8dec38e",
-    "agv-af20f556",
-    "agv-c3dae29a",
-    "agv-b69df350",
-    "agv-db5ad614",
-    "agv-7eea4a43",
-    "agv-f35965f1",
-    "agv-55f89d96",
-    "agv-307ffac8",
-    "agv-20064bf9",
-    "agv-ddd82568",
-    "agv-173bf201",
-    "agv-0cab90da",
-    "agv-154aff49",
-    "agv-7d71daa3",
-    "agv-968ff663",
-    "agv-f0dd1330",
-    "agv-7346f471",
-    "agv-55f18f84",
-    "agv-871e37b1",
-    "agv-50d015b7",
-    "agv-5d99027f",
-    "agv-265554b9",
-    "agv-e02da4fe",
-    "agv-4ed78654",
-    "agv-43eb8bef",
-    "agv-e3ea4e63",
-    "agv-e642f7b8",
-    "agv-7a92124a",
-    "agv-5af61025",
-    "agv-00fe1358",
-    "agv-317a2783",
-    "agv-3c0f50bf",
-    "agv-e575348e",
-    "agv-3a4c2e04",
-    "agv-db68be36",
-    "agv-5b1d8385",
-    "agv-91893df2",
-    "agv-0d939b1b",
-    "agv-53b81796",
-    "agv-57a0bb97",
-    "agv-d2405859",
-    "agv-320c1082",
-    "agv-ecd62c6c",
-    "agv-3d359b29",
-    "agv-62542745",
-    "agv-7e9ad219",
-    "agv-fa5c5f64",
-    "agv-7def66f2"
-   ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "agricultura-digital",
    "label": "Agricultura digital y datos",
-   "score": 81,
-   "mentions": 248,
-   "recent": 60,
+   "score": 82,
+   "mentions": 249,
+   "recent": 61,
    "prior": 167,
    "direction": "estable",
    "source_kinds": [
@@ -123816,17 +125090,416 @@
     "agv-7e9ad219",
     "agv-e207e44d",
     "agv-fa5c5f64",
-    "agv-0f5a01d5"
+    "agv-0f5a01d5",
+    "agv-121d48e1"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
+  },
+  {
+   "id": "riego-inteligente",
+   "label": "Riego y agua",
+   "score": 81,
+   "mentions": 198,
+   "recent": 47,
+   "prior": 134,
+   "direction": "estable",
+   "source_kinds": [
+    "medio",
+    "gobierno",
+    "medio_especializado",
+    "investigacion"
+   ],
+   "primary_sources": 24,
+   "item_ids": [
+    "agv-85c802cd",
+    "agv-1f125245",
+    "agv-2763cec2",
+    "agv-50a305d8",
+    "agv-943d446b",
+    "agv-f6e2effd",
+    "agv-2db51231",
+    "agv-bc2898c6",
+    "agv-21782c66",
+    "agv-4279f808",
+    "agv-bdfe3b8e",
+    "agv-2de3dcbc",
+    "agv-13ddddac",
+    "agv-cc77e85d",
+    "agv-612274af",
+    "agv-9d987fb2",
+    "agv-c46c7697",
+    "agv-23d881e1",
+    "agv-9d121aa4",
+    "agv-7bcb6bd2",
+    "agv-60b5e9e3",
+    "agv-14a64592",
+    "agv-cc6d0995",
+    "agv-75b47020",
+    "agv-7ddbccee",
+    "agv-1f87f1be",
+    "agv-da0a42f6",
+    "agv-c4d0e41b",
+    "agv-11c0ecaf",
+    "agv-9c982826",
+    "agv-ef6b3f14",
+    "agv-caf470f5",
+    "agv-1de47408",
+    "agv-476a4f03",
+    "agv-7454d4ad",
+    "agv-a310a88b",
+    "agv-f42d898d",
+    "agv-5e9d353a",
+    "agv-2c3800be",
+    "agv-e1000d57",
+    "agv-0e47f387",
+    "agv-c0320e1e",
+    "agv-256a6a49",
+    "agv-a8b1291c",
+    "agv-f3242953",
+    "agv-1db12304",
+    "agv-8d7e27dd",
+    "agv-b398abc9",
+    "agv-166653a2",
+    "agv-a85c8e98",
+    "agv-26b794e0",
+    "agv-f52a0457",
+    "agv-505daa08",
+    "agv-69fa9f07",
+    "agv-ea06dc36",
+    "agv-2f7f475b",
+    "agv-9db008e3",
+    "agv-46a14059",
+    "agv-6945b365",
+    "agv-e5b4bcea",
+    "agv-d0c4345c",
+    "agv-743323d5",
+    "agv-def5707f",
+    "agv-2e6f2f66",
+    "agv-17157d1e",
+    "agv-a37b3577",
+    "agv-94561825",
+    "agv-0f5d0261",
+    "agv-4d83371b",
+    "agv-919177b6",
+    "agv-130d7840",
+    "agv-60f299b1",
+    "agv-cad9d06d",
+    "agv-e3cbfb31",
+    "agv-7d5bc3a1",
+    "agv-3f023dbc",
+    "agv-06468c62",
+    "agv-a3d5c7a4",
+    "agv-4520d1dc",
+    "agv-3ef8e8db",
+    "agv-921ff154",
+    "agv-8e693f4c",
+    "agv-68b2e86b",
+    "agv-f940ac69",
+    "agv-ce55d6a0",
+    "agv-1979c483",
+    "agv-ac82cb6b",
+    "agv-d9be6fee",
+    "agv-eb2f1aef",
+    "agv-3ff27a2b",
+    "agv-d2587ac1",
+    "agv-91e9076a",
+    "agv-3e9f9404",
+    "agv-294fe04a",
+    "agv-e26ae79d",
+    "agv-81b5008a",
+    "agv-5d65a278",
+    "agv-77661b93",
+    "agv-b3820d8a",
+    "agv-66269911",
+    "agv-bb087722",
+    "agv-60be47d1",
+    "agv-dca041db",
+    "agv-a81e2198",
+    "agv-cfd70713",
+    "agv-4f8dac30",
+    "agv-8a8d49fd",
+    "agv-1d825408",
+    "agv-fb625c91",
+    "agv-7e49ca7b",
+    "agv-715f8c21",
+    "agv-045e7440",
+    "agv-4102df29",
+    "agv-8d26ecde",
+    "agv-075312f4",
+    "agv-6bebc497",
+    "agv-9203cee3",
+    "agv-e031921f",
+    "agv-240aae6b",
+    "agv-7d8afa9c",
+    "agv-81bd0335",
+    "agv-b0bdd446",
+    "agv-edb56a30",
+    "agv-7c8879e7",
+    "agv-ab5293e8",
+    "agv-d7da6729",
+    "agv-1cb89bf8",
+    "agv-919e262e",
+    "agv-3132fe01",
+    "agv-04315add",
+    "agv-1f347d5b",
+    "agv-d596bca7",
+    "agv-53def783",
+    "agv-234ca416",
+    "agv-b4c810f5",
+    "agv-f956f1ff",
+    "agv-2b58b682",
+    "agv-f4ecef5d",
+    "agv-f8d38a14",
+    "agv-2f8fa2e6",
+    "agv-125c2dac",
+    "agv-636411c1",
+    "agv-d5e073ba",
+    "agv-1fdc7dcc",
+    "agv-091053af",
+    "agv-65c3c3b3",
+    "agv-ab61cf18",
+    "agv-de226bf5",
+    "agv-c0848f77",
+    "agv-f1042f56",
+    "agv-0e18f917",
+    "agv-4f52d97e",
+    "agv-6cc37d1d",
+    "agv-2ff4127e",
+    "agv-c3ee575f",
+    "agv-f85cc898",
+    "agv-3917fc56",
+    "agv-f8abef29",
+    "agv-245dca26",
+    "agv-8c5cc1a1",
+    "agv-679d4a4a",
+    "agv-55f18f84",
+    "agv-893d743e",
+    "agv-ac7de12c",
+    "agv-cbd57c95",
+    "agv-5a082d0e",
+    "agv-97470aa1",
+    "agv-4ed78654",
+    "agv-64feb136",
+    "agv-3a2b36b3",
+    "agv-79468b44",
+    "agv-cff9c709",
+    "agv-cd3192d9",
+    "agv-7572518e",
+    "agv-32a46d6b",
+    "agv-7a28fb7a",
+    "agv-000c3719",
+    "agv-27c2dfdc",
+    "agv-00fe1358",
+    "agv-e69fff7d",
+    "agv-b7b9ac2c",
+    "agv-db68be36",
+    "agv-daca3d1d",
+    "agv-dff96c9b",
+    "agv-51a63c19",
+    "agv-3bbb0e11",
+    "agv-5b1d8385",
+    "agv-4eb26ef4",
+    "agv-a4908e9f",
+    "agv-60fb8b4b",
+    "agv-c2010f3c",
+    "agv-aed19dac",
+    "agv-57a0bb97",
+    "agv-d2405859",
+    "agv-b7553f77",
+    "agv-7def66f2",
+    "agv-1ddfdc3b",
+    "agv-483e199e"
+   ],
+   "computed_at": "2026-12-22T19:01:36.761Z"
+  },
+  {
+   "id": "inversion-agtech",
+   "label": "Inversión AgTech",
+   "score": 81,
+   "mentions": 162,
+   "recent": 37,
+   "prior": 105,
+   "direction": "estable",
+   "source_kinds": [
+    "medio_especializado",
+    "medio",
+    "organismo",
+    "investigacion"
+   ],
+   "primary_sources": 4,
+   "item_ids": [
+    "agv-5ef80d76",
+    "agv-797fbb63",
+    "agv-272728e6",
+    "agv-0177d6c1",
+    "agv-66097959",
+    "agv-be95f754",
+    "agv-ce7aae71",
+    "agv-195dd156",
+    "agv-dd3cd7f6",
+    "agv-72f8387d",
+    "agv-b3422860",
+    "agv-f6976a0f",
+    "agv-2bfff340",
+    "agv-005f50c0",
+    "agv-c03c94de",
+    "agv-0d11e761",
+    "agv-f76fcd35",
+    "agv-99ba38d6",
+    "agv-8395760d",
+    "agv-cbe5818b",
+    "agv-768144ac",
+    "agv-f533ff5b",
+    "agv-5ecd780e",
+    "agv-2d272dbb",
+    "agv-23d881e1",
+    "agv-fdec61dc",
+    "agv-9d121aa4",
+    "agv-8cb36837",
+    "agv-7bcb6bd2",
+    "agv-67dc2f9f",
+    "agv-60b5e9e3",
+    "agv-e35eee62",
+    "agv-755b8186",
+    "agv-5cfb4d52",
+    "agv-a43d9b74",
+    "agv-cc6d0995",
+    "agv-bc6e7995",
+    "agv-467a2802",
+    "agv-542f7885",
+    "agv-a26868fb",
+    "agv-9b72e9e0",
+    "agv-237dfe6d",
+    "agv-3176805c",
+    "agv-8a4a260c",
+    "agv-e5654e4e",
+    "agv-a310a88b",
+    "agv-f42d898d",
+    "agv-a96aca60",
+    "agv-0e47f387",
+    "agv-c0c05e94",
+    "agv-73d8c522",
+    "agv-a85c8e98",
+    "agv-e0fa80ec",
+    "agv-69fa9f07",
+    "agv-4285d99e",
+    "agv-63d8026a",
+    "agv-9e3efc2a",
+    "agv-22e6e709",
+    "agv-d78cb59b",
+    "agv-ed3552d4",
+    "agv-c39c44a8",
+    "agv-21ff981d",
+    "agv-b136db31",
+    "agv-9a12ca95",
+    "agv-df17dd98",
+    "agv-60f299b1",
+    "agv-0a5e2cdd",
+    "agv-0d8758a4",
+    "agv-4520d1dc",
+    "agv-9b69c7c4",
+    "agv-526cbda3",
+    "agv-41c1485f",
+    "agv-c4e61eac",
+    "agv-73970483",
+    "agv-e0d2f2af",
+    "agv-d9be6fee",
+    "agv-7e5c651c",
+    "agv-294fe04a",
+    "agv-e19ee0ba",
+    "agv-f677ad58",
+    "agv-81b5008a",
+    "agv-77661b93",
+    "agv-d24ceab4",
+    "agv-3cfe08b2",
+    "agv-4451316b",
+    "agv-bb0540ad",
+    "agv-84490339",
+    "agv-b1a2cc7c",
+    "agv-8049d342",
+    "agv-13e95f19",
+    "agv-bbeb4d1d",
+    "agv-3342fc9d",
+    "agv-5eb6654a",
+    "agv-866ce90b",
+    "agv-5094dc21",
+    "agv-d5693673",
+    "agv-2ebde5f4",
+    "agv-b7bdb141",
+    "agv-c9903539",
+    "agv-6c8b4a35",
+    "agv-9203cee3",
+    "agv-533d8aa4",
+    "agv-f3a6e2b4",
+    "agv-ef0a2ba6",
+    "agv-05f64268",
+    "agv-d8bb890e",
+    "agv-ff4ef4f0",
+    "agv-89aaf27e",
+    "agv-29212614",
+    "agv-918f636c",
+    "agv-ffb7d6a3",
+    "agv-3132fe01",
+    "agv-4f4cc12a",
+    "agv-d8dec38e",
+    "agv-af20f556",
+    "agv-c3dae29a",
+    "agv-b69df350",
+    "agv-db5ad614",
+    "agv-7eea4a43",
+    "agv-f35965f1",
+    "agv-55f89d96",
+    "agv-307ffac8",
+    "agv-20064bf9",
+    "agv-ddd82568",
+    "agv-173bf201",
+    "agv-0cab90da",
+    "agv-154aff49",
+    "agv-7d71daa3",
+    "agv-968ff663",
+    "agv-f0dd1330",
+    "agv-7346f471",
+    "agv-55f18f84",
+    "agv-871e37b1",
+    "agv-50d015b7",
+    "agv-5d99027f",
+    "agv-265554b9",
+    "agv-e02da4fe",
+    "agv-4ed78654",
+    "agv-43eb8bef",
+    "agv-e3ea4e63",
+    "agv-e642f7b8",
+    "agv-7a92124a",
+    "agv-5af61025",
+    "agv-00fe1358",
+    "agv-317a2783",
+    "agv-3c0f50bf",
+    "agv-e575348e",
+    "agv-3a4c2e04",
+    "agv-db68be36",
+    "agv-5b1d8385",
+    "agv-91893df2",
+    "agv-0d939b1b",
+    "agv-53b81796",
+    "agv-57a0bb97",
+    "agv-d2405859",
+    "agv-320c1082",
+    "agv-ecd62c6c",
+    "agv-3d359b29",
+    "agv-62542745",
+    "agv-7e9ad219",
+    "agv-fa5c5f64",
+    "agv-7def66f2"
+   ],
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "sanidad",
    "label": "Sanidad animal y vegetal",
    "score": 80,
-   "mentions": 80,
-   "recent": 12,
-   "prior": 56,
+   "mentions": 81,
+   "recent": 13,
+   "prior": 55,
    "direction": "bajando",
    "source_kinds": [
     "medio",
@@ -123915,9 +125588,10 @@
     "agv-2133c6e4",
     "agv-9fe7e8ed",
     "agv-f1444cba",
-    "agv-fe1b7e93"
+    "agv-fe1b7e93",
+    "agv-8c78abd6"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "fertilizantes",
@@ -123999,7 +125673,7 @@
     "agv-3d359b29",
     "agv-7def66f2"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "maiz",
@@ -124177,7 +125851,7 @@
     "agv-80994399",
     "agv-a0a24e5f"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "comercio-tmec",
@@ -124185,7 +125859,7 @@
    "score": 68,
    "mentions": 85,
    "recent": 21,
-   "prior": 56,
+   "prior": 55,
    "direction": "estable",
    "source_kinds": [
     "medio",
@@ -124280,7 +125954,7 @@
     "agv-fe1b7e93",
     "agv-d07f7ca2"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   },
   {
    "id": "precios-alimentos",
@@ -124300,7 +125974,7 @@
     "agv-52a0be98",
     "agv-943d446b"
    ],
-   "computed_at": "2026-12-22T05:22:51.282Z"
+   "computed_at": "2026-12-22T19:01:36.761Z"
   }
  ],
  "companies": [
@@ -125501,7 +127175,11 @@
     "agv-62542745",
     "agv-1c571bcb",
     "agv-7e9ad219",
-    "agv-fa5c5f64"
+    "agv-fa5c5f64",
+    "agv-db689f96",
+    "agv-bdc105e7",
+    "agv-121d48e1",
+    "agv-df1ed096"
    ]
   },
   {
@@ -125701,7 +127379,8 @@
     "agv-37a16bab",
     "agv-1c571bcb",
     "agv-7e9ad219",
-    "agv-fa5c5f64"
+    "agv-fa5c5f64",
+    "agv-121d48e1"
    ]
   },
   {
@@ -126055,7 +127734,13 @@
     "agv-7e9ad219",
     "agv-e207e44d",
     "agv-fa5c5f64",
-    "agv-0f5a01d5"
+    "agv-0f5a01d5",
+    "agv-bdc105e7",
+    "agv-5102482e",
+    "agv-29f68f2b",
+    "agv-d1697182",
+    "agv-df1ed096",
+    "agv-26961b90"
    ]
   },
   {
@@ -126169,7 +127854,8 @@
     "agv-c2010f3c",
     "agv-d2405859",
     "agv-3d359b29",
-    "agv-37a16bab"
+    "agv-37a16bab",
+    "agv-db689f96"
    ]
   },
   {
@@ -126236,7 +127922,10 @@
     "agv-c2010f3c",
     "agv-239ec1c6",
     "agv-7e9ad219",
-    "agv-0f5a01d5"
+    "agv-0f5a01d5",
+    "agv-29f68f2b",
+    "agv-d1697182",
+    "agv-483e199e"
    ]
   },
   {
@@ -126299,7 +127988,9 @@
     "agv-0cb29db9",
     "agv-d4c45ec6",
     "agv-ddbb07fd",
-    "agv-8504a4fc"
+    "agv-8504a4fc",
+    "agv-1ddfdc3b",
+    "agv-db689f96"
    ]
   },
   {
@@ -126749,7 +128440,8 @@
     "agv-9f951c58",
     "agv-ea7d1f67",
     "agv-77aae771",
-    "agv-d07f7ca2"
+    "agv-d07f7ca2",
+    "agv-ca007252"
    ]
   },
   {
@@ -127461,7 +129153,10 @@
     "agv-a0a24e5f",
     "agv-5bec681a",
     "agv-91acb324",
-    "agv-7def66f2"
+    "agv-7def66f2",
+    "agv-8c78abd6",
+    "agv-2c1596fd",
+    "agv-483e199e"
    ]
   },
   {
@@ -127902,7 +129597,19 @@
     "agv-7e9ad219",
     "agv-e207e44d",
     "agv-fa5c5f64",
-    "agv-0f5a01d5"
+    "agv-0f5a01d5",
+    "agv-ca007252",
+    "agv-1ddfdc3b",
+    "agv-db689f96",
+    "agv-b3d07cee",
+    "agv-bdc105e7",
+    "agv-5102482e",
+    "agv-29f68f2b",
+    "agv-d1697182",
+    "agv-121d48e1",
+    "agv-df1ed096",
+    "agv-26961b90",
+    "agv-414c23d1"
    ]
   },
   {
@@ -128275,7 +129982,8 @@
     "agv-1c571bcb",
     "agv-5bec681a",
     "agv-91acb324",
-    "agv-7def66f2"
+    "agv-7def66f2",
+    "agv-8c78abd6"
    ]
   },
   {
@@ -128523,7 +130231,8 @@
     "agv-c329a376",
     "agv-a17b6cf7",
     "agv-11345f59",
-    "agv-a4908e9f"
+    "agv-a4908e9f",
+    "agv-483e199e"
    ]
   },
   {
@@ -128563,7 +130272,8 @@
     "agv-130d7840",
     "agv-d7170672",
     "agv-6c5a8fff",
-    "agv-6766cbba"
+    "agv-6766cbba",
+    "agv-2c1596fd"
    ]
   },
   {
@@ -133143,15 +134853,25 @@
    "id": "summary-2026-12-22T05:22:51.282Z",
    "type": "summary",
    "at": "2026-12-22T05:23:01.628Z"
+  },
+  {
+   "id": "daily-2026-12-22T19:01:36.761Z",
+   "type": "daily",
+   "at": "2026-12-22T19:03:34.567Z",
+   "added": 15,
+   "skipped": 293,
+   "feeds_ok": 15,
+   "feeds_failed": 5,
+   "duplicates": 103
   }
  ],
  "meta": {
   "schema_version": 1,
   "created_at": "2026-09-19T15:08:14.372Z",
-  "updated_at": "2026-12-22T05:23:01.629Z",
+  "updated_at": "2026-12-22T19:03:34.567Z",
   "counts": {
-   "articles": 1102,
-   "sources": 282,
+   "articles": 1117,
+   "sources": 289,
    "topics": 12,
    "trends": 12,
    "companies": 111,
@@ -133165,7 +134885,7 @@
    "saved_articles": 0,
    "newsletter_issues": 14,
    "social_posts": 0,
-   "runs": 295
+   "runs": 296
   }
  }
 }
